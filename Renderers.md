@@ -1,4 +1,4 @@
-You construct a render item using [GLRenderableItem](../blob/master/LICENSE) class.
+You construct a render item using [GLRenderableItem](../blob/master/OFC/GL4/Renderers/RenderableItem.cs) class.
 
 This defines the 
 
