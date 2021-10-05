@@ -2,7 +2,7 @@ Welcome to the OFC wiki!
 
 [[Build OFC+Tests|Build]]
 
-[[Renderers|Renderers]]
+[[Renderer Item|Renderer Item]]
 
 [[Shaders|Shaders]]
 
