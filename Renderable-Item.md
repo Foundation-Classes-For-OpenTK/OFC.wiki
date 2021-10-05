@@ -4,7 +4,7 @@ This defines the
 
 * [[PrimitiveType|Primitive Type]]
 * [[RenderState|RenderState]]
-* VertexArray (may be null)
+* [[VertexArray|VertexArray]] (may be null)
 * DrawCount
 
 At a minimum.  This defines a GL draw.
