@@ -4,11 +4,11 @@ Welcome to the OFC wiki!
 
 [[Renderable Item|GLRenderableItem]]
 
+[[Renderable Lists|GLRenderProgramSortedList]]
+
 [[Shaders|Shaders]]
 
 [[Textures|Textures]]
-
-[[RenderableLists|RenderableLists]]
 
 [[Operations|Operations]]
 
