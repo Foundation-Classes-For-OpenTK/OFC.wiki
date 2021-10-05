@@ -2,7 +2,7 @@
 * [[GLFrameBuffer|GLFrameBuffer]]
 * [[GLMemoryBarrier|GLMemoryBarrier]]
 * [[GLStatics|GLStatics]]
-* [[GLProgrsm|GLProgram]]
+* [[GLProgram|GLProgram]]
 * [[GLRenderBuffer|GLRenderBuffer]]
 * [[GLRenderState|GLRenderState]]
 * [[GLScissors|GLScissors]]
@@ -13,3 +13,4 @@
 * [[GLUniformStorageBlocks|GLUniformStorageBlocks]]
 * [[GLVertexArray|GLVertexArray]]
 * [[IGLRenderItemData|IGLRenderItemData]]
+* [[GLMatrixCalc|GLMatrixCalc]]
