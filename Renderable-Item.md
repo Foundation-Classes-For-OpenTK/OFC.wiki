@@ -2,7 +2,7 @@ You construct a render item using [GLRenderableItem](../blob/master/OFC/GL4/Rend
 
 This defines the 
 
-* PrimitiveType
+* [[PrimitiveType|Primitive Type]]
 * [[RenderState|RenderState]]
 * VertexArray (may be null)
 * DrawCount
