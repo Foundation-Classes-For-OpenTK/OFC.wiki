@@ -3,8 +3,8 @@ You construct a render item using [GLRenderableItem](../blob/master/OFC/GL4/Rend
 This defines the 
 
 * [[PrimitiveType|Primitive Type]]
-* [[RenderState|RenderState]]
-* [[VertexArray|VertexArray]] (may be null)
+* [[RenderState|GLRenderState]]
+* [[VertexArray|GLVertexArray]] (may be null)
 * DrawCount
 
 At a minimum.  This defines a GL draw.
