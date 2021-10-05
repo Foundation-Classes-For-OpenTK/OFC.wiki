@@ -26,7 +26,7 @@ You can also set extended attributes, like:
 
 These allow you do define parameters for extended draws, like index element draws, parameter draws etc.
 
-The class [[RenderData|RenderData]] allows you to attach a callback class to be called during the bind, allowing you to set up uniforms etc.
+The class [[IGLRenderData|IGLRenderData]] allows you to attach a callback class to be called during the bind, allowing you to set up uniforms etc.
 
 The class executes provides Bind() and Render() functions to execute the draw.
 
