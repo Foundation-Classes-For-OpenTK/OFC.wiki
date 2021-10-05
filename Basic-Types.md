@@ -4,7 +4,7 @@
 * [[GLStatics|GLStatics]]
 * [[GLProgrsm|GLProgram]]
 * [[GLRenderBuffer|GLRenderBuffer]]
-* [[GLRenderState|Render State]]
+* [[GLRenderState|RenderState]]
 * [[GLScissors|GLScissors]]
 * [[GLShader|GLShader]]
 * [[GLStencil|GLStencil]]
