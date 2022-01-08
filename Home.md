@@ -4,9 +4,9 @@ Welcome to the OFC wiki!
 
 [[Basic Types|Basic Types]]
 
-[[Renderable Item|GLRenderableItem]]
+[[How to build a render|How to build a render]]
 
-[[Renderable Lists|GLRenderProgramSortedList]]
+
 
 [[Shaders|Shaders]]
 
