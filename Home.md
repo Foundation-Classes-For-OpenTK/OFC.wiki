@@ -2,6 +2,8 @@ Welcome to the OFC wiki!
 
 [[Build OFC+Tests|Build]]
 
+[[Basic Types|Basic Types]]
+
 [[Renderable Item|GLRenderableItem]]
 
 [[Renderable Lists|GLRenderProgramSortedList]]
@@ -22,7 +24,6 @@ Welcome to the OFC wiki!
 
 [[Simple Example|Simple Example]]
 
-[[Basic Types|Basic Types]]
 
 [[Controls|Controls]]
 
