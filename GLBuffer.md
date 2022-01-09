@@ -2,13 +2,18 @@ The [GLBuffer](../blob/master/OFC/GL4/BasicTypes/GLBuffer.cs) provides a wrapper
 
 Your can create, allocate, dispose, resize the buffer.
 
-Multiple Fill and AllocateFill functions allow you to transfer data to the buffer.
-
-Read/Write functions allow individual access to parts of the buffer.
+Multiple Fill (prefixed by an Allocate) or AllocateFill functions allow you to transfer data to the buffer.
 
 Vector2,4's, floats, ints, Matrix4's can be filled or read/written from the buffer.
 
+Write functions (prefixed by an Allocate, then a StartWrite) allow you to write mix of data.
+
+Read functions (prefixed by a StartRead) allow individual read access to parts of the buffer.
+
+You must use StopReadWrite after a StartRead/StartWrite.
+
 Binding functions are provided to bind the buffer to various GL binding points, such as element buffers, indirect buffers, parameter buffers, vertex arrays, etc.
+
 
 ```
     [DebuggerDisplay("Id {Id} Length {Length}")]
