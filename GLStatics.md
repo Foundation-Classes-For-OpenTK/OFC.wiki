@@ -1,3 +1,9 @@
+These functions allow access to low level GL functions.
+
+GL Statics are generic to GL as a whole (not specifically for GL4).  Most of these are used by the render state so you don't have to control them manually.
+
+Extensions and HasExtensions is useful to know if your GL has a specific GL extension.
+Check is used to verify GL is happy and can be sprinkled around your code to make sure nothing is wrong.
 
 GL Statics:
 ```
@@ -27,6 +33,8 @@ GL Statics:
         [Conditional("DEBUG")]
         public static void VerifyAllDeallocated();
 ```
+
+These functions relate to GL4.
 
 GL4 specific statics:
 ```
