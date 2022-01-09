@@ -33,6 +33,7 @@ Render lists:
 * [[GLRenderableItem|GLRenderableItem]]
 * [[GLRenderProgramSortedList|GLRenderProgramSortedList]]
 * [[IGLRenderItemData|IGLRenderItemData]]
+* [[Primitive Type|Primitive Type]]
 
 Shaders:
 
