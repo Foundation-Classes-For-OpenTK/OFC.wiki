@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
 ## GLBuffer Class
 Local data block, writable in Vectors etc, supports std140 and std430  
             you can use Allocate then Fill direct  
@@ -9,7 +9,7 @@ public class GLBuffer : GLOFC.GL4.GLLayoutStandards,
 System.IDisposable
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards) &#129106; GLBuffer  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards 'GLOFC.GL4.GLLayoutStandards') &#129106; GLBuffer  
 
 Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Constructors
@@ -302,7 +302,7 @@ public void CopyTo(GLOFC.GL4.GLBuffer other, int startpos, int otherpos, int len
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLBuffer_CopyTo(GLOFC_GL4_GLBuffer_int_int_int_OpenTK_Graphics_OpenGL4_BufferUsageHint)_other'></a>
-`other` [GLBuffer](GLOFC_GL4_GLBuffer.md 'GLOFC.GL4.GLBuffer')  
+`other` [GLBuffer](GLOFC_GL4_GLBuffer 'GLOFC.GL4.GLBuffer')  
 Other buffer
   
 <a name='GLOFC_GL4_GLBuffer_CopyTo(GLOFC_GL4_GLBuffer_int_int_int_OpenTK_Graphics_OpenGL4_BufferUsageHint)_startpos'></a>
