@@ -1,8 +1,8 @@
 Welcome to the OFC wiki!
 
-[[Build OFC+Tests|Build]]
+[[Index|index]]
 
-[[Basic Types|Basic Types]]
+[[Primitive-Type|Primitive-Type]]
 
 [[How to build a render|How to build a render]]
 
