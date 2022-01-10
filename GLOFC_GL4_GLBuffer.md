@@ -9,7 +9,7 @@ public class GLBuffer : GLOFC.GL4.GLLayoutStandards,
 System.IDisposable
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards.md 'GLOFC.GL4.GLLayoutStandards') &#129106; GLBuffer  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards) &#129106; GLBuffer  
 
 Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Constructors
