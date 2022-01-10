@@ -1,7 +1,12 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
 ## GLLayoutStandards Class
 implements open GL standards on writing data to a GLBuffer.  
+std140 alignment: scalars are N, 2Vec = 2N, 3Vec = 4N, 4Vec = 4N.   
+.. array alignment is vec4 for all, stride vec4.    
+.. mat4 alignment is vec4  
+std430 alignment: scalars are N, 2Vec = 2N, 3Vec = 4N, 4Vec = 4N.   
+.. array alignment is same as scalar, stride is as per scalar  
 ```csharp
 public abstract class GLLayoutStandards
 ```
@@ -9,7 +14,7 @@ public abstract class GLLayoutStandards
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; GLLayoutStandards  
 
 Derived  
-&#8627; [GLBuffer](GLOFC_GL4_GLBuffer.md 'GLOFC.GL4.GLBuffer')  
+&#8627; [GLBuffer](GLOFC_GL4_GLBuffer 'GLOFC.GL4.GLBuffer')  
 ### Constructors
 <a name='GLOFC_GL4_GLLayoutStandards_GLLayoutStandards(bool)'></a>
 ## GLLayoutStandards.GLLayoutStandards(bool) Constructor
@@ -25,6 +30,7 @@ public GLLayoutStandards(bool std430=false);
 ### Fields
 <a name='GLOFC_GL4_GLLayoutStandards_Mat4size'></a>
 ## GLLayoutStandards.Mat4size Field
+Align Size of Matrix4 in bytes
 ```csharp
 public const int Mat4size = 64;
 ```
@@ -33,6 +39,7 @@ public const int Mat4size = 64;
   
 <a name='GLOFC_GL4_GLLayoutStandards_Vec2size'></a>
 ## GLLayoutStandards.Vec2size Field
+Align Size of Vector2 in bytes 
 ```csharp
 public const int Vec2size = 8;
 ```
@@ -41,6 +48,7 @@ public const int Vec2size = 8;
   
 <a name='GLOFC_GL4_GLLayoutStandards_Vec3size'></a>
 ## GLLayoutStandards.Vec3size Field
+Align Size of Vector3 in bytes for open gl (same as Vector4)
 ```csharp
 public const int Vec3size = 16;
 ```
@@ -49,6 +57,7 @@ public const int Vec3size = 16;
   
 <a name='GLOFC_GL4_GLLayoutStandards_Vec4size'></a>
 ## GLLayoutStandards.Vec4size Field
+Align Size of Vector4 in bytes
 ```csharp
 public const int Vec4size = 16;
 ```
@@ -58,6 +67,7 @@ public const int Vec4size = 16;
 ### Properties
 <a name='GLOFC_GL4_GLLayoutStandards_CurrentPos'></a>
 ## GLLayoutStandards.CurrentPos Property
+Current position inside buffer
 ```csharp
 public int CurrentPos { get; set; }
 ```
@@ -66,6 +76,7 @@ public int CurrentPos { get; set; }
   
 <a name='GLOFC_GL4_GLLayoutStandards_CurrentPtr'></a>
 ## GLLayoutStandards.CurrentPtr Property
+Current IntPtr when using Read/Write
 ```csharp
 public System.IntPtr CurrentPtr { get; set; }
 ```
@@ -74,6 +85,7 @@ public System.IntPtr CurrentPtr { get; set; }
   
 <a name='GLOFC_GL4_GLLayoutStandards_IsAllocated'></a>
 ## GLLayoutStandards.IsAllocated Property
+Has the buffer been allocated
 ```csharp
 public bool IsAllocated { get; }
 ```
@@ -82,6 +94,7 @@ public bool IsAllocated { get; }
   
 <a name='GLOFC_GL4_GLLayoutStandards_Left'></a>
 ## GLLayoutStandards.Left Property
+Number of bytes left from CurrentPos in buffer
 ```csharp
 public int Left { get; }
 ```
@@ -90,6 +103,7 @@ public int Left { get; }
   
 <a name='GLOFC_GL4_GLLayoutStandards_Length'></a>
 ## GLLayoutStandards.Length Property
+Buffer Length
 ```csharp
 public int Length { get; set; }
 ```
@@ -98,6 +112,7 @@ public int Length { get; set; }
   
 <a name='GLOFC_GL4_GLLayoutStandards_NotAllocated'></a>
 ## GLLayoutStandards.NotAllocated Property
+Is the buffer not allocated
 ```csharp
 public bool NotAllocated { get; }
 ```
@@ -106,6 +121,7 @@ public bool NotAllocated { get; }
   
 <a name='GLOFC_GL4_GLLayoutStandards_Positions'></a>
 ## GLLayoutStandards.Positions Property
+List of positions, one for each Fill
 ```csharp
 public System.Collections.Generic.List<int> Positions { get; set; }
 ```
@@ -114,6 +130,7 @@ public System.Collections.Generic.List<int> Positions { get; set; }
   
 <a name='GLOFC_GL4_GLLayoutStandards_Std430'></a>
 ## GLLayoutStandards.Std430 Property
+In Std430 mode (true) or 130 (false)
 ```csharp
 public bool Std430 { get; set; }
 ```
@@ -122,6 +139,7 @@ public bool Std430 { get; set; }
   
 <a name='GLOFC_GL4_GLLayoutStandards_Tags'></a>
 ## GLLayoutStandards.Tags Property
+List of tags for each position 
 ```csharp
 public System.Collections.Generic.List<object> Tags { get; set; }
 ```
@@ -131,6 +149,7 @@ public System.Collections.Generic.List<object> Tags { get; set; }
 ### Methods
 <a name='GLOFC_GL4_GLLayoutStandards_AddPosition(int)'></a>
 ## GLLayoutStandards.AddPosition(int) Method
+Add a new position manually
 ```csharp
 public void AddPosition(int pos);
 ```
@@ -141,6 +160,7 @@ public void AddPosition(int pos);
   
 <a name='GLOFC_GL4_GLLayoutStandards_AddTag(object)'></a>
 ## GLLayoutStandards.AddTag(object) Method
+Add a tag 
 ```csharp
 public void AddTag(object tag);
 ```
@@ -196,6 +216,7 @@ protected System.IntPtr AlignScalarPtr(int scalarsize);
   
 <a name='GLOFC_GL4_GLLayoutStandards_LeftAfterAlign(int)'></a>
 ## GLLayoutStandards.LeftAfterAlign(int) Method
+Number of bytes left in buffer from CurrentPos after aligning to this size
 ```csharp
 public int LeftAfterAlign(int size);
 ```
@@ -208,6 +229,7 @@ public int LeftAfterAlign(int size);
   
 <a name='GLOFC_GL4_GLLayoutStandards_ResetPositions()'></a>
 ## GLLayoutStandards.ResetPositions() Method
+Clear position list 
 ```csharp
 public void ResetPositions();
 ```

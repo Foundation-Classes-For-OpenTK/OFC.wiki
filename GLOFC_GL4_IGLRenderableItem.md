@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
 ## IGLRenderableItem Interface
 Renderable item interface
 ```csharp
@@ -7,7 +7,7 @@ public interface IGLRenderableItem
 ```
 
 Derived  
-&#8627; [GLRenderableItem](GLOFC_GL4_GLRenderableItem.md 'GLOFC.GL4.GLRenderableItem')  
+&#8627; [GLRenderableItem](GLOFC_GL4_GLRenderableItem 'GLOFC.GL4.GLRenderableItem')  
 ### Properties
 <a name='GLOFC_GL4_IGLRenderableItem_DrawCount'></a>
 ## IGLRenderableItem.DrawCount Property
@@ -34,7 +34,7 @@ Optional render data to bind
 GLOFC.GL4.IGLRenderItemData RenderData { get; set; }
 ```
 #### Property Value
-[IGLRenderItemData](GLOFC_GL4_IGLRenderItemData.md 'GLOFC.GL4.IGLRenderItemData')
+[IGLRenderItemData](GLOFC_GL4_IGLRenderItemData 'GLOFC.GL4.IGLRenderItemData')
   
 <a name='GLOFC_GL4_IGLRenderableItem_RenderState'></a>
 ## IGLRenderableItem.RenderState Property
@@ -43,7 +43,7 @@ Optional (but normally set) RenderState to enforce on draw
 GLOFC.GL4.GLRenderState RenderState { get; set; }
 ```
 #### Property Value
-[GLRenderState](GLOFC_GL4_GLRenderState.md 'GLOFC.GL4.GLRenderState')
+[GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')
   
 <a name='GLOFC_GL4_IGLRenderableItem_Visible'></a>
 ## IGLRenderableItem.Visible Property
@@ -63,10 +63,10 @@ void Bind(GLOFC.GL4.GLRenderState rc, GLOFC.GL4.IGLProgramShader shader, GLOFC.G
 ```
 #### Parameters
 <a name='GLOFC_GL4_IGLRenderableItem_Bind(GLOFC_GL4_GLRenderState_GLOFC_GL4_IGLProgramShader_GLOFC_GLMatrixCalc)_rc'></a>
-`rc` [GLRenderState](GLOFC_GL4_GLRenderState.md 'GLOFC.GL4.GLRenderState')  
+`rc` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
   
 <a name='GLOFC_GL4_IGLRenderableItem_Bind(GLOFC_GL4_GLRenderState_GLOFC_GL4_IGLProgramShader_GLOFC_GLMatrixCalc)_shader'></a>
-`shader` [IGLProgramShader](GLOFC_GL4_IGLProgramShader.md 'GLOFC.GL4.IGLProgramShader')  
+`shader` [IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader')  
   
 <a name='GLOFC_GL4_IGLRenderableItem_Bind(GLOFC_GL4_GLRenderState_GLOFC_GL4_IGLProgramShader_GLOFC_GLMatrixCalc)_c'></a>
 `c` [GLOFC.GLMatrixCalc](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GLMatrixCalc 'GLOFC.GLMatrixCalc')  

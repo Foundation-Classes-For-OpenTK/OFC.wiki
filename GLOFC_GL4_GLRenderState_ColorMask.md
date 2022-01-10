@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4').[GLRenderState](GLOFC_GL4_GLRenderState.md 'GLOFC.GL4.GLRenderState')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4').[GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')
 ## GLRenderState.ColorMask Enum
 Colour Mask flags 
 ```csharp

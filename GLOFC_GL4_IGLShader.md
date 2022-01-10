@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
 ## IGLShader Interface
 Shader Interface. All shaders inherit from this 
 ```csharp
@@ -8,8 +8,8 @@ System.IDisposable
 ```
 
 Derived  
-&#8627; [IGLPipelineComponentShader](GLOFC_GL4_IGLPipelineComponentShader.md 'GLOFC.GL4.IGLPipelineComponentShader')  
-&#8627; [IGLProgramShader](GLOFC_GL4_IGLProgramShader.md 'GLOFC.GL4.IGLProgramShader')  
+&#8627; [IGLPipelineComponentShader](GLOFC_GL4_IGLPipelineComponentShader 'GLOFC.GL4.IGLPipelineComponentShader')  
+&#8627; [IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader')  
 
 Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Properties

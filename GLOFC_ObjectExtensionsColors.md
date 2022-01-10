@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC](index.md#GLOFC 'GLOFC')
+#### [GLOFC](index 'index')
+### [GLOFC](index#GLOFC 'GLOFC')
 ## ObjectExtensionsColors Class
 Static extensions for helping with Color  
 ```csharp
@@ -10,8 +10,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Methods
 <a name='GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)'></a>
 ## ObjectExtensionsColors.Average(Color, Color, float) Method
-Average two [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color') objects together, complete with alpha, with [ratio](GLOFC_ObjectExtensionsColors.md#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_ratio 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).ratio')  
-determining the ratio of the original color to the [other](GLOFC_ObjectExtensionsColors.md#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_other 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).other')[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color').  
+Average two [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color') objects together, complete with alpha, with [ratio](GLOFC_ObjectExtensionsColors#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_ratio 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).ratio')  
+determining the ratio of the original color to the [other](GLOFC_ObjectExtensionsColors#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_other 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).other')[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color').  
 ```csharp
 public static System.Drawing.Color Average(this System.Drawing.Color c, System.Drawing.Color other, float ratio=0.5f);
 ```
@@ -27,14 +27,14 @@ The [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Dr
 <a name='GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_ratio'></a>
 `ratio` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 (0.0f-1.0f) The strength of the original [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color') in the resulting value. 1.0f means  
-            all original, while 0.0f means all [other](GLOFC_ObjectExtensionsColors.md#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_other 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).other'), with 0.5f being an equal mix between the two.
+            all original, while 0.0f means all [other](GLOFC_ObjectExtensionsColors#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_other 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).other'), with 0.5f being an equal mix between the two.
   
 #### Returns
 [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')  
-The average of the two [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')s given the ratio specified by [ratio](GLOFC_ObjectExtensionsColors.md#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_ratio 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).ratio').
+The average of the two [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')s given the ratio specified by [ratio](GLOFC_ObjectExtensionsColors#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_ratio 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).ratio').
 #### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
-If [ratio](GLOFC_ObjectExtensionsColors.md#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_ratio 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).ratio') is NaN.
+If [ratio](GLOFC_ObjectExtensionsColors#GLOFC_ObjectExtensionsColors_Average(System_Drawing_Color_System_Drawing_Color_float)_ratio 'GLOFC.ObjectExtensionsColors.Average(System.Drawing.Color, System.Drawing.Color, float).ratio') is NaN.
   
 <a name='GLOFC_ObjectExtensionsColors_InvertBrightness(System_Drawing_Color_float)'></a>
 ## ObjectExtensionsColors.InvertBrightness(Color, float) Method
@@ -100,7 +100,7 @@ public static bool IsSemiTransparent(this System.Drawing.Color c);
   
 <a name='GLOFC_ObjectExtensionsColors_Multiply(System_Drawing_Color_float)'></a>
 ## ObjectExtensionsColors.Multiply(Color, float) Method
-Multiply a color. That is, brighten or darken all three channels by the same [amount](GLOFC_ObjectExtensionsColors.md#GLOFC_ObjectExtensionsColors_Multiply(System_Drawing_Color_float)_amount 'GLOFC.ObjectExtensionsColors.Multiply(System.Drawing.Color, float).amount'), without modification to the alpha channel.  
+Multiply a color. That is, brighten or darken all three channels by the same [amount](GLOFC_ObjectExtensionsColors#GLOFC_ObjectExtensionsColors_Multiply(System_Drawing_Color_float)_amount 'GLOFC.ObjectExtensionsColors.Multiply(System.Drawing.Color, float).amount'), without modification to the alpha channel.  
 ```csharp
 public static System.Drawing.Color Multiply(this System.Drawing.Color c, float amount=1f);
 ```
@@ -116,7 +116,7 @@ The color.
   
 #### Returns
 [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')  
-The multiplied color with the new brightness. If [amount](GLOFC_ObjectExtensionsColors.md#GLOFC_ObjectExtensionsColors_Multiply(System_Drawing_Color_float)_amount 'GLOFC.ObjectExtensionsColors.Multiply(System.Drawing.Color, float).amount') is  
+The multiplied color with the new brightness. If [amount](GLOFC_ObjectExtensionsColors#GLOFC_ObjectExtensionsColors_Multiply(System_Drawing_Color_float)_amount 'GLOFC.ObjectExtensionsColors.Multiply(System.Drawing.Color, float).amount') is  
             `float.NaN`, the value returned will be unchanged.
 ### Remarks
 Any components with a zero value (such as Black) will always return a zero value component.

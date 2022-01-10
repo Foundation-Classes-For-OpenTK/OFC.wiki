@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC](index.md#GLOFC 'GLOFC')
+#### [GLOFC](index 'index')
+### [GLOFC](index#GLOFC 'GLOFC')
 ## GLStaticsMatrix4 Class
 ```csharp
 public static class GLStaticsMatrix4

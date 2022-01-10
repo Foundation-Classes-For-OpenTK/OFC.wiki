@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
 ## GLProgram Class
 This is the base for all programs  
              programs hold GLShaders which are compiled and linked into the Program  
@@ -32,7 +32,7 @@ public GLProgram(byte[] bin, OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 `bin` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='GLOFC_GL4_GLProgram_GLProgram(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
   
 ### Properties
@@ -74,7 +74,7 @@ public string Compile(OpenTK.Graphics.OpenGL4.ShaderType st, string codelisting,
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_st'></a>
-`st` [OpenTK.Graphics.OpenGL4.ShaderType](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`st` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
 Shader type,Fragment, Vertex etc 
   
 <a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_codelisting'></a>
@@ -109,7 +109,7 @@ public byte[] GetBinary(out OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLProgram_GetBinary(OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
 #### Returns
 [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
@@ -130,7 +130,7 @@ Set to true to allow for pipeline shaders
 List of varyings to report
   
 <a name='GLOFC_GL4_GLProgram_Link(bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varymode'></a>
-`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.TransformFeedbackMode 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
+`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.google.com/search?q=opengl+TransformFeedbackMode 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
 How to write the varying to the buffer
   
 <a name='GLOFC_GL4_GLProgram_Link(bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_wantbinary'></a>
@@ -151,7 +151,7 @@ public void Load(byte[] bin, OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 `bin` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='GLOFC_GL4_GLProgram_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
   
 <a name='GLOFC_GL4_GLProgram_Use()'></a>

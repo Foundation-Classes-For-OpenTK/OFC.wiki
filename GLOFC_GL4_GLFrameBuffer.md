@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
 ## GLFrameBuffer Class
 Frame Buffer object, for drawing into 
 ```csharp
@@ -63,7 +63,7 @@ public void AttachColor(GLOFC.GL4.GLRenderBuffer r, int colourtarget);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLRenderBuffer_int)_r'></a>
-`r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer.md 'GLOFC.GL4.GLRenderBuffer')  
+`r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer 'GLOFC.GL4.GLRenderBuffer')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLRenderBuffer_int)_colourtarget'></a>
 `colourtarget` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -131,7 +131,7 @@ public void AttachDepth(GLOFC.GL4.GLRenderBuffer r);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_AttachDepth(GLOFC_GL4_GLRenderBuffer)_r'></a>
-`r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer.md 'GLOFC.GL4.GLRenderBuffer')  
+`r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer 'GLOFC.GL4.GLRenderBuffer')  
   
   
 <a name='GLOFC_GL4_GLFrameBuffer_AttachDepth(GLOFC_GL4_GLTexture2D_int)'></a>
@@ -156,7 +156,7 @@ public void AttachDepthStensil(GLOFC.GL4.GLRenderBuffer r);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_AttachDepthStensil(GLOFC_GL4_GLRenderBuffer)_r'></a>
-`r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer.md 'GLOFC.GL4.GLRenderBuffer')  
+`r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer 'GLOFC.GL4.GLRenderBuffer')  
   
   
 <a name='GLOFC_GL4_GLFrameBuffer_AttachDepthStensil(GLOFC_GL4_GLTexture2D_int)'></a>
@@ -181,7 +181,7 @@ public void AttachStensil(GLOFC.GL4.GLRenderBuffer r);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_AttachStensil(GLOFC_GL4_GLRenderBuffer)_r'></a>
-`r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer.md 'GLOFC.GL4.GLRenderBuffer')  
+`r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer 'GLOFC.GL4.GLRenderBuffer')  
   
   
 <a name='GLOFC_GL4_GLFrameBuffer_AttachStensil(GLOFC_GL4_GLTexture2D_int)'></a>
@@ -227,10 +227,10 @@ public void Blit(GLOFC.GL4.GLFrameBuffer read, OpenTK.Graphics.OpenGL4.ReadBuffe
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_read'></a>
-`read` [GLFrameBuffer](GLOFC_GL4_GLFrameBuffer.md 'GLOFC.GL4.GLFrameBuffer')  
+`read` [GLFrameBuffer](GLOFC_GL4_GLFrameBuffer 'GLOFC.GL4.GLFrameBuffer')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_src'></a>
-`src` [OpenTK.Graphics.OpenGL4.ReadBufferMode](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.ReadBufferMode 'OpenTK.Graphics.OpenGL4.ReadBufferMode')  
+`src` [OpenTK.Graphics.OpenGL4.ReadBufferMode](https://www.google.com/search?q=opengl+ReadBufferMode 'OpenTK.Graphics.OpenGL4.ReadBufferMode')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_x0'></a>
 `x0` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -257,10 +257,10 @@ public void Blit(GLOFC.GL4.GLFrameBuffer read, OpenTK.Graphics.OpenGL4.ReadBuffe
 `dy1` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_mask'></a>
-`mask` [OpenTK.Graphics.OpenGL4.ClearBufferMask](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.ClearBufferMask 'OpenTK.Graphics.OpenGL4.ClearBufferMask')  
+`mask` [OpenTK.Graphics.OpenGL4.ClearBufferMask](https://www.google.com/search?q=opengl+ClearBufferMask 'OpenTK.Graphics.OpenGL4.ClearBufferMask')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_filt'></a>
-`filt` [OpenTK.Graphics.OpenGL4.BlitFramebufferFilter](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BlitFramebufferFilter 'OpenTK.Graphics.OpenGL4.BlitFramebufferFilter')  
+`filt` [OpenTK.Graphics.OpenGL4.BlitFramebufferFilter](https://www.google.com/search?q=opengl+BlitFramebufferFilter 'OpenTK.Graphics.OpenGL4.BlitFramebufferFilter')  
   
   
 <a name='GLOFC_GL4_GLFrameBuffer_Dispose()'></a>
@@ -280,10 +280,10 @@ public OpenTK.Graphics.OpenGL4.FramebufferStatus GetStatus(OpenTK.Graphics.OpenG
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_GetStatus(OpenTK_Graphics_OpenGL4_FramebufferTarget)_tb'></a>
-`tb` [OpenTK.Graphics.OpenGL4.FramebufferTarget](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.FramebufferTarget 'OpenTK.Graphics.OpenGL4.FramebufferTarget')  
+`tb` [OpenTK.Graphics.OpenGL4.FramebufferTarget](https://www.google.com/search?q=opengl+FramebufferTarget 'OpenTK.Graphics.OpenGL4.FramebufferTarget')  
   
 #### Returns
-[OpenTK.Graphics.OpenGL4.FramebufferStatus](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.FramebufferStatus 'OpenTK.Graphics.OpenGL4.FramebufferStatus')  
+[OpenTK.Graphics.OpenGL4.FramebufferStatus](https://www.google.com/search?q=opengl+FramebufferStatus 'OpenTK.Graphics.OpenGL4.FramebufferStatus')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)'></a>
 ## GLFrameBuffer.ReadPixels(ReadBufferMode, int, int, int, int, PixelFormat, PixelType, int) Method
@@ -293,7 +293,7 @@ public void ReadPixels(OpenTK.Graphics.OpenGL4.ReadBufferMode src, int x0, int y
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_src'></a>
-`src` [OpenTK.Graphics.OpenGL4.ReadBufferMode](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.ReadBufferMode 'OpenTK.Graphics.OpenGL4.ReadBufferMode')  
+`src` [OpenTK.Graphics.OpenGL4.ReadBufferMode](https://www.google.com/search?q=opengl+ReadBufferMode 'OpenTK.Graphics.OpenGL4.ReadBufferMode')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_x0'></a>
 `x0` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -308,10 +308,10 @@ public void ReadPixels(OpenTK.Graphics.OpenGL4.ReadBufferMode src, int x0, int y
 `y1` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_format'></a>
-`format` [OpenTK.Graphics.OpenGL4.PixelFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.PixelFormat 'OpenTK.Graphics.OpenGL4.PixelFormat')  
+`format` [OpenTK.Graphics.OpenGL4.PixelFormat](https://www.google.com/search?q=opengl+PixelFormat 'OpenTK.Graphics.OpenGL4.PixelFormat')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_type'></a>
-`type` [OpenTK.Graphics.OpenGL4.PixelType](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.PixelType 'OpenTK.Graphics.OpenGL4.PixelType')  
+`type` [OpenTK.Graphics.OpenGL4.PixelType](https://www.google.com/search?q=opengl+PixelType 'OpenTK.Graphics.OpenGL4.PixelType')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_bufsize'></a>
 `bufsize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  

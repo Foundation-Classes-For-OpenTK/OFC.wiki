@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
 ## GLBuffer Class
 Local data block, writable in Vectors etc, supports std140 and std430  
             you can use Allocate then Fill direct  
@@ -9,13 +9,13 @@ public class GLBuffer : GLOFC.GL4.GLLayoutStandards,
 System.IDisposable
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards.md 'GLOFC.GL4.GLLayoutStandards') &#129106; GLBuffer  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards 'GLOFC.GL4.GLLayoutStandards') &#129106; GLBuffer  
 
 Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Constructors
 <a name='GLOFC_GL4_GLBuffer_GLBuffer(bool)'></a>
 ## GLBuffer.GLBuffer(bool) Constructor
-Create an empty buffer of this standard
+Create an empty buffer of this standard, default is std130. Standard defines the layout of members of the buffer. See OpenGL
 ```csharp
 public GLBuffer(bool std430=false);
 ```
@@ -38,7 +38,7 @@ public GLBuffer(int allocatesize, bool std430=false, OpenTK.Graphics.OpenGL4.Buf
 `std430` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLBuffer_GLBuffer(int_bool_OpenTK_Graphics_OpenGL4_BufferUsageHint)_hint'></a>
-`hint` [OpenTK.Graphics.OpenGL4.BufferUsageHint](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BufferUsageHint 'OpenTK.Graphics.OpenGL4.BufferUsageHint')  
+`hint` [OpenTK.Graphics.OpenGL4.BufferUsageHint](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBufferData.xhtml 'OpenTK.Graphics.OpenGL4.BufferUsageHint')  
   
   
 ### Fields
@@ -104,7 +104,7 @@ public void AllocateBytes(int bytessize, OpenTK.Graphics.OpenGL4.BufferUsageHint
 `bytessize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLBuffer_AllocateBytes(int_OpenTK_Graphics_OpenGL4_BufferUsageHint)_hint'></a>
-`hint` [OpenTK.Graphics.OpenGL4.BufferUsageHint](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BufferUsageHint 'OpenTK.Graphics.OpenGL4.BufferUsageHint')  
+`hint` [OpenTK.Graphics.OpenGL4.BufferUsageHint](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBufferData.xhtml 'OpenTK.Graphics.OpenGL4.BufferUsageHint')  
   
   
 <a name='GLOFC_GL4_GLBuffer_AllocateFill(byte__)'></a>
@@ -243,7 +243,7 @@ public void Bind(int bindingindex, OpenTK.Graphics.OpenGL4.BufferRangeTarget tgr
 `bindingindex` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLBuffer_Bind(int_OpenTK_Graphics_OpenGL4_BufferRangeTarget)_tgr'></a>
-`tgr` [OpenTK.Graphics.OpenGL4.BufferRangeTarget](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BufferRangeTarget 'OpenTK.Graphics.OpenGL4.BufferRangeTarget')  
+`tgr` [OpenTK.Graphics.OpenGL4.BufferRangeTarget](https://www.google.com/search?q=opengl+BufferRangeTarget 'OpenTK.Graphics.OpenGL4.BufferRangeTarget')  
   
   
 <a name='GLOFC_GL4_GLBuffer_BindElement()'></a>
@@ -302,7 +302,7 @@ public void CopyTo(GLOFC.GL4.GLBuffer other, int startpos, int otherpos, int len
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLBuffer_CopyTo(GLOFC_GL4_GLBuffer_int_int_int_OpenTK_Graphics_OpenGL4_BufferUsageHint)_other'></a>
-`other` [GLBuffer](GLOFC_GL4_GLBuffer.md 'GLOFC.GL4.GLBuffer')  
+`other` [GLBuffer](GLOFC_GL4_GLBuffer 'GLOFC.GL4.GLBuffer')  
 Other buffer
   
 <a name='GLOFC_GL4_GLBuffer_CopyTo(GLOFC_GL4_GLBuffer_int_int_int_OpenTK_Graphics_OpenGL4_BufferUsageHint)_startpos'></a>
@@ -318,7 +318,7 @@ Position to store it in other buffer
 Copy length
   
 <a name='GLOFC_GL4_GLBuffer_CopyTo(GLOFC_GL4_GLBuffer_int_int_int_OpenTK_Graphics_OpenGL4_BufferUsageHint)_hint'></a>
-`hint` [OpenTK.Graphics.OpenGL4.BufferUsageHint](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BufferUsageHint 'OpenTK.Graphics.OpenGL4.BufferUsageHint')  
+`hint` [OpenTK.Graphics.OpenGL4.BufferUsageHint](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBufferData.xhtml 'OpenTK.Graphics.OpenGL4.BufferUsageHint')  
   
   
 <a name='GLOFC_GL4_GLBuffer_Dispose()'></a>
@@ -891,7 +891,7 @@ public void Resize(int newlength, OpenTK.Graphics.OpenGL4.BufferUsageHint hint=O
 `newlength` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLBuffer_Resize(int_OpenTK_Graphics_OpenGL4_BufferUsageHint)_hint'></a>
-`hint` [OpenTK.Graphics.OpenGL4.BufferUsageHint](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BufferUsageHint 'OpenTK.Graphics.OpenGL4.BufferUsageHint')  
+`hint` [OpenTK.Graphics.OpenGL4.BufferUsageHint](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBufferData.xhtml 'OpenTK.Graphics.OpenGL4.BufferUsageHint')  
   
   
 <a name='GLOFC_GL4_GLBuffer_Skip(int)'></a>
@@ -934,7 +934,7 @@ public void StartWrite(int fillpos, int datasize=0, OpenTK.Graphics.OpenGL4.Buff
 `datasize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLBuffer_StartWrite(int_int_OpenTK_Graphics_OpenGL4_BufferAccessMask)_bufferaccessmask'></a>
-`bufferaccessmask` [OpenTK.Graphics.OpenGL4.BufferAccessMask](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BufferAccessMask 'OpenTK.Graphics.OpenGL4.BufferAccessMask')  
+`bufferaccessmask` [OpenTK.Graphics.OpenGL4.BufferAccessMask](https://www.google.com/search?q=opengl+BufferAccessMask 'OpenTK.Graphics.OpenGL4.BufferAccessMask')  
   
   
 <a name='GLOFC_GL4_GLBuffer_StopReadWrite()'></a>

@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC](index.md#GLOFC 'GLOFC')
+#### [GLOFC](index 'index')
+### [GLOFC](index#GLOFC 'GLOFC')
 ## GLStatics Class
 GL Statics functions are generic to GL as a whole (not specifically for GL4).  Most of these are used by the render state so you don't have to control them manually.  
 Extensions and HasExtensions is useful to know if your GL has a specific GL extension.  
@@ -32,7 +32,7 @@ public static void ClearBuffer(OpenTK.Graphics.OpenGL.ClearBufferMask mask);
 ```
 #### Parameters
 <a name='GLOFC_GLStatics_ClearBuffer(OpenTK_Graphics_OpenGL_ClearBufferMask)_mask'></a>
-`mask` [OpenTK.Graphics.OpenGL.ClearBufferMask](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL.ClearBufferMask 'OpenTK.Graphics.OpenGL.ClearBufferMask')  
+`mask` [OpenTK.Graphics.OpenGL.ClearBufferMask](https://www.google.com/search?q=opengl+ClearBufferMask 'OpenTK.Graphics.OpenGL.ClearBufferMask')  
   
   
 <a name='GLOFC_GLStatics_ClearDepthBuffer()'></a>
@@ -99,7 +99,7 @@ public static bool EnableDebug(OpenTK.Graphics.OpenGL.DebugProc p);
 ```
 #### Parameters
 <a name='GLOFC_GLStatics_EnableDebug(OpenTK_Graphics_OpenGL_DebugProc)_p'></a>
-`p` [OpenTK.Graphics.OpenGL.DebugProc](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL.DebugProc 'OpenTK.Graphics.OpenGL.DebugProc')  
+`p` [OpenTK.Graphics.OpenGL.DebugProc](https://www.google.com/search?q=opengl+DebugProc 'OpenTK.Graphics.OpenGL.DebugProc')  
   
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -179,7 +179,7 @@ public static void SetEnable(OpenTK.Graphics.OpenGL.EnableCap c, bool state);
 ```
 #### Parameters
 <a name='GLOFC_GLStatics_SetEnable(OpenTK_Graphics_OpenGL_EnableCap_bool)_c'></a>
-`c` [OpenTK.Graphics.OpenGL.EnableCap](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL.EnableCap 'OpenTK.Graphics.OpenGL.EnableCap')  
+`c` [OpenTK.Graphics.OpenGL.EnableCap](https://www.google.com/search?q=opengl+EnableCap 'OpenTK.Graphics.OpenGL.EnableCap')  
   
 <a name='GLOFC_GLStatics_SetEnable(OpenTK_Graphics_OpenGL_EnableCap_bool)_state'></a>
 `state` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

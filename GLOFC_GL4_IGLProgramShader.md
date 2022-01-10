@@ -1,5 +1,5 @@
-#### [GLOFC](index.md 'index')
-### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](index 'index')
+### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
 ## IGLProgramShader Interface
 Program Shader Interface 
 ```csharp
@@ -8,7 +8,7 @@ GLOFC.GL4.IGLShader,
 System.IDisposable
 ```
 
-Implements [IGLShader](GLOFC_GL4_IGLShader.md 'GLOFC.GL4.IGLShader'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
+Implements [IGLShader](GLOFC_GL4_IGLShader 'GLOFC.GL4.IGLShader'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Properties
 <a name='GLOFC_GL4_IGLProgramShader_Enable'></a>
 ## IGLProgramShader.Enable Property
@@ -26,7 +26,7 @@ Called when shader is removed.
 System.Action<GLOFC.GL4.IGLProgramShader> FinishAction { get; set; }
 ```
 #### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[IGLProgramShader](GLOFC_GL4_IGLProgramShader.md 'GLOFC.GL4.IGLProgramShader')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
 <a name='GLOFC_GL4_IGLProgramShader_Name'></a>
 ## IGLProgramShader.Name Property
@@ -44,7 +44,7 @@ Called when shader starts.
 System.Action<GLOFC.GL4.IGLProgramShader,GLOFC.GLMatrixCalc> StartAction { get; set; }
 ```
 #### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[IGLProgramShader](GLOFC_GL4_IGLProgramShader.md 'GLOFC.GL4.IGLProgramShader')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLOFC.GLMatrixCalc](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GLMatrixCalc 'GLOFC.GLMatrixCalc')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLOFC.GLMatrixCalc](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GLMatrixCalc 'GLOFC.GLMatrixCalc')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 ### Methods
 <a name='GLOFC_GL4_IGLProgramShader_GetBinary(OpenTK_Graphics_OpenGL4_BinaryFormat)'></a>
@@ -55,7 +55,7 @@ byte[] GetBinary(out OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 ```
 #### Parameters
 <a name='GLOFC_GL4_IGLProgramShader_GetBinary(OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
 #### Returns
 [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
@@ -72,7 +72,7 @@ T GetShader<T>()
 `T`  
   
 #### Returns
-[T](GLOFC_GL4_IGLProgramShader.md#GLOFC_GL4_IGLProgramShader_GetShader_T_()_T 'GLOFC.GL4.IGLProgramShader.GetShader&lt;T&gt;().T')  
+[T](GLOFC_GL4_IGLProgramShader#GLOFC_GL4_IGLProgramShader_GetShader_T_()_T 'GLOFC.GL4.IGLProgramShader.GetShader&lt;T&gt;().T')  
   
 <a name='GLOFC_GL4_IGLProgramShader_GetShader_T_(OpenTK_Graphics_OpenGL4_ShaderType)'></a>
 ## IGLProgramShader.GetShader&lt;T&gt;(ShaderType) Method
@@ -87,10 +87,10 @@ T GetShader<T>(OpenTK.Graphics.OpenGL4.ShaderType st)
   
 #### Parameters
 <a name='GLOFC_GL4_IGLProgramShader_GetShader_T_(OpenTK_Graphics_OpenGL4_ShaderType)_st'></a>
-`st` [OpenTK.Graphics.OpenGL4.ShaderType](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`st` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
   
 #### Returns
-[T](GLOFC_GL4_IGLProgramShader.md#GLOFC_GL4_IGLProgramShader_GetShader_T_(OpenTK_Graphics_OpenGL4_ShaderType)_T 'GLOFC.GL4.IGLProgramShader.GetShader&lt;T&gt;(OpenTK.Graphics.OpenGL4.ShaderType).T')  
+[T](GLOFC_GL4_IGLProgramShader#GLOFC_GL4_IGLProgramShader_GetShader_T_(OpenTK_Graphics_OpenGL4_ShaderType)_T 'GLOFC.GL4.IGLProgramShader.GetShader&lt;T&gt;(OpenTK.Graphics.OpenGL4.ShaderType).T')  
   
 <a name='GLOFC_GL4_IGLProgramShader_GetShader(OpenTK_Graphics_OpenGL4_ShaderType)'></a>
 ## IGLProgramShader.GetShader(ShaderType) Method
@@ -100,10 +100,10 @@ GLOFC.GL4.IGLShader GetShader(OpenTK.Graphics.OpenGL4.ShaderType st);
 ```
 #### Parameters
 <a name='GLOFC_GL4_IGLProgramShader_GetShader(OpenTK_Graphics_OpenGL4_ShaderType)_st'></a>
-`st` [OpenTK.Graphics.OpenGL4.ShaderType](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`st` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
   
 #### Returns
-[IGLShader](GLOFC_GL4_IGLShader.md 'GLOFC.GL4.IGLShader')  
+[IGLShader](GLOFC_GL4_IGLShader 'GLOFC.GL4.IGLShader')  
   
 <a name='GLOFC_GL4_IGLProgramShader_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)'></a>
 ## IGLProgramShader.Load(byte[], BinaryFormat) Method
@@ -116,6 +116,6 @@ void Load(byte[] bin, OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 `bin` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='GLOFC_GL4_IGLProgramShader_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
   
