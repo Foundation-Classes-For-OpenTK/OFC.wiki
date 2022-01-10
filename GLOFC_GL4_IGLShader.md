@@ -1,0 +1,43 @@
+#### [GLOFC](index.md 'index')
+### [GLOFC.GL4](index.md#GLOFC_GL4 'GLOFC.GL4')
+## IGLShader Interface
+Shader Interface. All shaders inherit from this 
+```csharp
+public interface IGLShader :
+System.IDisposable
+```
+
+Derived  
+&#8627; [IGLPipelineComponentShader](GLOFC_GL4_IGLPipelineComponentShader.md 'GLOFC.GL4.IGLPipelineComponentShader')  
+&#8627; [IGLProgramShader](GLOFC_GL4_IGLProgramShader.md 'GLOFC.GL4.IGLProgramShader')  
+
+Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
+### Properties
+<a name='GLOFC_GL4_IGLShader_Id'></a>
+## IGLShader.Id Property
+GL ID
+```csharp
+int Id { get; }
+```
+#### Property Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
+### Methods
+<a name='GLOFC_GL4_IGLShader_Finish()'></a>
+## IGLShader.Finish() Method
+Called at shader removal, clean up
+```csharp
+void Finish();
+```
+  
+<a name='GLOFC_GL4_IGLShader_Start(GLOFC_GLMatrixCalc)'></a>
+## IGLShader.Start(GLMatrixCalc) Method
+Called at shader start, do work at this point
+```csharp
+void Start(GLOFC.GLMatrixCalc c);
+```
+#### Parameters
+<a name='GLOFC_GL4_IGLShader_Start(GLOFC_GLMatrixCalc)_c'></a>
+`c` [GLOFC.GLMatrixCalc](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GLMatrixCalc 'GLOFC.GLMatrixCalc')  
+  
+  
