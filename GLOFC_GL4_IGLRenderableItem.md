@@ -8,6 +8,7 @@ public interface IGLRenderableItem
 
 Derived  
 &#8627; [GLRenderableItem](GLOFC_GL4_GLRenderableItem 'GLOFC.GL4.GLRenderableItem')  
+&#8627; [GLOperationsBase](GLOFC_GL4_Operations_GLOperationsBase 'GLOFC.GL4.Operations.GLOperationsBase')  
 ### Properties
 <a name='GLOFC_GL4_IGLRenderableItem_DrawCount'></a>
 ## IGLRenderableItem.DrawCount Property
@@ -69,7 +70,7 @@ void Bind(GLOFC.GL4.GLRenderState rc, GLOFC.GL4.IGLProgramShader shader, GLOFC.G
 `shader` [IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader')  
   
 <a name='GLOFC_GL4_IGLRenderableItem_Bind(GLOFC_GL4_GLRenderState_GLOFC_GL4_IGLProgramShader_GLOFC_GLMatrixCalc)_c'></a>
-`c` [GLOFC.GLMatrixCalc](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GLMatrixCalc 'GLOFC.GLMatrixCalc')  
+`c` [GLMatrixCalc](GLOFC_GLMatrixCalc 'GLOFC.GLMatrixCalc')  
   
   
 <a name='GLOFC_GL4_IGLRenderableItem_Render()'></a>

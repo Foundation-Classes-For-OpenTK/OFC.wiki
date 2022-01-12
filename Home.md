@@ -8,9 +8,13 @@ Welcome to the OFC wiki!
 
 [[How to build a shader|How to build a shader]]
 
-[[Controller3D|Controller3D]]
 
-[[Simple Example|Simple Example]]
+Item lists..
 
-[[Controls|Controls]]
+simple render - no 3dcontroller, example code needed
+
+display controller
+
+controls
+
 

@@ -8,6 +8,9 @@ GLOFC.GL4.IGLShader,
 System.IDisposable
 ```
 
+Derived  
+&#8627; [GLShaderPipelineComponentShadersBase](GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase 'GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase')  
+
 Implements [IGLShader](GLOFC_GL4_IGLShader 'GLOFC.GL4.IGLShader'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Properties
 <a name='GLOFC_GL4_IGLPipelineComponentShader_References'></a>

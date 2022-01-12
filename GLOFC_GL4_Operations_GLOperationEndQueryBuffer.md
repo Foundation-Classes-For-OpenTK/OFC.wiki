@@ -1,0 +1,20 @@
+#### [GLOFC](index 'index')
+### [GLOFC.GL4.Operations](index#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
+## GLOperationEndQueryBuffer Class
+```csharp
+public class GLOperationEndQueryBuffer : GLOFC.GL4.Operations.GLOperationsBase
+```
+
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLOperationsBase](GLOFC_GL4_Operations_GLOperationsBase 'GLOFC.GL4.Operations.GLOperationsBase') &#129106; GLOperationEndQueryBuffer  
+### Methods
+<a name='GLOFC_GL4_Operations_GLOperationEndQueryBuffer_Execute(GLOFC_GLMatrixCalc)'></a>
+## GLOperationEndQueryBuffer.Execute(GLMatrixCalc) Method
+Called by render list and executes the operation 
+```csharp
+public override void Execute(GLOFC.GLMatrixCalc c);
+```
+#### Parameters
+<a name='GLOFC_GL4_Operations_GLOperationEndQueryBuffer_Execute(GLOFC_GLMatrixCalc)_c'></a>
+`c` [GLMatrixCalc](GLOFC_GLMatrixCalc 'GLOFC.GLMatrixCalc')  
+  
+  

@@ -199,7 +199,7 @@ TF: if set, do drawtransformfeedback.  Do not use any of the A,E,IA,IE,ICA,ICE v
 public GLOFC.GL4.GLTransformFeedbackObject TFObj { get; set; }
 ```
 #### Property Value
-[GLOFC.GL4.GLTransformFeedbackObject](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTransformFeedbackObject 'GLOFC.GL4.GLTransformFeedbackObject')
+[GLTransformFeedbackObject](GLOFC_GL4_GLTransformFeedbackObject 'GLOFC.GL4.GLTransformFeedbackObject')
   
 <a name='GLOFC_GL4_GLRenderableItem_TFStream'></a>
 ## GLRenderableItem.TFStream Property
@@ -247,7 +247,7 @@ public void Bind(GLOFC.GL4.GLRenderState currentstate, GLOFC.GL4.IGLProgramShade
 `shader` [IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader')  
   
 <a name='GLOFC_GL4_GLRenderableItem_Bind(GLOFC_GL4_GLRenderState_GLOFC_GL4_IGLProgramShader_GLOFC_GLMatrixCalc)_matrixcalc'></a>
-`matrixcalc` [GLOFC.GLMatrixCalc](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GLMatrixCalc 'GLOFC.GLMatrixCalc')  
+`matrixcalc` [GLMatrixCalc](GLOFC_GLMatrixCalc 'GLOFC.GLMatrixCalc')  
   
 
 Implements [Bind(GLRenderState, IGLProgramShader, GLMatrixCalc)](GLOFC_GL4_IGLRenderableItem#GLOFC_GL4_IGLRenderableItem_Bind(GLOFC_GL4_GLRenderState_GLOFC_GL4_IGLProgramShader_GLOFC_GLMatrixCalc) 'GLOFC.GL4.IGLRenderableItem.Bind(GLOFC.GL4.GLRenderState, GLOFC.GL4.IGLProgramShader, GLOFC.GLMatrixCalc)')  
@@ -332,7 +332,7 @@ public static GLOFC.GL4.GLRenderableItem CreateFloats(GLOFC.GL4.GLItemsList item
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateFloats(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_float___int_GLOFC_GL4_IGLRenderItemData_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateFloats(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_float___int_GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -364,7 +364,7 @@ public static GLOFC.GL4.GLRenderableItem CreateMatrix4(GLOFC.GL4.GLItemsList ite
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateMatrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateMatrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -402,7 +402,7 @@ public static GLOFC.GL4.GLRenderableItem CreateMatrix4(GLOFC.GL4.GLItemsList ite
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateMatrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Matrix4___int_GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateMatrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Matrix4___int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -498,7 +498,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector3Packed2(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector3Packed2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector3___OpenTK_Vector3_float_GLOFC_GL4_IGLRenderItemData_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector3Packed2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector3___OpenTK_Vector3_float_GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -532,7 +532,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4(GLOFC.GL4.GLItemsList ite
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_IGLRenderItemData_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -566,7 +566,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4(GLOFC.GL4.GLItemsList ite
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -595,7 +595,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Color4(GLOFC.GL4.GLItemsLi
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Color4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Graphics_Color4___GLOFC_GL4_IGLRenderItemData_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Color4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Graphics_Color4___GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -627,7 +627,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Matrix4(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -665,7 +665,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Matrix4(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -700,7 +700,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Matrix4(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Matrix4___GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Matrix4___GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -734,7 +734,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_int_GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -774,7 +774,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -808,7 +808,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2____GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2____GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -839,7 +839,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Indexed(GLOFC.GL4.G
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Indexed(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2___uint____GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Indexed(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2___uint____GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -872,7 +872,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Matrix4(GLOFC.GL4.G
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int_int_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int_int_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -926,7 +926,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Matrix4(GLOFC.GL4.G
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___OpenTK_Matrix4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___OpenTK_Matrix4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -970,7 +970,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Vector4(GLOFC.GL4.G
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1010,7 +1010,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Vector4(GLOFC.GL4.G
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2____OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2____OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1047,7 +1047,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLBuffer_GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLBuffer_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1084,7 +1084,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1127,7 +1127,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1164,7 +1164,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4(GLOFC.GL4.GLItemsL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1198,7 +1198,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4Buf2(GLOFC.GL4.GLIt
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Buf2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Buf2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1232,7 +1232,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4Vector2(GLOFC.GL4.G
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_int_OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_int_OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1275,7 +1275,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4Vector2(GLOFC.GL4.G
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int_int)_items'></a>
-`items` [GLOFC.GL4.GLItemsList](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLItemsList 'GLOFC.GL4.GLItemsList')  
+`items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int_int)_prim'></a>
 `prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
@@ -1323,7 +1323,7 @@ public void Execute(GLOFC.GL4.IGLProgramShader shader, GLOFC.GL4.GLRenderState g
 `glstate` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
   
 <a name='GLOFC_GL4_GLRenderableItem_Execute(GLOFC_GL4_IGLProgramShader_GLOFC_GL4_GLRenderState_GLOFC_GLMatrixCalc_GLOFC_GL4_GLRenderState_bool)_c'></a>
-`c` [GLOFC.GLMatrixCalc](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GLMatrixCalc 'GLOFC.GLMatrixCalc')  
+`c` [GLMatrixCalc](GLOFC_GLMatrixCalc 'GLOFC.GLMatrixCalc')  
   
 <a name='GLOFC_GL4_GLRenderableItem_Execute(GLOFC_GL4_IGLProgramShader_GLOFC_GL4_GLRenderState_GLOFC_GLMatrixCalc_GLOFC_GL4_GLRenderState_bool)_appliedstate'></a>
 `appliedstate` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  

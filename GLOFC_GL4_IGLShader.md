@@ -10,6 +10,11 @@ System.IDisposable
 Derived  
 &#8627; [IGLPipelineComponentShader](GLOFC_GL4_IGLPipelineComponentShader 'GLOFC.GL4.IGLPipelineComponentShader')  
 &#8627; [IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader')  
+&#8627; [GLOperationsBase](GLOFC_GL4_Operations_GLOperationsBase 'GLOFC.GL4.Operations.GLOperationsBase')  
+&#8627; [GLShaderCompute](GLOFC_GL4_Shaders_GLShaderCompute 'GLOFC.GL4.Shaders.GLShaderCompute')  
+&#8627; [GLShaderPipeline](GLOFC_GL4_Shaders_GLShaderPipeline 'GLOFC.GL4.Shaders.GLShaderPipeline')  
+&#8627; [GLShaderPipelineComponentShadersBase](GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase 'GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase')  
+&#8627; [GLShaderStandard](GLOFC_GL4_Shaders_GLShaderStandard 'GLOFC.GL4.Shaders.GLShaderStandard')  
 
 Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Properties
@@ -38,6 +43,6 @@ void Start(GLOFC.GLMatrixCalc c);
 ```
 #### Parameters
 <a name='GLOFC_GL4_IGLShader_Start(GLOFC_GLMatrixCalc)_c'></a>
-`c` [GLOFC.GLMatrixCalc](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GLMatrixCalc 'GLOFC.GLMatrixCalc')  
+`c` [GLMatrixCalc](GLOFC_GLMatrixCalc 'GLOFC.GLMatrixCalc')  
   
   

@@ -63,18 +63,18 @@ public void Add(GLOFC.GL4.GLShader s);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLProgram_Add(GLOFC_GL4_GLShader)_s'></a>
-`s` [GLOFC.GL4.GLShader](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLShader 'GLOFC.GL4.GLShader')  
+`s` [GLShader](GLOFC_GL4_GLShader 'GLOFC.GL4.GLShader')  
   
   
 <a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)'></a>
 ## GLProgram.Compile(ShaderType, string, object[], string) Method
 Compile the program  
 ```csharp
-public string Compile(OpenTK.Graphics.OpenGL4.ShaderType st, string codelisting, object[] constvalues=null, string completeoutfile=null);
+public string Compile(OpenTK.Graphics.OpenGL4.ShaderType shadertype, string codelisting, object[] constvalues=null, string completeoutfile=null);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_st'></a>
-`st` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_shadertype'></a>
+`shadertype` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
 Shader type,Fragment, Vertex etc 
   
 <a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_codelisting'></a>
@@ -83,7 +83,7 @@ The code
   
 <a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_constvalues'></a>
 `constvalues` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
-List of constant values to report. Set of {name,value}
+List of constant values to use. Set of {name,value} pairs
   
 <a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_completeoutfile'></a>
 `completeoutfile` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
@@ -91,6 +91,7 @@ If non null, output the post processed code listing to this file
   
 #### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Null string if sucessful, or error text
   
 <a name='GLOFC_GL4_GLProgram_Dispose()'></a>
 ## GLProgram.Dispose() Method
@@ -117,6 +118,7 @@ public byte[] GetBinary(out OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 <a name='GLOFC_GL4_GLProgram_Link(bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)'></a>
 ## GLProgram.Link(bool, string[], TransformFeedbackMode, bool) Method
 Link the program.  
+If you specify varyings, you must set up a buffer, and a start action of Gl.BindBuffer(GL.TRANSFORM_FEEDBACK_BUFFER,bufid) AND BeingTransformFeedback.  
 ```csharp
 public string Link(bool separable=false, string[] varyings=null, OpenTK.Graphics.OpenGL4.TransformFeedbackMode varymode=OpenTK.Graphics.OpenGL4.TransformFeedbackMode.InterleavedAttribs, bool wantbinary=false);
 ```

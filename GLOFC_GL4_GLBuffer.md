@@ -11,6 +11,9 @@ System.IDisposable
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards 'GLOFC.GL4.GLLayoutStandards') &#129106; GLBuffer  
 
+Derived  
+&#8627; [GLDataBlock](GLOFC_GL4_GLDataBlock 'GLOFC.GL4.GLDataBlock')  
+
 Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Constructors
 <a name='GLOFC_GL4_GLBuffer_GLBuffer(bool)'></a>
@@ -217,7 +220,7 @@ public void Bind(GLOFC.GL4.GLVertexArray va, int bindingindex, int start, int st
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_GLVertexArray_int_int_int_int)_va'></a>
-`va` [GLOFC.GL4.GLVertexArray](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLVertexArray 'GLOFC.GL4.GLVertexArray')  
+`va` [GLVertexArray](GLOFC_GL4_GLVertexArray 'GLOFC.GL4.GLVertexArray')  
   
 <a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_GLVertexArray_int_int_int_int)_bindingindex'></a>
 `bindingindex` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  

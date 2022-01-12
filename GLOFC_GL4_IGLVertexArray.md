@@ -7,6 +7,9 @@ public interface IGLVertexArray :
 System.IDisposable
 ```
 
+Derived  
+&#8627; [GLVertexArray](GLOFC_GL4_GLVertexArray 'GLOFC.GL4.GLVertexArray')  
+
 Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Properties
 <a name='GLOFC_GL4_IGLVertexArray_Id'></a>
