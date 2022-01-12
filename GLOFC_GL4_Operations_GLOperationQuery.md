@@ -13,7 +13,8 @@ Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/Syst
 ### Constructors
 <a name='GLOFC_GL4_Operations_GLOperationQuery_GLOperationQuery(OpenTK_Graphics_OpenGL4_QueryTarget_int_bool_GLOFC_GL4_GLBuffer)'></a>
 ## GLOperationQuery.GLOperationQuery(QueryTarget, int, bool, GLBuffer) Constructor
-Constructor, set up the query.See  <href>"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateQueries.xhtml"</href>
+Constructor, set up the query.   
+See <href>"https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateQueries.xhtml"</href>
 ```csharp
 public GLOperationQuery(OpenTK.Graphics.OpenGL4.QueryTarget target, int index=0, bool createnow=false, GLOFC.GL4.GLBuffer querybuffer=null);
 ```

@@ -16,16 +16,16 @@ System.IDisposable
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; GLShaderPipeline  
 
 Derived  
-&#8627; [GLColorShaderWithObjectTranslation](GLOFC_GL4_Shaders_Basic_GLColorShaderWithObjectTranslation 'GLOFC.GL4.Shaders.Basic.GLColorShaderWithObjectTranslation')  
-&#8627; [GLColorShaderWithWorldCoord](GLOFC_GL4_Shaders_Basic_GLColorShaderWithWorldCoord 'GLOFC.GL4.Shaders.Basic.GLColorShaderWithWorldCoord')  
-&#8627; [GLFixedColorShaderWithObjectTranslation](GLOFC_GL4_Shaders_Basic_GLFixedColorShaderWithObjectTranslation 'GLOFC.GL4.Shaders.Basic.GLFixedColorShaderWithObjectTranslation')  
-&#8627; [GLFixedColorShaderWithWorldCoord](GLOFC_GL4_Shaders_Basic_GLFixedColorShaderWithWorldCoord 'GLOFC.GL4.Shaders.Basic.GLFixedColorShaderWithWorldCoord')  
-&#8627; [GLTesselationShaderSinewaveAutoscaleLookatInstanced](GLOFC_GL4_Shaders_Basic_GLTesselationShaderSinewaveAutoscaleLookatInstanced 'GLOFC.GL4.Shaders.Basic.GLTesselationShaderSinewaveAutoscaleLookatInstanced')  
-&#8627; [GLTexturedShader2DBlendWithWorldCoord](GLOFC_GL4_Shaders_Basic_GLTexturedShader2DBlendWithWorldCoord 'GLOFC.GL4.Shaders.Basic.GLTexturedShader2DBlendWithWorldCoord')  
-&#8627; [GLTexturedShaderWithObjectCommonTranslation](GLOFC_GL4_Shaders_Basic_GLTexturedShaderWithObjectCommonTranslation 'GLOFC.GL4.Shaders.Basic.GLTexturedShaderWithObjectCommonTranslation')  
-&#8627; [GLTexturedShaderWithObjectTranslation](GLOFC_GL4_Shaders_Basic_GLTexturedShaderWithObjectTranslation 'GLOFC.GL4.Shaders.Basic.GLTexturedShaderWithObjectTranslation')  
-&#8627; [GLTexturedShaderWithWorldCoord](GLOFC_GL4_Shaders_Basic_GLTexturedShaderWithWorldCoord 'GLOFC.GL4.Shaders.Basic.GLTexturedShaderWithWorldCoord')  
-&#8627; [GLUniformColorShaderWithObjectTranslation](GLOFC_GL4_Shaders_Basic_GLUniformColorShaderWithObjectTranslation 'GLOFC.GL4.Shaders.Basic.GLUniformColorShaderWithObjectTranslation')  
+&#8627; [GLColorShaderObjectTranslation](GLOFC_GL4_Shaders_Basic_GLColorShaderObjectTranslation 'GLOFC.GL4.Shaders.Basic.GLColorShaderObjectTranslation')  
+&#8627; [GLColorShaderWorld](GLOFC_GL4_Shaders_Basic_GLColorShaderWorld 'GLOFC.GL4.Shaders.Basic.GLColorShaderWorld')  
+&#8627; [GLFixedColorShaderObjectTranslation](GLOFC_GL4_Shaders_Basic_GLFixedColorShaderObjectTranslation 'GLOFC.GL4.Shaders.Basic.GLFixedColorShaderObjectTranslation')  
+&#8627; [GLFixedColorShaderWorld](GLOFC_GL4_Shaders_Basic_GLFixedColorShaderWorld 'GLOFC.GL4.Shaders.Basic.GLFixedColorShaderWorld')  
+&#8627; [GLTesselationShaderSinewaveAutoscale](GLOFC_GL4_Shaders_Basic_GLTesselationShaderSinewaveAutoscale 'GLOFC.GL4.Shaders.Basic.GLTesselationShaderSinewaveAutoscale')  
+&#8627; [GLTexturedShader2DBlendWorld](GLOFC_GL4_Shaders_Basic_GLTexturedShader2DBlendWorld 'GLOFC.GL4.Shaders.Basic.GLTexturedShader2DBlendWorld')  
+&#8627; [GLTexturedShaderObjectCommonTranslation](GLOFC_GL4_Shaders_Basic_GLTexturedShaderObjectCommonTranslation 'GLOFC.GL4.Shaders.Basic.GLTexturedShaderObjectCommonTranslation')  
+&#8627; [GLTexturedShaderObjectTranslation](GLOFC_GL4_Shaders_Basic_GLTexturedShaderObjectTranslation 'GLOFC.GL4.Shaders.Basic.GLTexturedShaderObjectTranslation')  
+&#8627; [GLTexturedShaderWorld](GLOFC_GL4_Shaders_Basic_GLTexturedShaderWorld 'GLOFC.GL4.Shaders.Basic.GLTexturedShaderWorld')  
+&#8627; [GLUniformColorShaderObjectTranslation](GLOFC_GL4_Shaders_Basic_GLUniformColorShaderObjectTranslation 'GLOFC.GL4.Shaders.Basic.GLUniformColorShaderObjectTranslation')  
 
 Implements [IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader'), [IGLShader](GLOFC_GL4_IGLShader 'GLOFC.GL4.IGLShader'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Constructors
