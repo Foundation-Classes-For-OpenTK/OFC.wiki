@@ -20,7 +20,7 @@ public GLOperationBeginConditionalRender(int id, OpenTK.Graphics.OpenGL4.Conditi
 Specifies the name of an occlusion query object whose results are used to determine if the rendering commands are discarde
   
 <a name='GLOFC_GL4_Operations_GLOperationBeginConditionalRender_GLOperationBeginConditionalRender(int_OpenTK_Graphics_OpenGL4_ConditionalRenderType)_mode'></a>
-`mode` [OpenTK.Graphics.OpenGL4.ConditionalRenderType](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.ConditionalRenderType 'OpenTK.Graphics.OpenGL4.ConditionalRenderType')  
+`mode` [OpenTK.Graphics.OpenGL4.ConditionalRenderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBeginConditionalRender.xhtml 'OpenTK.Graphics.OpenGL4.ConditionalRenderType')  
 Specifies how this interprets the results of the occlusion query. 
   
   

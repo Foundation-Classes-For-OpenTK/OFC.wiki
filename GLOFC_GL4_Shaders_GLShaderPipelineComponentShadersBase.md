@@ -96,7 +96,7 @@ protected void CompileLink(OpenTK.Graphics.OpenGL4.ShaderType shadertype, string
 ```
 #### Parameters
 <a name='GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase_CompileLink(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string_string)_shadertype'></a>
-`shadertype` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`shadertype` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateShader.xhtml 'OpenTK.Graphics.OpenGL4.ShaderType')  
 Shader type,Fragment, Vertex etc 
   
 <a name='GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase_CompileLink(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string_string)_codelisting'></a>
@@ -112,7 +112,7 @@ List of constant values to use. Set of {name,value} pairs
 List of varyings to report
   
 <a name='GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase_CompileLink(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string_string)_varymode'></a>
-`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.google.com/search?q=opengl+TransformFeedbackMode 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
+`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTransformFeedbackVaryings.xhtml 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
 How to write the varying to the buffer
   
 <a name='GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase_CompileLink(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string_string)_saveable'></a>
@@ -154,7 +154,7 @@ public byte[] GetBinary(out OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 ```
 #### Parameters
 <a name='GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase_GetBinary(OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetProgramBinary.xhtml 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
 #### Returns
 [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
@@ -172,7 +172,7 @@ public void Load(byte[] bin, OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 `bin` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetProgramBinary.xhtml 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
 
 Implements [Load(byte[], BinaryFormat)](GLOFC_GL4_IGLPipelineComponentShader#GLOFC_GL4_IGLPipelineComponentShader_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat) 'GLOFC.GL4.IGLPipelineComponentShader.Load(byte[], OpenTK.Graphics.OpenGL4.BinaryFormat)')  

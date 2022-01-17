@@ -1,6 +1,8 @@
 #### [GLOFC](index 'index')
 ### [GLOFC.GL4.Operations](index#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
 ## GLOperationEndQueryBuffer Class
+Operation which unbinds the query buffer. Use if your writing the results of a query to a query buffer.  
+must be called to clear the query binding after all conditional work has been done.  
 ```csharp
 public class GLOperationEndQueryBuffer : GLOFC.GL4.Operations.GLOperationsBase
 ```

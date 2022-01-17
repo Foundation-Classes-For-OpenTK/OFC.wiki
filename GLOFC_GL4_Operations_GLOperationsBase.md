@@ -16,11 +16,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 
 Derived  
 &#8627; [GLOperationBeginConditionalRender](GLOFC_GL4_Operations_GLOperationBeginConditionalRender 'GLOFC.GL4.Operations.GLOperationBeginConditionalRender')  
-&#8627; [GLOperationBeginTransformFeedback](GLOFC_GL4_Operations_GLOperationBeginTransformFeedback 'GLOFC.GL4.Operations.GLOperationBeginTransformFeedback')  
 &#8627; [GLOperationClearBuffer](GLOFC_GL4_Operations_GLOperationClearBuffer 'GLOFC.GL4.Operations.GLOperationClearBuffer')  
 &#8627; [GLOperationClearDepthBuffer](GLOFC_GL4_Operations_GLOperationClearDepthBuffer 'GLOFC.GL4.Operations.GLOperationClearDepthBuffer')  
 &#8627; [GLOperationClearStencilBuffer](GLOFC_GL4_Operations_GLOperationClearStencilBuffer 'GLOFC.GL4.Operations.GLOperationClearStencilBuffer')  
-&#8627; [GLOperationEndConditional](GLOFC_GL4_Operations_GLOperationEndConditional 'GLOFC.GL4.Operations.GLOperationEndConditional')  
 &#8627; [GLOperationEndConditionalRender](GLOFC_GL4_Operations_GLOperationEndConditionalRender 'GLOFC.GL4.Operations.GLOperationEndConditionalRender')  
 &#8627; [GLOperationEndQuery](GLOFC_GL4_Operations_GLOperationEndQuery 'GLOFC.GL4.Operations.GLOperationEndQuery')  
 &#8627; [GLOperationEndQueryBuffer](GLOFC_GL4_Operations_GLOperationEndQueryBuffer 'GLOFC.GL4.Operations.GLOperationEndQueryBuffer')  
@@ -38,6 +36,7 @@ Derived
 &#8627; [GLOperationStencilOnlyIfEqual](GLOFC_GL4_Operations_GLOperationStencilOnlyIfEqual 'GLOFC.GL4.Operations.GLOperationStencilOnlyIfEqual')  
 &#8627; [GLOperationStencilOnlyIfGreater](GLOFC_GL4_Operations_GLOperationStencilOnlyIfGreater 'GLOFC.GL4.Operations.GLOperationStencilOnlyIfGreater')  
 &#8627; [GLOperationStencilOnlyIfLess](GLOFC_GL4_Operations_GLOperationStencilOnlyIfLess 'GLOFC.GL4.Operations.GLOperationStencilOnlyIfLess')  
+&#8627; [GLOperationTransformFeedback](GLOFC_GL4_Operations_GLOperationTransformFeedback 'GLOFC.GL4.Operations.GLOperationTransformFeedback')  
 
 Implements [IGLRenderableItem](GLOFC_GL4_IGLRenderableItem 'GLOFC.GL4.IGLRenderableItem'), [IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramShader'), [IGLShader](GLOFC_GL4_IGLShader 'GLOFC.GL4.IGLShader'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ### Constructors
@@ -73,7 +72,7 @@ Implements [Enable](GLOFC_GL4_IGLProgramShader#GLOFC_GL4_IGLProgramShader_Enable
   
 <a name='GLOFC_GL4_Operations_GLOperationsBase_FinishAction'></a>
 ## GLOperationsBase.FinishAction Property
-Inherited, Not Applicable to this class 
+Called after the operation has executed 
 ```csharp
 public System.Action<GLOFC.GL4.IGLProgramShader> FinishAction { get; set; }
 ```
@@ -139,7 +138,7 @@ Implements [RenderState](GLOFC_GL4_IGLRenderableItem#GLOFC_GL4_IGLRenderableItem
   
 <a name='GLOFC_GL4_Operations_GLOperationsBase_StartAction'></a>
 ## GLOperationsBase.StartAction Property
-Called when the operation is about to execute 
+Called before the operation is about to execute 
 ```csharp
 public System.Action<GLOFC.GL4.IGLProgramShader,GLOFC.GLMatrixCalc> StartAction { get; set; }
 ```
@@ -216,7 +215,7 @@ public byte[] GetBinary(out OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 ```
 #### Parameters
 <a name='GLOFC_GL4_Operations_GLOperationsBase_GetBinary(OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetProgramBinary.xhtml 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
 #### Returns
 [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
@@ -252,7 +251,7 @@ public T GetShader<T>(OpenTK.Graphics.OpenGL4.ShaderType t)
   
 #### Parameters
 <a name='GLOFC_GL4_Operations_GLOperationsBase_GetShader_T_(OpenTK_Graphics_OpenGL4_ShaderType)_t'></a>
-`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateShader.xhtml 'OpenTK.Graphics.OpenGL4.ShaderType')  
   
 #### Returns
 [T](GLOFC_GL4_Operations_GLOperationsBase#GLOFC_GL4_Operations_GLOperationsBase_GetShader_T_(OpenTK_Graphics_OpenGL4_ShaderType)_T 'GLOFC.GL4.Operations.GLOperationsBase.GetShader&lt;T&gt;(OpenTK.Graphics.OpenGL4.ShaderType).T')  
@@ -267,7 +266,7 @@ public GLOFC.GL4.IGLShader GetShader(OpenTK.Graphics.OpenGL4.ShaderType t);
 ```
 #### Parameters
 <a name='GLOFC_GL4_Operations_GLOperationsBase_GetShader(OpenTK_Graphics_OpenGL4_ShaderType)_t'></a>
-`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateShader.xhtml 'OpenTK.Graphics.OpenGL4.ShaderType')  
   
 #### Returns
 [IGLShader](GLOFC_GL4_IGLShader 'GLOFC.GL4.IGLShader')  
@@ -285,7 +284,7 @@ public void Load(byte[] bin, OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 `bin` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='GLOFC_GL4_Operations_GLOperationsBase_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetProgramBinary.xhtml 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
 
 Implements [Load(byte[], BinaryFormat)](GLOFC_GL4_IGLProgramShader#GLOFC_GL4_IGLProgramShader_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat) 'GLOFC.GL4.IGLProgramShader.Load(byte[], OpenTK.Graphics.OpenGL4.BinaryFormat)')  

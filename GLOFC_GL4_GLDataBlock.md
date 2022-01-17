@@ -12,6 +12,7 @@ Derived
 &#8627; [GLAtomicBlock](GLOFC_GL4_GLAtomicBlock 'GLOFC.GL4.GLAtomicBlock')  
 &#8627; [GLStorageBlock](GLOFC_GL4_GLStorageBlock 'GLOFC.GL4.GLStorageBlock')  
 &#8627; [GLUniformBlock](GLOFC_GL4_GLUniformBlock 'GLOFC.GL4.GLUniformBlock')  
+&#8627; [GLBindlessTextureHandleBlock](GLOFC_GL4_Textures_GLBindlessTextureHandleBlock 'GLOFC.GL4.Textures.GLBindlessTextureHandleBlock')  
 ### Constructors
 <a name='GLOFC_GL4_GLDataBlock_GLDataBlock(int_bool_OpenTK_Graphics_OpenGL4_BufferRangeTarget)'></a>
 ## GLDataBlock.GLDataBlock(int, bool, BufferRangeTarget) Constructor
@@ -27,7 +28,7 @@ public GLDataBlock(int bindingindex, bool std430, OpenTK.Graphics.OpenGL4.Buffer
 `std430` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLDataBlock_GLDataBlock(int_bool_OpenTK_Graphics_OpenGL4_BufferRangeTarget)_tgr'></a>
-`tgr` [OpenTK.Graphics.OpenGL4.BufferRangeTarget](https://www.google.com/search?q=opengl+BufferRangeTarget 'OpenTK.Graphics.OpenGL4.BufferRangeTarget')  
+`tgr` [OpenTK.Graphics.OpenGL4.BufferRangeTarget](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMapBufferRange.xhtml 'OpenTK.Graphics.OpenGL4.BufferRangeTarget')  
   
   
 ### Properties

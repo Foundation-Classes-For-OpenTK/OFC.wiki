@@ -39,7 +39,7 @@ Bit map size
 Mip map levels
   
 <a name='GLOFC_GL4_Bitmaps_GLBitmaps_GLBitmaps(string_GLOFC_GL4_GLRenderProgramSortedList_System_Drawing_Size_int_OpenTK_Graphics_OpenGL4_SizedInternalFormat_bool_bool_int_bool)_textureformat'></a>
-`textureformat` [OpenTK.Graphics.OpenGL4.SizedInternalFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.SizedInternalFormat 'OpenTK.Graphics.OpenGL4.SizedInternalFormat')  
+`textureformat` [OpenTK.Graphics.OpenGL4.SizedInternalFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTexStorage2D.xhtml 'OpenTK.Graphics.OpenGL4.SizedInternalFormat')  
 Texture format of bitmaps
   
 <a name='GLOFC_GL4_Bitmaps_GLBitmaps_GLBitmaps(string_GLOFC_GL4_GLRenderProgramSortedList_System_Drawing_Size_int_OpenTK_Graphics_OpenGL4_SizedInternalFormat_bool_bool_int_bool)_cullface'></a>

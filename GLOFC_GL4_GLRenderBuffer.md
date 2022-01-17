@@ -13,7 +13,7 @@ Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/Syst
 ### Constructors
 <a name='GLOFC_GL4_GLRenderBuffer_GLRenderBuffer()'></a>
 ## GLRenderBuffer.GLRenderBuffer() Constructor
-Make a buffer 
+Construct a buffer 
 ```csharp
 public GLRenderBuffer();
 ```
@@ -64,7 +64,7 @@ public void Allocate(OpenTK.Graphics.OpenGL4.RenderbufferStorage storage, int wi
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderBuffer_Allocate(OpenTK_Graphics_OpenGL4_RenderbufferStorage_int_int)_storage'></a>
-`storage` [OpenTK.Graphics.OpenGL4.RenderbufferStorage](https://www.google.com/search?q=opengl+RenderbufferStorage 'OpenTK.Graphics.OpenGL4.RenderbufferStorage')  
+`storage` [OpenTK.Graphics.OpenGL4.RenderbufferStorage](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glRenderbufferStorage.xhtml 'OpenTK.Graphics.OpenGL4.RenderbufferStorage')  
   
 <a name='GLOFC_GL4_GLRenderBuffer_Allocate(OpenTK_Graphics_OpenGL4_RenderbufferStorage_int_int)_width'></a>
 `width` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -81,7 +81,7 @@ public void AllocateMultisample(OpenTK.Graphics.OpenGL4.RenderbufferStorage stor
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderBuffer_AllocateMultisample(OpenTK_Graphics_OpenGL4_RenderbufferStorage_int_int_int)_storage'></a>
-`storage` [OpenTK.Graphics.OpenGL4.RenderbufferStorage](https://www.google.com/search?q=opengl+RenderbufferStorage 'OpenTK.Graphics.OpenGL4.RenderbufferStorage')  
+`storage` [OpenTK.Graphics.OpenGL4.RenderbufferStorage](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glRenderbufferStorage.xhtml 'OpenTK.Graphics.OpenGL4.RenderbufferStorage')  
   
 <a name='GLOFC_GL4_GLRenderBuffer_AllocateMultisample(OpenTK_Graphics_OpenGL4_RenderbufferStorage_int_int_int)_width'></a>
 `width` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -104,7 +104,7 @@ public void CopyFrom(int srcid, OpenTK.Graphics.OpenGL4.ImageTarget srctype, int
 `srcid` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLRenderBuffer_CopyFrom(int_OpenTK_Graphics_OpenGL4_ImageTarget_int_int_int_int_int_int_int_int)_srctype'></a>
-`srctype` [OpenTK.Graphics.OpenGL4.ImageTarget](https://www.google.com/search?q=opengl+ImageTarget 'OpenTK.Graphics.OpenGL4.ImageTarget')  
+`srctype` [OpenTK.Graphics.OpenGL4.ImageTarget](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCopyImageSubData.xhtml 'OpenTK.Graphics.OpenGL4.ImageTarget')  
   
 <a name='GLOFC_GL4_GLRenderBuffer_CopyFrom(int_OpenTK_Graphics_OpenGL4_ImageTarget_int_int_int_int_int_int_int_int)_srcmiplevel'></a>
 `srcmiplevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  

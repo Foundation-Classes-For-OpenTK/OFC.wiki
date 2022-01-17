@@ -52,7 +52,7 @@ Attribute to use in GLSL to access this data
 Number of components per
   
 <a name='GLOFC_GL4_GLVertexArray_Attribute(int_int_int_OpenTK_Graphics_OpenGL4_VertexAttribType_int_int)_vat'></a>
-`vat` [OpenTK.Graphics.OpenGL4.VertexAttribType](https://www.google.com/search?q=opengl+VertexAttribType 'OpenTK.Graphics.OpenGL4.VertexAttribType')  
+`vat` [OpenTK.Graphics.OpenGL4.VertexAttribType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glVertexAttribFormat.xhtml 'OpenTK.Graphics.OpenGL4.VertexAttribType')  
 Type and size of component (Byte,Int,Float etc)
   
 <a name='GLOFC_GL4_GLVertexArray_Attribute(int_int_int_OpenTK_Graphics_OpenGL4_VertexAttribType_int_int)_reloffset'></a>
@@ -83,7 +83,7 @@ Attribute to use in GLSL to access this data
 Number of components per
   
 <a name='GLOFC_GL4_GLVertexArray_AttributeI(int_int_int_OpenTK_Graphics_OpenGL4_VertexAttribType_int_int)_vat'></a>
-`vat` [OpenTK.Graphics.OpenGL4.VertexAttribType](https://www.google.com/search?q=opengl+VertexAttribType 'OpenTK.Graphics.OpenGL4.VertexAttribType')  
+`vat` [OpenTK.Graphics.OpenGL4.VertexAttribType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glVertexAttribFormat.xhtml 'OpenTK.Graphics.OpenGL4.VertexAttribType')  
 Type and size of component (Byte,Int,Float etc)
   
 <a name='GLOFC_GL4_GLVertexArray_AttributeI(int_int_int_OpenTK_Graphics_OpenGL4_VertexAttribType_int_int)_reloffset'></a>

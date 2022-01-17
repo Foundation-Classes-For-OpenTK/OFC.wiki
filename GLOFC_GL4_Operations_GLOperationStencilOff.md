@@ -1,6 +1,7 @@
 #### [GLOFC](index 'index')
 ### [GLOFC.GL4.Operations](index#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
 ## GLOperationStencilOff Class
+Use to turn stencilling off  
 ```csharp
 public class GLOperationStencilOff : GLOFC.GL4.Operations.GLOperationsBase
 ```
@@ -9,6 +10,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Operations_GLOperationStencilOff_GLOperationStencilOff()'></a>
 ## GLOperationStencilOff.GLOperationStencilOff() Constructor
+Constructor 
 ```csharp
 public GLOperationStencilOff();
 ```

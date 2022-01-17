@@ -202,7 +202,7 @@ Number of object vertexes
 The object render state control
   
 <a name='GLOFC_GL4_Buffers_GLObjectsWithLabels_Create(int_int_int_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_PrimitiveType_System_Drawing_Size_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int)_objpt'></a>
-`objpt` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`objpt` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
 The object draw primitive type
   
 <a name='GLOFC_GL4_Buffers_GLObjectsWithLabels_Create(int_int_int_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_PrimitiveType_System_Drawing_Size_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int)_texturesize'></a>
@@ -214,7 +214,7 @@ The size of the label
 The text render state
   
 <a name='GLOFC_GL4_Buffers_GLObjectsWithLabels_Create(int_int_int_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_PrimitiveType_System_Drawing_Size_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int)_textureformat'></a>
-`textureformat` [OpenTK.Graphics.OpenGL4.SizedInternalFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.SizedInternalFormat 'OpenTK.Graphics.OpenGL4.SizedInternalFormat')  
+`textureformat` [OpenTK.Graphics.OpenGL4.SizedInternalFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTexStorage2D.xhtml 'OpenTK.Graphics.OpenGL4.SizedInternalFormat')  
 The texture format for the text
   
 <a name='GLOFC_GL4_Buffers_GLObjectsWithLabels_Create(int_int_int_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_PrimitiveType_System_Drawing_Size_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int)_debuglimittexture'></a>
@@ -273,3 +273,7 @@ public bool Remove(int i);
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
+
+| Classes | |
+| :--- | :--- |
+| [GLObjectsWithLabels.BlockRef](GLOFC_GL4_Buffers_GLObjectsWithLabels_BlockRef 'GLOFC.GL4.Buffers.GLObjectsWithLabels.BlockRef') | Block information for a object  |

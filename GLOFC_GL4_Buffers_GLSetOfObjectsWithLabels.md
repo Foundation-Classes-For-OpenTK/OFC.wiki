@@ -56,7 +56,7 @@ Number of object vertexes
 The object render state control
   
 <a name='GLOFC_GL4_Buffers_GLSetOfObjectsWithLabels_GLSetOfObjectsWithLabels(string_GLOFC_GL4_GLRenderProgramSortedList_int_int_int_GLOFC_GL4_IGLProgramShader_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_IGLProgramShader_System_Drawing_Size_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int)_objpt'></a>
-`objpt` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`objpt` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
 The object draw primitive type
   
 <a name='GLOFC_GL4_Buffers_GLSetOfObjectsWithLabels_GLSetOfObjectsWithLabels(string_GLOFC_GL4_GLRenderProgramSortedList_int_int_int_GLOFC_GL4_IGLProgramShader_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_IGLProgramShader_System_Drawing_Size_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int)_textshader'></a>
@@ -72,7 +72,7 @@ The size of the label
 The text render state
   
 <a name='GLOFC_GL4_Buffers_GLSetOfObjectsWithLabels_GLSetOfObjectsWithLabels(string_GLOFC_GL4_GLRenderProgramSortedList_int_int_int_GLOFC_GL4_IGLProgramShader_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_IGLProgramShader_System_Drawing_Size_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int)_textureformat'></a>
-`textureformat` [OpenTK.Graphics.OpenGL4.SizedInternalFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.SizedInternalFormat 'OpenTK.Graphics.OpenGL4.SizedInternalFormat')  
+`textureformat` [OpenTK.Graphics.OpenGL4.SizedInternalFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTexStorage2D.xhtml 'OpenTK.Graphics.OpenGL4.SizedInternalFormat')  
 The texture format for the text
   
 <a name='GLOFC_GL4_Buffers_GLSetOfObjectsWithLabels_GLSetOfObjectsWithLabels(string_GLOFC_GL4_GLRenderProgramSortedList_int_int_int_GLOFC_GL4_IGLProgramShader_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_IGLProgramShader_System_Drawing_Size_GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int)_debuglimittexturedepth'></a>

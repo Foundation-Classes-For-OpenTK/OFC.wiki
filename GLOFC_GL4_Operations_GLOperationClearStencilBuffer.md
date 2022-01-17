@@ -1,6 +1,7 @@
 #### [GLOFC](index 'index')
 ### [GLOFC.GL4.Operations](index#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
 ## GLOperationClearStencilBuffer Class
+Clear stencil buffer  
 ```csharp
 public class GLOperationClearStencilBuffer : GLOFC.GL4.Operations.GLOperationsBase
 ```

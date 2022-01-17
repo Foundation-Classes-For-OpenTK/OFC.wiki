@@ -16,7 +16,7 @@ public GLMouseEventArgs(GLOFC.GLMouseEventArgs.MouseButtons b, System.Drawing.Po
 ```
 #### Parameters
 <a name='GLOFC_GLMouseEventArgs_GLMouseEventArgs(GLOFC_GLMouseEventArgs_MouseButtons_System_Drawing_Point_int_bool_bool_bool)_b'></a>
-`b` [MouseButtons](GLOFC_GLMouseEventArgs_MouseButtons 'GLOFC.GLMouseEventArgs.MouseButtons')  
+`b` [MouseButtons](GLOFC_GLMouseEventArgs#GLOFC_GLMouseEventArgs_MouseButtons 'GLOFC.GLMouseEventArgs.MouseButtons')  
   
 <a name='GLOFC_GLMouseEventArgs_GLMouseEventArgs(GLOFC_GLMouseEventArgs_MouseButtons_System_Drawing_Point_int_bool_bool_bool)_l'></a>
 `l` [System.Drawing.Point](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Point 'System.Drawing.Point')  
@@ -42,7 +42,7 @@ public GLMouseEventArgs(GLOFC.GLMouseEventArgs.MouseButtons b, System.Drawing.Po
 ```
 #### Parameters
 <a name='GLOFC_GLMouseEventArgs_GLMouseEventArgs(GLOFC_GLMouseEventArgs_MouseButtons_System_Drawing_Point_int_int_bool_bool_bool)_b'></a>
-`b` [MouseButtons](GLOFC_GLMouseEventArgs_MouseButtons 'GLOFC.GLMouseEventArgs.MouseButtons')  
+`b` [MouseButtons](GLOFC_GLMouseEventArgs#GLOFC_GLMouseEventArgs_MouseButtons 'GLOFC.GLMouseEventArgs.MouseButtons')  
   
 <a name='GLOFC_GLMouseEventArgs_GLMouseEventArgs(GLOFC_GLMouseEventArgs_MouseButtons_System_Drawing_Point_int_int_bool_bool_bool)_l'></a>
 `l` [System.Drawing.Point](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Point 'System.Drawing.Point')  
@@ -91,7 +91,7 @@ DisplayControl - Area of mouse
 public GLOFC.GLMouseEventArgs.AreaType Area { get; set; }
 ```
 #### Property Value
-[AreaType](GLOFC_GLMouseEventArgs_AreaType 'GLOFC.GLMouseEventArgs.AreaType')
+[AreaType](GLOFC_GLMouseEventArgs#GLOFC_GLMouseEventArgs_AreaType 'GLOFC.GLMouseEventArgs.AreaType')
   
 <a name='GLOFC_GLMouseEventArgs_Bounds'></a>
 ## GLMouseEventArgs.Bounds Property
@@ -118,7 +118,7 @@ Button
 public GLOFC.GLMouseEventArgs.MouseButtons Button { get; set; }
 ```
 #### Property Value
-[MouseButtons](GLOFC_GLMouseEventArgs_MouseButtons 'GLOFC.GLMouseEventArgs.MouseButtons')
+[MouseButtons](GLOFC_GLMouseEventArgs#GLOFC_GLMouseEventArgs_MouseButtons 'GLOFC.GLMouseEventArgs.MouseButtons')
   
 <a name='GLOFC_GLMouseEventArgs_Clicks'></a>
 ## GLMouseEventArgs.Clicks Property
@@ -218,4 +218,63 @@ public System.Drawing.Point WindowLocation { get; set; }
 ```
 #### Property Value
 [System.Drawing.Point](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Point 'System.Drawing.Point')
+  
+### Enums
+<a name='GLOFC_GLMouseEventArgs_AreaType'></a>
+## GLMouseEventArgs.AreaType Enum
+Area hit type 
+```csharp
+public enum GLMouseEventArgs.AreaType
+
+```
+#### Fields
+<a name='GLOFC_GLMouseEventArgs_AreaType_Bottom'></a>
+`Bottom` 4  
+Bottom of client (in margin/border/padding) 
+  
+<a name='GLOFC_GLMouseEventArgs_AreaType_Client'></a>
+`Client` 0  
+Client 
+  
+<a name='GLOFC_GLMouseEventArgs_AreaType_Left'></a>
+`Left` 1  
+Left of client (in margin/border/padding) 
+  
+<a name='GLOFC_GLMouseEventArgs_AreaType_NWSE'></a>
+`NWSE` 5  
+In right bottom corner (in margin/border/padding) 
+  
+<a name='GLOFC_GLMouseEventArgs_AreaType_Right'></a>
+`Right` 3  
+Right of client (in margin/border/padding)  
+  
+<a name='GLOFC_GLMouseEventArgs_AreaType_Top'></a>
+`Top` 2  
+Top of client (in margin/border/padding) 
+  
+  
+<a name='GLOFC_GLMouseEventArgs_MouseButtons'></a>
+## GLMouseEventArgs.MouseButtons Enum
+Button (ORed together)
+```csharp
+public enum GLMouseEventArgs.MouseButtons
+
+```
+#### Fields
+<a name='GLOFC_GLMouseEventArgs_MouseButtons_Left'></a>
+`Left` 1  
+Left 
+  
+<a name='GLOFC_GLMouseEventArgs_MouseButtons_Middle'></a>
+`Middle` 2  
+Middle 
+  
+<a name='GLOFC_GLMouseEventArgs_MouseButtons_None'></a>
+`None` 0  
+None 
+  
+<a name='GLOFC_GLMouseEventArgs_MouseButtons_Right'></a>
+`Right` 4  
+right 
+  
   

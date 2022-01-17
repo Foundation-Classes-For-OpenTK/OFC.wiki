@@ -31,7 +31,7 @@ public GLRenderableItem(OpenTK.Graphics.OpenGL4.PrimitiveType pt, GLOFC.GL4.GLRe
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_GLRenderableItem(OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_int_GLOFC_GL4_IGLVertexArray_GLOFC_GL4_IGLRenderItemData_int)_pt'></a>
-`pt` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`pt` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
 The primitive type to render
   
 <a name='GLOFC_GL4_GLRenderableItem_GLRenderableItem(OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_int_GLOFC_GL4_IGLVertexArray_GLOFC_GL4_IGLRenderItemData_int)_rc'></a>
@@ -111,7 +111,7 @@ E+IE: for element draws, its index type (byte/short/uint)
 public OpenTK.Graphics.OpenGL4.DrawElementsType ElementIndexSize { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.google.com/search?q=opengl+DrawElementsType 'OpenTK.Graphics.OpenGL4.DrawElementsType')
+[OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMultiDrawElementsIndirect.xhtml 'OpenTK.Graphics.OpenGL4.DrawElementsType')
   
 <a name='GLOFC_GL4_GLRenderableItem_IndirectBuffer'></a>
 ## GLRenderableItem.IndirectBuffer Property
@@ -167,7 +167,7 @@ for Render, the primitive to issue
 public OpenTK.Graphics.OpenGL4.PrimitiveType PrimitiveType { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')
+[OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')
   
 <a name='GLOFC_GL4_GLRenderableItem_RenderData'></a>
 ## GLRenderableItem.RenderData Property
@@ -196,10 +196,10 @@ Implements [RenderState](GLOFC_GL4_IGLRenderableItem#GLOFC_GL4_IGLRenderableItem
 ## GLRenderableItem.TFObj Property
 TF: if set, do drawtransformfeedback.  Do not use any of the A,E,IA,IE,ICA,ICE variables 
 ```csharp
-public GLOFC.GL4.GLTransformFeedbackObject TFObj { get; set; }
+public GLOFC.GL4.GLTransformFeedback TFObj { get; set; }
 ```
 #### Property Value
-[GLTransformFeedbackObject](GLOFC_GL4_GLTransformFeedbackObject 'GLOFC.GL4.GLTransformFeedbackObject')
+[GLTransformFeedback](GLOFC_GL4_GLTransformFeedback 'GLOFC.GL4.GLTransformFeedback')
   
 <a name='GLOFC_GL4_GLRenderableItem_TFStream'></a>
 ## GLRenderableItem.TFStream Property
@@ -283,7 +283,7 @@ public void CreateElementIndex(GLOFC.GL4.GLBuffer elementbuf, uint[] eids, OpenT
 `eids` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateElementIndex(GLOFC_GL4_GLBuffer_uint___OpenTK_Graphics_OpenGL4_DrawElementsType_int)_drawtype'></a>
-`drawtype` [OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.google.com/search?q=opengl+DrawElementsType 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
+`drawtype` [OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMultiDrawElementsIndirect.xhtml 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateElementIndex(GLOFC_GL4_GLBuffer_uint___OpenTK_Graphics_OpenGL4_DrawElementsType_int)_base_index'></a>
 `base_index` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -335,7 +335,7 @@ public static GLOFC.GL4.GLRenderableItem CreateFloats(GLOFC.GL4.GLItemsList item
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateFloats(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_float___int_GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateFloats(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_float___int_GLOFC_GL4_IGLRenderItemData_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -367,7 +367,7 @@ public static GLOFC.GL4.GLRenderableItem CreateMatrix4(GLOFC.GL4.GLItemsList ite
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateMatrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateMatrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -405,7 +405,7 @@ public static GLOFC.GL4.GLRenderableItem CreateMatrix4(GLOFC.GL4.GLItemsList ite
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateMatrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Matrix4___int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateMatrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Matrix4___int_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -438,7 +438,7 @@ public static GLOFC.GL4.GLRenderableItem CreateNullVertex(OpenTK.Graphics.OpenGL
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderableItem_CreateNullVertex(OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateNullVertex(OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -501,7 +501,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector3Packed2(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector3Packed2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector3___OpenTK_Vector3_float_GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector3Packed2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector3___OpenTK_Vector3_float_GLOFC_GL4_IGLRenderItemData_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -535,7 +535,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4(GLOFC.GL4.GLItemsList ite
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_IGLRenderItemData_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -569,7 +569,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4(GLOFC.GL4.GLItemsList ite
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -598,7 +598,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Color4(GLOFC.GL4.GLItemsLi
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Color4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Graphics_Color4___GLOFC_GL4_IGLRenderItemData_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Color4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Graphics_Color4___GLOFC_GL4_IGLRenderItemData_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -630,7 +630,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Matrix4(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -668,7 +668,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Matrix4(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -703,7 +703,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Matrix4(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Matrix4___GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Matrix4___GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -737,7 +737,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_int_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -777,7 +777,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -811,7 +811,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2____GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2____GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -842,7 +842,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Indexed(GLOFC.GL4.G
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Indexed(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2___uint____GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Indexed(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2___uint____GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -875,7 +875,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Matrix4(GLOFC.GL4.G
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int_int_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int_int_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -929,7 +929,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Matrix4(GLOFC.GL4.G
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___OpenTK_Matrix4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Matrix4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___OpenTK_Matrix4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -973,7 +973,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Vector4(GLOFC.GL4.G
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector2___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -1013,7 +1013,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector2Vector4(GLOFC.GL4.G
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2____OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector2Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_System_Tuple_OpenTK_Vector4___OpenTK_Vector2____OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_bool_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -1050,7 +1050,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLBuffer_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_GLBuffer_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -1087,7 +1087,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_GLOFC_GL4_GLBuffer_int_int_GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -1130,7 +1130,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_int_GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -1167,7 +1167,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4(GLOFC.GL4.GLItemsL
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -1201,7 +1201,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4Buf2(GLOFC.GL4.GLIt
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Buf2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Buf2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___GLOFC_GL4_IGLRenderItemData_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -1235,7 +1235,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4Vector2(GLOFC.GL4.G
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_int_OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___GLOFC_GL4_GLBuffer_int_OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -1278,7 +1278,7 @@ public static GLOFC.GL4.GLRenderableItem CreateVector4Vector4Vector2(GLOFC.GL4.G
 `items` [GLItemsList](GLOFC_GL4_GLItemsList 'GLOFC.GL4.GLItemsList')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int_int)_prim'></a>
-`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.google.com/search?q=opengl+PrimitiveType 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
+`prim` [OpenTK.Graphics.OpenGL4.PrimitiveType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawElements.xhtml 'OpenTK.Graphics.OpenGL4.PrimitiveType')  
   
 <a name='GLOFC_GL4_GLRenderableItem_CreateVector4Vector4Vector2(GLOFC_GL4_GLItemsList_OpenTK_Graphics_OpenGL4_PrimitiveType_GLOFC_GL4_GLRenderState_OpenTK_Vector4___OpenTK_Vector4___OpenTK_Vector2___GLOFC_GL4_IGLRenderItemData_int_int_int)_pt'></a>
 `pt` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  

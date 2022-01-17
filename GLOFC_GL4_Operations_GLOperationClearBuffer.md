@@ -1,6 +1,7 @@
 #### [GLOFC](index 'index')
 ### [GLOFC.GL4.Operations](index#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
 ## GLOperationClearBuffer Class
+Clear one or more buffers  
 ```csharp
 public class GLOperationClearBuffer : GLOFC.GL4.Operations.GLOperationsBase
 ```
@@ -15,7 +16,7 @@ public GLOperationClearBuffer(OpenTK.Graphics.OpenGL.ClearBufferMask mask);
 ```
 #### Parameters
 <a name='GLOFC_GL4_Operations_GLOperationClearBuffer_GLOperationClearBuffer(OpenTK_Graphics_OpenGL_ClearBufferMask)_mask'></a>
-`mask` [OpenTK.Graphics.OpenGL.ClearBufferMask](https://www.google.com/search?q=opengl+ClearBufferMask 'OpenTK.Graphics.OpenGL.ClearBufferMask')  
+`mask` [OpenTK.Graphics.OpenGL.ClearBufferMask](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glClear.xml 'OpenTK.Graphics.OpenGL.ClearBufferMask')  
 Which buffers to clear
   
   

@@ -19,7 +19,7 @@ public GLShader(OpenTK.Graphics.OpenGL4.ShaderType t);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLShader_GLShader(OpenTK_Graphics_OpenGL4_ShaderType)_t'></a>
-`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateShader.xhtml 'OpenTK.Graphics.OpenGL4.ShaderType')  
   
   
 ### Properties

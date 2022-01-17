@@ -16,7 +16,7 @@ public static uint DrawElementsRestartValue(OpenTK.Graphics.OpenGL4.DrawElements
 ```
 #### Parameters
 <a name='GLOFC_GL4_GL4Statics_DrawElementsRestartValue(OpenTK_Graphics_OpenGL4_DrawElementsType)_t'></a>
-`t` [OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.google.com/search?q=opengl+DrawElementsType 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
+`t` [OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMultiDrawElementsIndirect.xhtml 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
   
 #### Returns
 [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
@@ -32,7 +32,7 @@ public static OpenTK.Graphics.OpenGL4.DrawElementsType DrawElementsTypeFromMaxEI
 `eid` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
   
 #### Returns
-[OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.google.com/search?q=opengl+DrawElementsType 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
+[OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMultiDrawElementsIndirect.xhtml 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
   
 <a name='GLOFC_GL4_GL4Statics_ElementsPerPixel(OpenTK_Graphics_OpenGL4_PixelFormat)'></a>
 ## GL4Statics.ElementsPerPixel(PixelFormat) Method
@@ -42,7 +42,7 @@ public static int ElementsPerPixel(OpenTK.Graphics.OpenGL4.PixelFormat pxformatb
 ```
 #### Parameters
 <a name='GLOFC_GL4_GL4Statics_ElementsPerPixel(OpenTK_Graphics_OpenGL4_PixelFormat)_pxformatback'></a>
-`pxformatback` [OpenTK.Graphics.OpenGL4.PixelFormat](https://www.google.com/search?q=opengl+PixelFormat 'OpenTK.Graphics.OpenGL4.PixelFormat')  
+`pxformatback` [OpenTK.Graphics.OpenGL4.PixelFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTexImage2D.xhtml 'OpenTK.Graphics.OpenGL4.PixelFormat')  
   
 #### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  

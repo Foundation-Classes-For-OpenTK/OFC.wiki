@@ -51,7 +51,7 @@ public int HasBeenPressed(GLOFC.Controller.KeyboardMonitor.ShiftState state, par
 ```
 #### Parameters
 <a name='GLOFC_Controller_KeyboardMonitor_HasBeenPressed(GLOFC_Controller_KeyboardMonitor_ShiftState_System_Windows_Forms_Keys__)_state'></a>
-`state` [ShiftState](GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')  
+`state` [ShiftState](GLOFC_Controller_KeyboardMonitor#GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')  
   
 <a name='GLOFC_Controller_KeyboardMonitor_HasBeenPressed(GLOFC_Controller_KeyboardMonitor_ShiftState_System_Windows_Forms_Keys__)_keys'></a>
 `keys` [System.Windows.Forms.Keys](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Forms.Keys 'System.Windows.Forms.Keys')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
@@ -70,7 +70,7 @@ public bool HasBeenPressed(System.Windows.Forms.Keys key, GLOFC.Controller.Keybo
 `key` [System.Windows.Forms.Keys](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Forms.Keys 'System.Windows.Forms.Keys')  
   
 <a name='GLOFC_Controller_KeyboardMonitor_HasBeenPressed(System_Windows_Forms_Keys_GLOFC_Controller_KeyboardMonitor_ShiftState)_state'></a>
-`state` [ShiftState](GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')  
+`state` [ShiftState](GLOFC_Controller_KeyboardMonitor#GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')  
   
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -86,7 +86,7 @@ public System.Tuple<int,GLOFC.Controller.KeyboardMonitor.ShiftState> HasBeenPres
 `keys` [System.Windows.Forms.Keys](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Forms.Keys 'System.Windows.Forms.Keys')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 #### Returns
-[System.Tuple&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Tuple-2 'System.Tuple`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Tuple-2 'System.Tuple`2')[ShiftState](GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Tuple-2 'System.Tuple`2')  
+[System.Tuple&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Tuple-2 'System.Tuple`2')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Tuple-2 'System.Tuple`2')[ShiftState](GLOFC_Controller_KeyboardMonitor#GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Tuple-2 'System.Tuple`2')  
   
 <a name='GLOFC_Controller_KeyboardMonitor_IsAnyCurrentlyOrHasBeenPressed()'></a>
 ## KeyboardMonitor.IsAnyCurrentlyOrHasBeenPressed() Method
@@ -114,7 +114,7 @@ public bool IsCurrentlyPressed(GLOFC.Controller.KeyboardMonitor.ShiftState state
 ```
 #### Parameters
 <a name='GLOFC_Controller_KeyboardMonitor_IsCurrentlyPressed(GLOFC_Controller_KeyboardMonitor_ShiftState_System_Windows_Forms_Keys)_state'></a>
-`state` [ShiftState](GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')  
+`state` [ShiftState](GLOFC_Controller_KeyboardMonitor#GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')  
   
 <a name='GLOFC_Controller_KeyboardMonitor_IsCurrentlyPressed(GLOFC_Controller_KeyboardMonitor_ShiftState_System_Windows_Forms_Keys)_key'></a>
 `key` [System.Windows.Forms.Keys](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Forms.Keys 'System.Windows.Forms.Keys')  
@@ -130,7 +130,7 @@ public int IsCurrentlyPressed(GLOFC.Controller.KeyboardMonitor.ShiftState state,
 ```
 #### Parameters
 <a name='GLOFC_Controller_KeyboardMonitor_IsCurrentlyPressed(GLOFC_Controller_KeyboardMonitor_ShiftState_System_Windows_Forms_Keys__)_state'></a>
-`state` [ShiftState](GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')  
+`state` [ShiftState](GLOFC_Controller_KeyboardMonitor#GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')  
   
 <a name='GLOFC_Controller_KeyboardMonitor_IsCurrentlyPressed(GLOFC_Controller_KeyboardMonitor_ShiftState_System_Windows_Forms_Keys__)_keys'></a>
 `keys` [System.Windows.Forms.Keys](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Forms.Keys 'System.Windows.Forms.Keys')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
@@ -149,7 +149,7 @@ public System.Nullable<GLOFC.Controller.KeyboardMonitor.ShiftState> IsCurrentlyP
 `key` [System.Windows.Forms.Keys](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Forms.Keys 'System.Windows.Forms.Keys')  
   
 #### Returns
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ShiftState](GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ShiftState](GLOFC_Controller_KeyboardMonitor#GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
   
 <a name='GLOFC_Controller_KeyboardMonitor_IsCurrentlyPressed(System_Windows_Forms_Keys__)'></a>
 ## KeyboardMonitor.IsCurrentlyPressed(Keys[]) Method
@@ -162,7 +162,7 @@ public System.Nullable<GLOFC.Controller.KeyboardMonitor.ShiftState> IsCurrentlyP
 `keys` [System.Windows.Forms.Keys](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Forms.Keys 'System.Windows.Forms.Keys')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 #### Returns
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ShiftState](GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[ShiftState](GLOFC_Controller_KeyboardMonitor#GLOFC_Controller_KeyboardMonitor_ShiftState 'GLOFC.Controller.KeyboardMonitor.ShiftState')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
   
 <a name='GLOFC_Controller_KeyboardMonitor_KeyDown(bool_bool_bool_System_Windows_Forms_Keys)'></a>
 ## KeyboardMonitor.KeyDown(bool, bool, bool, Keys) Method
@@ -210,4 +210,30 @@ Reset the key pressed system
 ```csharp
 public void Reset();
 ```
+  
+### Enums
+<a name='GLOFC_Controller_KeyboardMonitor_ShiftState'></a>
+## KeyboardMonitor.ShiftState Enum
+Shift keys state 
+```csharp
+public enum KeyboardMonitor.ShiftState
+
+```
+#### Fields
+<a name='GLOFC_Controller_KeyboardMonitor_ShiftState_Alt'></a>
+`Alt` 4  
+Alt 
+  
+<a name='GLOFC_Controller_KeyboardMonitor_ShiftState_Ctrl'></a>
+`Ctrl` 2  
+Ctrl 
+  
+<a name='GLOFC_Controller_KeyboardMonitor_ShiftState_None'></a>
+`None` 0  
+None 
+  
+<a name='GLOFC_Controller_KeyboardMonitor_ShiftState_Shift'></a>
+`Shift` 1  
+Shift 
+  
   

@@ -36,7 +36,7 @@ Set Colour Masking. Default is All.
 public ColorMask ColorMasking;
 ```
 #### Field Value
-[ColorMask](GLOFC_GL4_GLRenderState_ColorMask 'GLOFC.GL4.GLRenderState.ColorMask')
+[ColorMask](GLOFC_GL4_GLRenderState#GLOFC_GL4_GLRenderState_ColorMask 'GLOFC.GL4.GLRenderState.ColorMask')
   
 ### Properties
 <a name='GLOFC_GL4_GLRenderState_BlendDestA'></a>
@@ -46,7 +46,7 @@ Blend Dest A. Default is OneMinusSrcAlpha
 public OpenTK.Graphics.OpenGL4.BlendingFactorDest BlendDestA { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.BlendingFactorDest](https://www.google.com/search?q=opengl+BlendingFactorDest 'OpenTK.Graphics.OpenGL4.BlendingFactorDest')
+[OpenTK.Graphics.OpenGL4.BlendingFactorDest](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBlendFunc.xhtml 'OpenTK.Graphics.OpenGL4.BlendingFactorDest')
   
 <a name='GLOFC_GL4_GLRenderState_BlendDestRGB'></a>
 ## GLRenderState.BlendDestRGB Property
@@ -55,7 +55,7 @@ Blend Dest RGB. Default is OneMinusSrcAlpha
 public OpenTK.Graphics.OpenGL4.BlendingFactorDest BlendDestRGB { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.BlendingFactorDest](https://www.google.com/search?q=opengl+BlendingFactorDest 'OpenTK.Graphics.OpenGL4.BlendingFactorDest')
+[OpenTK.Graphics.OpenGL4.BlendingFactorDest](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBlendFunc.xhtml 'OpenTK.Graphics.OpenGL4.BlendingFactorDest')
   
 <a name='GLOFC_GL4_GLRenderState_BlendEnable'></a>
 ## GLRenderState.BlendEnable Property
@@ -73,7 +73,7 @@ Blend Equation A. Default is FuncAdd
 public OpenTK.Graphics.OpenGL4.BlendEquationMode BlendEquationA { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.BlendEquationMode](https://www.google.com/search?q=opengl+BlendEquationMode 'OpenTK.Graphics.OpenGL4.BlendEquationMode')
+[OpenTK.Graphics.OpenGL4.BlendEquationMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBlendEquation.xhtml 'OpenTK.Graphics.OpenGL4.BlendEquationMode')
   
 <a name='GLOFC_GL4_GLRenderState_BlendEquationRGB'></a>
 ## GLRenderState.BlendEquationRGB Property
@@ -82,7 +82,7 @@ Blend Equation RGB. Default is FuncAdd
 public OpenTK.Graphics.OpenGL4.BlendEquationMode BlendEquationRGB { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.BlendEquationMode](https://www.google.com/search?q=opengl+BlendEquationMode 'OpenTK.Graphics.OpenGL4.BlendEquationMode')
+[OpenTK.Graphics.OpenGL4.BlendEquationMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBlendEquation.xhtml 'OpenTK.Graphics.OpenGL4.BlendEquationMode')
   
 <a name='GLOFC_GL4_GLRenderState_BlendSourceA'></a>
 ## GLRenderState.BlendSourceA Property
@@ -91,7 +91,7 @@ Blend Source A. Default is SrcAlpha
 public OpenTK.Graphics.OpenGL4.BlendingFactorSrc BlendSourceA { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.BlendingFactorSrc](https://www.google.com/search?q=opengl+BlendingFactorSrc 'OpenTK.Graphics.OpenGL4.BlendingFactorSrc')
+[OpenTK.Graphics.OpenGL4.BlendingFactorSrc](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBlendFunc.xhtml 'OpenTK.Graphics.OpenGL4.BlendingFactorSrc')
   
 <a name='GLOFC_GL4_GLRenderState_BlendSourceRGB'></a>
 ## GLRenderState.BlendSourceRGB Property
@@ -100,7 +100,7 @@ Blend Source RGB. Default is SrcAlpha
 public OpenTK.Graphics.OpenGL4.BlendingFactorSrc BlendSourceRGB { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.BlendingFactorSrc](https://www.google.com/search?q=opengl+BlendingFactorSrc 'OpenTK.Graphics.OpenGL4.BlendingFactorSrc')
+[OpenTK.Graphics.OpenGL4.BlendingFactorSrc](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBlendFunc.xhtml 'OpenTK.Graphics.OpenGL4.BlendingFactorSrc')
   
 <a name='GLOFC_GL4_GLRenderState_ClipDistanceEnable'></a>
 ## GLRenderState.ClipDistanceEnable Property
@@ -136,7 +136,7 @@ Depth function mode. Default is Less.
 public OpenTK.Graphics.OpenGL4.DepthFunction DepthFunctionMode { get; set; }
 ```
 #### Property Value
-[OpenTK.Graphics.OpenGL4.DepthFunction](https://www.google.com/search?q=opengl+DepthFunction 'OpenTK.Graphics.OpenGL4.DepthFunction')
+[OpenTK.Graphics.OpenGL4.DepthFunction](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDepthFunc.xhtml 'OpenTK.Graphics.OpenGL4.DepthFunction')
   
 <a name='GLOFC_GL4_GLRenderState_DepthTest'></a>
 ## GLRenderState.DepthTest Property
@@ -163,7 +163,7 @@ Front face direction. Cw or Ccw
 public System.Nullable<OpenTK.Graphics.OpenGL4.FrontFaceDirection> FrontFace { get; set; }
 ```
 #### Property Value
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
   
 <a name='GLOFC_GL4_GLRenderState_LineSmooth'></a>
 ## GLRenderState.LineSmooth Property
@@ -226,7 +226,7 @@ Poly Mode - Point, Line or Fill
 public System.Nullable<OpenTK.Graphics.OpenGL4.PolygonMode> PolygonModeFrontAndBack { get; set; }
 ```
 #### Property Value
-[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
   
 <a name='GLOFC_GL4_GLRenderState_PolygonSmooth'></a>
 ## GLRenderState.PolygonSmooth Property
@@ -316,13 +316,13 @@ public static GLOFC.GL4.GLRenderState Patches(GLOFC.GL4.GLRenderState prev, int 
 `patchsize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLRenderState_Patches(GLOFC_GL4_GLRenderState_int_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Patches(GLOFC_GL4_GLRenderState_int_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Patches(GLOFC_GL4_GLRenderState_int_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 #### Returns
 [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -338,13 +338,13 @@ public static GLOFC.GL4.GLRenderState Patches(int patchsize=4, OpenTK.Graphics.O
 `patchsize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLRenderState_Patches(int_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Patches(int_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Patches(int_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 #### Returns
 [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -426,13 +426,13 @@ public static GLOFC.GL4.GLRenderState Quads(GLOFC.GL4.GLRenderState prev, OpenTK
 `prev` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
   
 <a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 <a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -448,13 +448,13 @@ public static GLOFC.GL4.GLRenderState Quads(OpenTK.Graphics.OpenGL4.FrontFaceDir
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 <a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -482,16 +482,16 @@ public static GLOFC.GL4.GLRenderState Tri(GLOFC.GL4.GLRenderState prev, OpenTK.G
 `prev` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_primitiverestarttype'></a>
-`primitiverestarttype` [OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.google.com/search?q=opengl+DrawElementsType 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
+`primitiverestarttype` [OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMultiDrawElementsIndirect.xhtml 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -510,13 +510,13 @@ public static GLOFC.GL4.GLRenderState Tri(GLOFC.GL4.GLRenderState prev, OpenTK.G
 `prev` [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -538,13 +538,13 @@ public static GLOFC.GL4.GLRenderState Tri(GLOFC.GL4.GLRenderState prev, uint pri
 `primitiverestart` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_uint_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_uint_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_uint_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(GLOFC_GL4_GLRenderState_uint_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -560,16 +560,16 @@ public static GLOFC.GL4.GLRenderState Tri(OpenTK.Graphics.OpenGL4.DrawElementsTy
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_primitiverestarttype'></a>
-`primitiverestarttype` [OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.google.com/search?q=opengl+DrawElementsType 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
+`primitiverestarttype` [OpenTK.Graphics.OpenGL4.DrawElementsType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMultiDrawElementsIndirect.xhtml 'OpenTK.Graphics.OpenGL4.DrawElementsType')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_DrawElementsType_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -585,13 +585,13 @@ public static GLOFC.GL4.GLRenderState Tri(OpenTK.Graphics.OpenGL4.FrontFaceDirec
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -610,17 +610,47 @@ public static GLOFC.GL4.GLRenderState Tri(uint primitiverestart, OpenTK.Graphics
 `primitiverestart` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(uint_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.google.com/search?q=opengl+FrontFaceDirection 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
+`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(uint_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(uint_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.google.com/search?q=opengl+PolygonMode 'OpenTK.Graphics.OpenGL4.PolygonMode')  
+`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
 <a name='GLOFC_GL4_GLRenderState_Tri(uint_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 #### Returns
 [GLRenderState](GLOFC_GL4_GLRenderState 'GLOFC.GL4.GLRenderState')  
+  
+### Enums
+<a name='GLOFC_GL4_GLRenderState_ColorMask'></a>
+## GLRenderState.ColorMask Enum
+Colour Mask flags 
+```csharp
+public enum GLRenderState.ColorMask
+
+```
+#### Fields
+<a name='GLOFC_GL4_GLRenderState_ColorMask_All'></a>
+`All` 15  
+All 
+  
+<a name='GLOFC_GL4_GLRenderState_ColorMask_Alpha'></a>
+`Alpha` 8  
+Alpha mask 
+  
+<a name='GLOFC_GL4_GLRenderState_ColorMask_Blue'></a>
+`Blue` 4  
+Blue mask 
+  
+<a name='GLOFC_GL4_GLRenderState_ColorMask_Green'></a>
+`Green` 2  
+Green mask 
+  
+<a name='GLOFC_GL4_GLRenderState_ColorMask_Red'></a>
+`Red` 1  
+Red mask 
+  
   

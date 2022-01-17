@@ -246,7 +246,7 @@ public void Bind(int bindingindex, OpenTK.Graphics.OpenGL4.BufferRangeTarget tgr
 `bindingindex` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLBuffer_Bind(int_OpenTK_Graphics_OpenGL4_BufferRangeTarget)_tgr'></a>
-`tgr` [OpenTK.Graphics.OpenGL4.BufferRangeTarget](https://www.google.com/search?q=opengl+BufferRangeTarget 'OpenTK.Graphics.OpenGL4.BufferRangeTarget')  
+`tgr` [OpenTK.Graphics.OpenGL4.BufferRangeTarget](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMapBufferRange.xhtml 'OpenTK.Graphics.OpenGL4.BufferRangeTarget')  
   
   
 <a name='GLOFC_GL4_GLBuffer_BindElement()'></a>
@@ -279,22 +279,27 @@ public void BindQuery();
   
 <a name='GLOFC_GL4_GLBuffer_BindTransformFeedback(int_int_int_int)'></a>
 ## GLBuffer.BindTransformFeedback(int, int, int, int) Method
-Bind buffer to the default (xfb=0) or specific transform feedback buffer object
+Bind buffer to the specific transform feedback buffer object at binding index  
+See <href>https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTransformFeedbackBufferBase.xhtml</href>
 ```csharp
-public void BindTransformFeedback(int index, int xfb=0, int offset=0, int size=-1);
+public void BindTransformFeedback(int bindingindex, int xfb=0, int offset=0, int size=-1);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLBuffer_BindTransformFeedback(int_int_int_int)_index'></a>
-`index` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+<a name='GLOFC_GL4_GLBuffer_BindTransformFeedback(int_int_int_int)_bindingindex'></a>
+`bindingindex` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+Index of binding point within xfb
   
 <a name='GLOFC_GL4_GLBuffer_BindTransformFeedback(int_int_int_int)_xfb'></a>
 `xfb` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+Name of the transformation feeback buffer object. 0 means default transform
   
 <a name='GLOFC_GL4_GLBuffer_BindTransformFeedback(int_int_int_int)_offset'></a>
 `offset` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+Offset into buffer if size != -1
   
 <a name='GLOFC_GL4_GLBuffer_BindTransformFeedback(int_int_int_int)_size'></a>
 `size` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+Buffer area allocated. If size == -1, all of buffer
   
   
 <a name='GLOFC_GL4_GLBuffer_CopyTo(GLOFC_GL4_GLBuffer_int_int_int_OpenTK_Graphics_OpenGL4_BufferUsageHint)'></a>
@@ -937,7 +942,7 @@ public void StartWrite(int fillpos, int datasize=0, OpenTK.Graphics.OpenGL4.Buff
 `datasize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLBuffer_StartWrite(int_int_OpenTK_Graphics_OpenGL4_BufferAccessMask)_bufferaccessmask'></a>
-`bufferaccessmask` [OpenTK.Graphics.OpenGL4.BufferAccessMask](https://www.google.com/search?q=opengl+BufferAccessMask 'OpenTK.Graphics.OpenGL4.BufferAccessMask')  
+`bufferaccessmask` [OpenTK.Graphics.OpenGL4.BufferAccessMask](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glMapBuffer.xhtml 'OpenTK.Graphics.OpenGL4.BufferAccessMask')  
   
   
 <a name='GLOFC_GL4_GLBuffer_StopReadWrite()'></a>

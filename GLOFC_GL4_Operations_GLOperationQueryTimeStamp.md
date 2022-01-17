@@ -1,6 +1,7 @@
 #### [GLOFC](index 'index')
 ### [GLOFC.GL4.Operations](index#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
 ## GLOperationQueryTimeStamp Class
+Query for returning timestamp from openGL  
 ```csharp
 public class GLOperationQueryTimeStamp : GLOFC.GL4.Operations.GLOperationsBase,
 System.IDisposable
@@ -12,6 +13,7 @@ Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/Syst
 ### Constructors
 <a name='GLOFC_GL4_Operations_GLOperationQueryTimeStamp_GLOperationQueryTimeStamp()'></a>
 ## GLOperationQueryTimeStamp.GLOperationQueryTimeStamp() Constructor
+Constructor, create a time query
 ```csharp
 public GLOperationQueryTimeStamp();
 ```
@@ -19,6 +21,7 @@ public GLOperationQueryTimeStamp();
 ### Properties
 <a name='GLOFC_GL4_Operations_GLOperationQueryTimeStamp_QueryComplete'></a>
 ## GLOperationQueryTimeStamp.QueryComplete Property
+Called on query execution. FinishAction is also called, but this provides the correct class for immediate use 
 ```csharp
 public System.Action<GLOFC.GL4.Operations.GLOperationQueryTimeStamp> QueryComplete { get; set; }
 ```
@@ -28,6 +31,7 @@ public System.Action<GLOFC.GL4.Operations.GLOperationQueryTimeStamp> QueryComple
 ### Methods
 <a name='GLOFC_GL4_Operations_GLOperationQueryTimeStamp_Dispose()'></a>
 ## GLOperationQueryTimeStamp.Dispose() Method
+Dispose of the query timestamp 
 ```csharp
 public override void Dispose();
 ```
@@ -47,18 +51,20 @@ public override void Execute(GLOFC.GLMatrixCalc c);
   
 <a name='GLOFC_GL4_Operations_GLOperationQueryTimeStamp_GetCounter(OpenTK_Graphics_OpenGL4_GetQueryObjectParam)'></a>
 ## GLOperationQueryTimeStamp.GetCounter(GetQueryObjectParam) Method
+Get the timestamp in nanoseconds 
 ```csharp
 public long GetCounter(OpenTK.Graphics.OpenGL4.GetQueryObjectParam p=OpenTK.Graphics.OpenGL4.GetQueryObjectParam.QueryResult);
 ```
 #### Parameters
 <a name='GLOFC_GL4_Operations_GLOperationQueryTimeStamp_GetCounter(OpenTK_Graphics_OpenGL4_GetQueryObjectParam)_p'></a>
-`p` [OpenTK.Graphics.OpenGL4.GetQueryObjectParam](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.GetQueryObjectParam 'OpenTK.Graphics.OpenGL4.GetQueryObjectParam')  
+`p` [OpenTK.Graphics.OpenGL4.GetQueryObjectParam](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetQueryObject.xhtml 'OpenTK.Graphics.OpenGL4.GetQueryObjectParam')  
   
 #### Returns
 [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
   
 <a name='GLOFC_GL4_Operations_GLOperationQueryTimeStamp_IsAvailable()'></a>
 ## GLOperationQueryTimeStamp.IsAvailable() Method
+Is the timestamp query ready? 
 ```csharp
 public bool IsAvailable();
 ```

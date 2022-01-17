@@ -1,6 +1,7 @@
 #### [GLOFC](index 'index')
 ### [GLOFC.GL4.Operations](index#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
 ## GLOperationScissorsOff Class
+Turn off scissors  
 ```csharp
 public class GLOperationScissorsOff : GLOFC.GL4.Operations.GLOperationsBase
 ```
@@ -9,6 +10,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Operations_GLOperationScissorsOff_GLOperationScissorsOff(int)'></a>
 ## GLOperationScissorsOff.GLOperationScissorsOff(int) Constructor
+Constructor. Viewport is the number to turn off 
 ```csharp
 public GLOperationScissorsOff(int viewport);
 ```

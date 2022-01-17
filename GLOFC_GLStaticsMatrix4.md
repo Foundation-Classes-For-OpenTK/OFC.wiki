@@ -2,7 +2,6 @@
 ### [GLOFC](index#GLOFC 'GLOFC')
 ## GLStaticsMatrix4 Class
 Matrix 4 helpers  
-  
 ```csharp
 public static class GLStaticsMatrix4
 ```

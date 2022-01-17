@@ -7,6 +7,10 @@ public class GLUniformBlock : GLOFC.GL4.GLDataBlock
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards 'GLOFC.GL4.GLLayoutStandards') &#129106; [GLBuffer](GLOFC_GL4_GLBuffer 'GLOFC.GL4.GLBuffer') &#129106; [GLDataBlock](GLOFC_GL4_GLDataBlock 'GLOFC.GL4.GLDataBlock') &#129106; GLUniformBlock  
+
+Derived  
+&#8627; [GLMatrixCalcUniformBlock](GLOFC_GL4_GLMatrixCalcUniformBlock 'GLOFC.GL4.GLMatrixCalcUniformBlock')  
+&#8627; [GLVolumetricUniformBlock](GLOFC_GL4_GLVolumetricUniformBlock 'GLOFC.GL4.GLVolumetricUniformBlock')  
 ### Constructors
 <a name='GLOFC_GL4_GLUniformBlock_GLUniformBlock(int)'></a>
 ## GLUniformBlock.GLUniformBlock(int) Constructor

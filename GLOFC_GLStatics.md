@@ -32,7 +32,7 @@ public static void ClearBuffer(OpenTK.Graphics.OpenGL.ClearBufferMask mask);
 ```
 #### Parameters
 <a name='GLOFC_GLStatics_ClearBuffer(OpenTK_Graphics_OpenGL_ClearBufferMask)_mask'></a>
-`mask` [OpenTK.Graphics.OpenGL.ClearBufferMask](https://www.google.com/search?q=opengl+ClearBufferMask 'OpenTK.Graphics.OpenGL.ClearBufferMask')  
+`mask` [OpenTK.Graphics.OpenGL.ClearBufferMask](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glClear.xml 'OpenTK.Graphics.OpenGL.ClearBufferMask')  
   
   
 <a name='GLOFC_GLStatics_ClearDepthBuffer()'></a>
@@ -95,11 +95,11 @@ public static void ColorMasks(bool red, bool green, bool blue, bool alpha);
 ## GLStatics.EnableDebug(DebugProc) Method
 Enable GL debug proc and vector to this function  
 ```csharp
-public static bool EnableDebug(OpenTK.Graphics.OpenGL.DebugProc p);
+public static bool EnableDebug(OpenTK.Graphics.OpenGL.DebugProc callback);
 ```
 #### Parameters
-<a name='GLOFC_GLStatics_EnableDebug(OpenTK_Graphics_OpenGL_DebugProc)_p'></a>
-`p` [OpenTK.Graphics.OpenGL.DebugProc](https://www.google.com/search?q=opengl+DebugProc 'OpenTK.Graphics.OpenGL.DebugProc')  
+<a name='GLOFC_GLStatics_EnableDebug(OpenTK_Graphics_OpenGL_DebugProc)_callback'></a>
+`callback` [OpenTK.Graphics.OpenGL.DebugProc](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDebugMessageCallback.xhtml 'OpenTK.Graphics.OpenGL.DebugProc')  
   
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -179,7 +179,7 @@ public static void SetEnable(OpenTK.Graphics.OpenGL.EnableCap c, bool state);
 ```
 #### Parameters
 <a name='GLOFC_GLStatics_SetEnable(OpenTK_Graphics_OpenGL_EnableCap_bool)_c'></a>
-`c` [OpenTK.Graphics.OpenGL.EnableCap](https://www.google.com/search?q=opengl+EnableCap 'OpenTK.Graphics.OpenGL.EnableCap')  
+`c` [OpenTK.Graphics.OpenGL.EnableCap](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glEnable.xhtml 'OpenTK.Graphics.OpenGL.EnableCap')  
   
 <a name='GLOFC_GLStatics_SetEnable(OpenTK_Graphics_OpenGL_EnableCap_bool)_state'></a>
 `state` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  

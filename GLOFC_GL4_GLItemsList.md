@@ -349,7 +349,7 @@ public GLOFC.GL4.GLAtomicBlock NewAtomicBlock(int bindingindex, string name=null
 ## GLItemsList.NewBindlessTextureHandleBlock(int, IGLTexture[], string) Method
 Make a new entry of this type with an optional name 
 ```csharp
-public GLOFC.GL4.GLBindlessTextureHandleBlock NewBindlessTextureHandleBlock(int bindingpoint, GLOFC.GL4.IGLTexture[] textures, string name=null);
+public GLOFC.GL4.Textures.GLBindlessTextureHandleBlock NewBindlessTextureHandleBlock(int bindingpoint, GLOFC.GL4.IGLTexture[] textures, string name=null);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLItemsList_NewBindlessTextureHandleBlock(int_GLOFC_GL4_IGLTexture___string)_bindingpoint'></a>
@@ -362,13 +362,13 @@ public GLOFC.GL4.GLBindlessTextureHandleBlock NewBindlessTextureHandleBlock(int 
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 #### Returns
-[GLOFC.GL4.GLBindlessTextureHandleBlock](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLBindlessTextureHandleBlock 'GLOFC.GL4.GLBindlessTextureHandleBlock')  
+[GLBindlessTextureHandleBlock](GLOFC_GL4_Textures_GLBindlessTextureHandleBlock 'GLOFC.GL4.Textures.GLBindlessTextureHandleBlock')  
   
 <a name='GLOFC_GL4_GLItemsList_NewBindlessTextureHandleBlock(int_string)'></a>
 ## GLItemsList.NewBindlessTextureHandleBlock(int, string) Method
 Make a new entry of this type with an optional name 
 ```csharp
-public GLOFC.GL4.GLBindlessTextureHandleBlock NewBindlessTextureHandleBlock(int bindingpoint, string name=null);
+public GLOFC.GL4.Textures.GLBindlessTextureHandleBlock NewBindlessTextureHandleBlock(int bindingpoint, string name=null);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLItemsList_NewBindlessTextureHandleBlock(int_string)_bindingpoint'></a>
@@ -378,7 +378,7 @@ public GLOFC.GL4.GLBindlessTextureHandleBlock NewBindlessTextureHandleBlock(int 
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 #### Returns
-[GLOFC.GL4.GLBindlessTextureHandleBlock](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLBindlessTextureHandleBlock 'GLOFC.GL4.GLBindlessTextureHandleBlock')  
+[GLBindlessTextureHandleBlock](GLOFC_GL4_Textures_GLBindlessTextureHandleBlock 'GLOFC.GL4.Textures.GLBindlessTextureHandleBlock')  
   
 <a name='GLOFC_GL4_GLItemsList_NewBuffer(bool_string)'></a>
 ## GLItemsList.NewBuffer(bool, string) Method
@@ -508,7 +508,7 @@ public GLOFC.GL4.GLStorageBlock NewStorageBlock(int bindingindex, bool std430=fa
 ## GLItemsList.NewTexture1D(string, object[]) Method
 Make a new entry of this type with an optional name 
 ```csharp
-public GLOFC.GL4.GLTexture1D NewTexture1D(string name, params object[] cnst);
+public GLOFC.GL4.Textures.GLTexture1D NewTexture1D(string name, params object[] cnst);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLItemsList_NewTexture1D(string_object__)_name'></a>
@@ -518,26 +518,26 @@ public GLOFC.GL4.GLTexture1D NewTexture1D(string name, params object[] cnst);
 `cnst` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 #### Returns
-[GLOFC.GL4.GLTexture1D](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture1D 'GLOFC.GL4.GLTexture1D')  
+[GLTexture1D](GLOFC_GL4_Textures_GLTexture1D 'GLOFC.GL4.Textures.GLTexture1D')  
   
 <a name='GLOFC_GL4_GLItemsList_NewTexture2D(string)'></a>
 ## GLItemsList.NewTexture2D(string) Method
 Make a new entry of this type with an optional name 
 ```csharp
-public GLOFC.GL4.GLTexture2D NewTexture2D(string name);
+public GLOFC.GL4.Textures.GLTexture2D NewTexture2D(string name);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLItemsList_NewTexture2D(string)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 #### Returns
-[GLOFC.GL4.GLTexture2D](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2D 'GLOFC.GL4.GLTexture2D')  
+[GLTexture2D](GLOFC_GL4_Textures_GLTexture2D 'GLOFC.GL4.Textures.GLTexture2D')  
   
 <a name='GLOFC_GL4_GLItemsList_NewTexture2D(string_System_Drawing_Bitmap_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int_int_bool_System_Drawing_ContentAlignment)'></a>
 ## GLItemsList.NewTexture2D(string, Bitmap, SizedInternalFormat, int, int, bool, ContentAlignment) Method
 Make a new entry of this type with an optional name 
 ```csharp
-public GLOFC.GL4.GLTexture2D NewTexture2D(string name, System.Drawing.Bitmap bmp, OpenTK.Graphics.OpenGL4.SizedInternalFormat internalformat, int bitmipmaplevel=1, int genmipmaplevel=1, bool ownbitmaps=false, System.Drawing.ContentAlignment alignment=System.Drawing.ContentAlignment.TopLeft);
+public GLOFC.GL4.Textures.GLTexture2D NewTexture2D(string name, System.Drawing.Bitmap bmp, OpenTK.Graphics.OpenGL4.SizedInternalFormat internalformat, int bitmipmaplevel=1, int genmipmaplevel=1, bool ownbitmaps=false, System.Drawing.ContentAlignment alignment=System.Drawing.ContentAlignment.TopLeft);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLItemsList_NewTexture2D(string_System_Drawing_Bitmap_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int_int_bool_System_Drawing_ContentAlignment)_name'></a>
@@ -547,7 +547,7 @@ public GLOFC.GL4.GLTexture2D NewTexture2D(string name, System.Drawing.Bitmap bmp
 `bmp` [System.Drawing.Bitmap](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Bitmap 'System.Drawing.Bitmap')  
   
 <a name='GLOFC_GL4_GLItemsList_NewTexture2D(string_System_Drawing_Bitmap_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int_int_bool_System_Drawing_ContentAlignment)_internalformat'></a>
-`internalformat` [OpenTK.Graphics.OpenGL4.SizedInternalFormat](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.OpenGL4.SizedInternalFormat 'OpenTK.Graphics.OpenGL4.SizedInternalFormat')  
+`internalformat` [OpenTK.Graphics.OpenGL4.SizedInternalFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTexStorage2D.xhtml 'OpenTK.Graphics.OpenGL4.SizedInternalFormat')  
   
 <a name='GLOFC_GL4_GLItemsList_NewTexture2D(string_System_Drawing_Bitmap_OpenTK_Graphics_OpenGL4_SizedInternalFormat_int_int_bool_System_Drawing_ContentAlignment)_bitmipmaplevel'></a>
 `bitmipmaplevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -562,13 +562,13 @@ public GLOFC.GL4.GLTexture2D NewTexture2D(string name, System.Drawing.Bitmap bmp
 `alignment` [System.Drawing.ContentAlignment](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.ContentAlignment 'System.Drawing.ContentAlignment')  
   
 #### Returns
-[GLOFC.GL4.GLTexture2D](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2D 'GLOFC.GL4.GLTexture2D')  
+[GLTexture2D](GLOFC_GL4_Textures_GLTexture2D 'GLOFC.GL4.Textures.GLTexture2D')  
   
 <a name='GLOFC_GL4_GLItemsList_NewTexture2DArray(string_object__)'></a>
 ## GLItemsList.NewTexture2DArray(string, object[]) Method
 Make a new entry of this type with an optional name 
 ```csharp
-public GLOFC.GL4.GLTexture2DArray NewTexture2DArray(string name, params object[] cnst);
+public GLOFC.GL4.Textures.GLTexture2DArray NewTexture2DArray(string name, params object[] cnst);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLItemsList_NewTexture2DArray(string_object__)_name'></a>
@@ -578,13 +578,13 @@ public GLOFC.GL4.GLTexture2DArray NewTexture2DArray(string name, params object[]
 `cnst` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 #### Returns
-[GLOFC.GL4.GLTexture2DArray](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2DArray 'GLOFC.GL4.GLTexture2DArray')  
+[GLTexture2DArray](GLOFC_GL4_Textures_GLTexture2DArray 'GLOFC.GL4.Textures.GLTexture2DArray')  
   
 <a name='GLOFC_GL4_GLItemsList_NewTexture3D(string_object__)'></a>
 ## GLItemsList.NewTexture3D(string, object[]) Method
 Make a new entry of this type with an optional name 
 ```csharp
-public GLOFC.GL4.GLTexture3D NewTexture3D(string name, params object[] cnst);
+public GLOFC.GL4.Textures.GLTexture3D NewTexture3D(string name, params object[] cnst);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLItemsList_NewTexture3D(string_object__)_name'></a>
@@ -594,7 +594,7 @@ public GLOFC.GL4.GLTexture3D NewTexture3D(string name, params object[] cnst);
 `cnst` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 #### Returns
-[GLOFC.GL4.GLTexture3D](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture3D 'GLOFC.GL4.GLTexture3D')  
+[GLTexture3D](GLOFC_GL4_Textures_GLTexture3D 'GLOFC.GL4.Textures.GLTexture3D')  
   
 <a name='GLOFC_GL4_GLItemsList_NewUniformBlock(int_string)'></a>
 ## GLItemsList.NewUniformBlock(int, string) Method
@@ -668,14 +668,14 @@ public GLOFC.GL4.IGLProgramShader Shader(string name);
 ## GLItemsList.Tex(string) Method
 Find by name this type, will except if not found or wrong type 
 ```csharp
-public GLOFC.GL4.GLTextureBase Tex(string name);
+public GLOFC.GL4.Textures.GLTextureBase Tex(string name);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLItemsList_Tex(string)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 #### Returns
-[GLOFC.GL4.GLTextureBase](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTextureBase 'GLOFC.GL4.GLTextureBase')  
+[GLTextureBase](GLOFC_GL4_Textures_GLTextureBase 'GLOFC.GL4.Textures.GLTextureBase')  
   
 <a name='GLOFC_GL4_GLItemsList_UB(string)'></a>
 ## GLItemsList.UB(string) Method

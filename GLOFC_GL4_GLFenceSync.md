@@ -13,16 +13,19 @@ Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/Syst
 ### Constructors
 <a name='GLOFC_GL4_GLFenceSync_GLFenceSync(OpenTK_Graphics_OpenGL4_SyncCondition_OpenTK_Graphics_OpenGL4_WaitSyncFlags)'></a>
 ## GLFenceSync.GLFenceSync(SyncCondition, WaitSyncFlags) Constructor
-Make a new fence, with condition and wait flags 
+Make a new fence, with condition and wait flags   
+            see <href>https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFenceSync.xhtml</href>
 ```csharp
-public GLFenceSync(OpenTK.Graphics.OpenGL4.SyncCondition c=OpenTK.Graphics.OpenGL4.SyncCondition.SyncGpuCommandsComplete, OpenTK.Graphics.OpenGL4.WaitSyncFlags f=OpenTK.Graphics.OpenGL4.WaitSyncFlags.None);
+public GLFenceSync(OpenTK.Graphics.OpenGL4.SyncCondition synccondition=OpenTK.Graphics.OpenGL4.SyncCondition.SyncGpuCommandsComplete, OpenTK.Graphics.OpenGL4.WaitSyncFlags waitflags=OpenTK.Graphics.OpenGL4.WaitSyncFlags.None);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLFenceSync_GLFenceSync(OpenTK_Graphics_OpenGL4_SyncCondition_OpenTK_Graphics_OpenGL4_WaitSyncFlags)_c'></a>
-`c` [OpenTK.Graphics.OpenGL4.SyncCondition](https://www.google.com/search?q=opengl+SyncCondition 'OpenTK.Graphics.OpenGL4.SyncCondition')  
+<a name='GLOFC_GL4_GLFenceSync_GLFenceSync(OpenTK_Graphics_OpenGL4_SyncCondition_OpenTK_Graphics_OpenGL4_WaitSyncFlags)_synccondition'></a>
+`synccondition` [OpenTK.Graphics.OpenGL4.SyncCondition](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFenceSync.xhtml 'OpenTK.Graphics.OpenGL4.SyncCondition')  
+Must be SyncCondition.SyncGpuCommandsComplete
   
-<a name='GLOFC_GL4_GLFenceSync_GLFenceSync(OpenTK_Graphics_OpenGL4_SyncCondition_OpenTK_Graphics_OpenGL4_WaitSyncFlags)_f'></a>
-`f` [OpenTK.Graphics.OpenGL4.WaitSyncFlags](https://www.google.com/search?q=opengl+WaitSyncFlags 'OpenTK.Graphics.OpenGL4.WaitSyncFlags')  
+<a name='GLOFC_GL4_GLFenceSync_GLFenceSync(OpenTK_Graphics_OpenGL4_SyncCondition_OpenTK_Graphics_OpenGL4_WaitSyncFlags)_waitflags'></a>
+`waitflags` [OpenTK.Graphics.OpenGL4.WaitSyncFlags](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFenceSync.xhtml 'OpenTK.Graphics.OpenGL4.WaitSyncFlags')  
+Must be 0
   
   
 ### Properties
@@ -44,7 +47,7 @@ public OpenTK.Graphics.OpenGL4.WaitSyncStatus ClientWait(OpenTK.Graphics.OpenGL4
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFenceSync_ClientWait(OpenTK_Graphics_OpenGL4_ClientWaitSyncFlags_int)_flags'></a>
-`flags` [OpenTK.Graphics.OpenGL4.ClientWaitSyncFlags](https://www.google.com/search?q=opengl+ClientWaitSyncFlags 'OpenTK.Graphics.OpenGL4.ClientWaitSyncFlags')  
+`flags` [OpenTK.Graphics.OpenGL4.ClientWaitSyncFlags](https://www.khronos.org/registry/OpenGL-Refpages/gl4/glClientWaitSync.xhtml 'OpenTK.Graphics.OpenGL4.ClientWaitSyncFlags')  
 Only None or SyncFlushCommandsBit
   
 <a name='GLOFC_GL4_GLFenceSync_ClientWait(OpenTK_Graphics_OpenGL4_ClientWaitSyncFlags_int)_timeout'></a>
@@ -52,7 +55,7 @@ Only None or SyncFlushCommandsBit
 In nanoseconds!
   
 #### Returns
-[OpenTK.Graphics.OpenGL4.WaitSyncStatus](https://www.google.com/search?q=opengl+WaitSyncStatus 'OpenTK.Graphics.OpenGL4.WaitSyncStatus')  
+[OpenTK.Graphics.OpenGL4.WaitSyncStatus](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glClientWaitSync.xhtml 'OpenTK.Graphics.OpenGL4.WaitSyncStatus')  
 Wait state (AlreadySignalled (pre signalled),Expired (timeout),Satisfied (signalled during timeout), Failed)
   
 <a name='GLOFC_GL4_GLFenceSync_Dispose()'></a>
@@ -68,11 +71,11 @@ Implements [Dispose()](https://docs.microsoft.com/en-us/dotnet/api/System.IDispo
 ## GLFenceSync.Get(SyncParameterName) Method
 Get the sync status of the fence. 
 ```csharp
-public int[] Get(OpenTK.Graphics.OpenGL4.SyncParameterName p=OpenTK.Graphics.OpenGL4.SyncParameterName.SyncStatus);
+public int[] Get(OpenTK.Graphics.OpenGL4.SyncParameterName paraname=OpenTK.Graphics.OpenGL4.SyncParameterName.SyncStatus);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLFenceSync_Get(OpenTK_Graphics_OpenGL4_SyncParameterName)_p'></a>
-`p` [OpenTK.Graphics.OpenGL4.SyncParameterName](https://www.google.com/search?q=opengl+SyncParameterName 'OpenTK.Graphics.OpenGL4.SyncParameterName')  
+<a name='GLOFC_GL4_GLFenceSync_Get(OpenTK_Graphics_OpenGL4_SyncParameterName)_paraname'></a>
+`paraname` [OpenTK.Graphics.OpenGL4.SyncParameterName](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetSync.xhtml 'OpenTK.Graphics.OpenGL4.SyncParameterName')  
 Get SyncCondition, SyncStatus, SyncFlags or ObjectType. Default is to get sync status
   
 #### Returns

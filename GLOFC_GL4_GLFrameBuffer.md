@@ -69,57 +69,57 @@ public void AttachColor(GLOFC.GL4.GLRenderBuffer r, int colourtarget);
 `colourtarget` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLTexture2D_int_int)'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_Textures_GLTexture2D_int_int)'></a>
 ## GLFrameBuffer.AttachColor(GLTexture2D, int, int) Method
 Attach a 2D texture to frame buffer on colourtarget and mipmaplevel 
 ```csharp
-public void AttachColor(GLOFC.GL4.GLTexture2D tex, int colourtarget=0, int mipmaplevel=0);
+public void AttachColor(GLOFC.GL4.Textures.GLTexture2D tex, int colourtarget=0, int mipmaplevel=0);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLTexture2D_int_int)_tex'></a>
-`tex` [GLOFC.GL4.GLTexture2D](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2D 'GLOFC.GL4.GLTexture2D')  
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_Textures_GLTexture2D_int_int)_tex'></a>
+`tex` [GLTexture2D](GLOFC_GL4_Textures_GLTexture2D 'GLOFC.GL4.Textures.GLTexture2D')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLTexture2D_int_int)_colourtarget'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_Textures_GLTexture2D_int_int)_colourtarget'></a>
 `colourtarget` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLTexture2D_int_int)_mipmaplevel'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_Textures_GLTexture2D_int_int)_mipmaplevel'></a>
 `mipmaplevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLTexture2DArray_int_int)'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_Textures_GLTexture2DArray_int_int)'></a>
 ## GLFrameBuffer.AttachColor(GLTexture2DArray, int, int) Method
 Attach a 2D Array texture to frame buffer on colourtarget and mipmaplevel 
 ```csharp
-public void AttachColor(GLOFC.GL4.GLTexture2DArray tex, int colourtarget=0, int mipmaplevel=0);
+public void AttachColor(GLOFC.GL4.Textures.GLTexture2DArray tex, int colourtarget=0, int mipmaplevel=0);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLTexture2DArray_int_int)_tex'></a>
-`tex` [GLOFC.GL4.GLTexture2DArray](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2DArray 'GLOFC.GL4.GLTexture2DArray')  
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_Textures_GLTexture2DArray_int_int)_tex'></a>
+`tex` [GLTexture2DArray](GLOFC_GL4_Textures_GLTexture2DArray 'GLOFC.GL4.Textures.GLTexture2DArray')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLTexture2DArray_int_int)_colourtarget'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_Textures_GLTexture2DArray_int_int)_colourtarget'></a>
 `colourtarget` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_GLTexture2DArray_int_int)_mipmaplevel'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColor(GLOFC_GL4_Textures_GLTexture2DArray_int_int)_mipmaplevel'></a>
 `mipmaplevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_GLTexture2DArray_int_int_int)'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_Textures_GLTexture2DArray_int_int_int)'></a>
 ## GLFrameBuffer.AttachColorLayered(GLTexture2DArray, int, int, int) Method
 Attach a 2D texture to frame buffer on colourtarget and mipmaplevel, to a specific layer 
 ```csharp
-public void AttachColorLayered(GLOFC.GL4.GLTexture2DArray tex, int colourtarget=0, int mipmaplevel=0, int layer=0);
+public void AttachColorLayered(GLOFC.GL4.Textures.GLTexture2DArray tex, int colourtarget=0, int mipmaplevel=0, int layer=0);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_GLTexture2DArray_int_int_int)_tex'></a>
-`tex` [GLOFC.GL4.GLTexture2DArray](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2DArray 'GLOFC.GL4.GLTexture2DArray')  
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_Textures_GLTexture2DArray_int_int_int)_tex'></a>
+`tex` [GLTexture2DArray](GLOFC_GL4_Textures_GLTexture2DArray 'GLOFC.GL4.Textures.GLTexture2DArray')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_GLTexture2DArray_int_int_int)_colourtarget'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_Textures_GLTexture2DArray_int_int_int)_colourtarget'></a>
 `colourtarget` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_GLTexture2DArray_int_int_int)_mipmaplevel'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_Textures_GLTexture2DArray_int_int_int)_mipmaplevel'></a>
 `mipmaplevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_GLTexture2DArray_int_int_int)_layer'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachColorLayered(GLOFC_GL4_Textures_GLTexture2DArray_int_int_int)_layer'></a>
 `layer` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   
@@ -134,17 +134,17 @@ public void AttachDepth(GLOFC.GL4.GLRenderBuffer r);
 `r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer 'GLOFC.GL4.GLRenderBuffer')  
   
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachDepth(GLOFC_GL4_GLTexture2D_int)'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachDepth(GLOFC_GL4_Textures_GLTexture2D_int)'></a>
 ## GLFrameBuffer.AttachDepth(GLTexture2D, int) Method
 Attach a 2D texture for the depth buffer, on mipmaplevel 
 ```csharp
-public void AttachDepth(GLOFC.GL4.GLTexture2D tex, int mipmaplevel=0);
+public void AttachDepth(GLOFC.GL4.Textures.GLTexture2D tex, int mipmaplevel=0);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLFrameBuffer_AttachDepth(GLOFC_GL4_GLTexture2D_int)_tex'></a>
-`tex` [GLOFC.GL4.GLTexture2D](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2D 'GLOFC.GL4.GLTexture2D')  
+<a name='GLOFC_GL4_GLFrameBuffer_AttachDepth(GLOFC_GL4_Textures_GLTexture2D_int)_tex'></a>
+`tex` [GLTexture2D](GLOFC_GL4_Textures_GLTexture2D 'GLOFC.GL4.Textures.GLTexture2D')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachDepth(GLOFC_GL4_GLTexture2D_int)_mipmaplevel'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachDepth(GLOFC_GL4_Textures_GLTexture2D_int)_mipmaplevel'></a>
 `mipmaplevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   
@@ -159,17 +159,17 @@ public void AttachDepthStensil(GLOFC.GL4.GLRenderBuffer r);
 `r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer 'GLOFC.GL4.GLRenderBuffer')  
   
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachDepthStensil(GLOFC_GL4_GLTexture2D_int)'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachDepthStensil(GLOFC_GL4_Textures_GLTexture2D_int)'></a>
 ## GLFrameBuffer.AttachDepthStensil(GLTexture2D, int) Method
 Attach a 2D texture for the stencil and depth buffer, on mipmaplevel 
 ```csharp
-public void AttachDepthStensil(GLOFC.GL4.GLTexture2D tex, int mipmaplevel=0);
+public void AttachDepthStensil(GLOFC.GL4.Textures.GLTexture2D tex, int mipmaplevel=0);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLFrameBuffer_AttachDepthStensil(GLOFC_GL4_GLTexture2D_int)_tex'></a>
-`tex` [GLOFC.GL4.GLTexture2D](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2D 'GLOFC.GL4.GLTexture2D')  
+<a name='GLOFC_GL4_GLFrameBuffer_AttachDepthStensil(GLOFC_GL4_Textures_GLTexture2D_int)_tex'></a>
+`tex` [GLTexture2D](GLOFC_GL4_Textures_GLTexture2D 'GLOFC.GL4.Textures.GLTexture2D')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachDepthStensil(GLOFC_GL4_GLTexture2D_int)_mipmaplevel'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachDepthStensil(GLOFC_GL4_Textures_GLTexture2D_int)_mipmaplevel'></a>
 `mipmaplevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   
@@ -184,17 +184,17 @@ public void AttachStensil(GLOFC.GL4.GLRenderBuffer r);
 `r` [GLRenderBuffer](GLOFC_GL4_GLRenderBuffer 'GLOFC.GL4.GLRenderBuffer')  
   
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachStensil(GLOFC_GL4_GLTexture2D_int)'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachStensil(GLOFC_GL4_Textures_GLTexture2D_int)'></a>
 ## GLFrameBuffer.AttachStensil(GLTexture2D, int) Method
 Attach a 2D texture for the stencil buffer, on mipmaplevel 
 ```csharp
-public void AttachStensil(GLOFC.GL4.GLTexture2D tex, int mipmaplevel=0);
+public void AttachStensil(GLOFC.GL4.Textures.GLTexture2D tex, int mipmaplevel=0);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLFrameBuffer_AttachStensil(GLOFC_GL4_GLTexture2D_int)_tex'></a>
-`tex` [GLOFC.GL4.GLTexture2D](https://docs.microsoft.com/en-us/dotnet/api/GLOFC.GL4.GLTexture2D 'GLOFC.GL4.GLTexture2D')  
+<a name='GLOFC_GL4_GLFrameBuffer_AttachStensil(GLOFC_GL4_Textures_GLTexture2D_int)_tex'></a>
+`tex` [GLTexture2D](GLOFC_GL4_Textures_GLTexture2D 'GLOFC.GL4.Textures.GLTexture2D')  
   
-<a name='GLOFC_GL4_GLFrameBuffer_AttachStensil(GLOFC_GL4_GLTexture2D_int)_mipmaplevel'></a>
+<a name='GLOFC_GL4_GLFrameBuffer_AttachStensil(GLOFC_GL4_Textures_GLTexture2D_int)_mipmaplevel'></a>
 `mipmaplevel` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   
@@ -230,7 +230,7 @@ public void Blit(GLOFC.GL4.GLFrameBuffer read, OpenTK.Graphics.OpenGL4.ReadBuffe
 `read` [GLFrameBuffer](GLOFC_GL4_GLFrameBuffer 'GLOFC.GL4.GLFrameBuffer')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_src'></a>
-`src` [OpenTK.Graphics.OpenGL4.ReadBufferMode](https://www.google.com/search?q=opengl+ReadBufferMode 'OpenTK.Graphics.OpenGL4.ReadBufferMode')  
+`src` [OpenTK.Graphics.OpenGL4.ReadBufferMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glReadBuffer.xhtml 'OpenTK.Graphics.OpenGL4.ReadBufferMode')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_x0'></a>
 `x0` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -257,10 +257,10 @@ public void Blit(GLOFC.GL4.GLFrameBuffer read, OpenTK.Graphics.OpenGL4.ReadBuffe
 `dy1` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_mask'></a>
-`mask` [OpenTK.Graphics.OpenGL4.ClearBufferMask](https://www.google.com/search?q=opengl+ClearBufferMask 'OpenTK.Graphics.OpenGL4.ClearBufferMask')  
+`mask` [OpenTK.Graphics.OpenGL4.ClearBufferMask](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBlitFramebuffer.xhtml 'OpenTK.Graphics.OpenGL4.ClearBufferMask')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_Blit(GLOFC_GL4_GLFrameBuffer_OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_int_int_int_int_OpenTK_Graphics_OpenGL4_ClearBufferMask_OpenTK_Graphics_OpenGL4_BlitFramebufferFilter)_filt'></a>
-`filt` [OpenTK.Graphics.OpenGL4.BlitFramebufferFilter](https://www.google.com/search?q=opengl+BlitFramebufferFilter 'OpenTK.Graphics.OpenGL4.BlitFramebufferFilter')  
+`filt` [OpenTK.Graphics.OpenGL4.BlitFramebufferFilter](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBlitFramebuffer.xhtml 'OpenTK.Graphics.OpenGL4.BlitFramebufferFilter')  
   
   
 <a name='GLOFC_GL4_GLFrameBuffer_Dispose()'></a>
@@ -280,10 +280,10 @@ public OpenTK.Graphics.OpenGL4.FramebufferStatus GetStatus(OpenTK.Graphics.OpenG
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_GetStatus(OpenTK_Graphics_OpenGL4_FramebufferTarget)_tb'></a>
-`tb` [OpenTK.Graphics.OpenGL4.FramebufferTarget](https://www.google.com/search?q=opengl+FramebufferTarget 'OpenTK.Graphics.OpenGL4.FramebufferTarget')  
+`tb` [OpenTK.Graphics.OpenGL4.FramebufferTarget](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCheckFramebufferStatus.xhtml 'OpenTK.Graphics.OpenGL4.FramebufferTarget')  
   
 #### Returns
-[OpenTK.Graphics.OpenGL4.FramebufferStatus](https://www.google.com/search?q=opengl+FramebufferStatus 'OpenTK.Graphics.OpenGL4.FramebufferStatus')  
+[OpenTK.Graphics.OpenGL4.FramebufferStatus](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCheckFramebufferStatus.xhtml 'OpenTK.Graphics.OpenGL4.FramebufferStatus')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)'></a>
 ## GLFrameBuffer.ReadPixels(ReadBufferMode, int, int, int, int, PixelFormat, PixelType, int) Method
@@ -293,7 +293,7 @@ public void ReadPixels(OpenTK.Graphics.OpenGL4.ReadBufferMode src, int x0, int y
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_src'></a>
-`src` [OpenTK.Graphics.OpenGL4.ReadBufferMode](https://www.google.com/search?q=opengl+ReadBufferMode 'OpenTK.Graphics.OpenGL4.ReadBufferMode')  
+`src` [OpenTK.Graphics.OpenGL4.ReadBufferMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glReadBuffer.xhtml 'OpenTK.Graphics.OpenGL4.ReadBufferMode')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_x0'></a>
 `x0` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -308,10 +308,10 @@ public void ReadPixels(OpenTK.Graphics.OpenGL4.ReadBufferMode src, int x0, int y
 `y1` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_format'></a>
-`format` [OpenTK.Graphics.OpenGL4.PixelFormat](https://www.google.com/search?q=opengl+PixelFormat 'OpenTK.Graphics.OpenGL4.PixelFormat')  
+`format` [OpenTK.Graphics.OpenGL4.PixelFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTexImage2D.xhtml 'OpenTK.Graphics.OpenGL4.PixelFormat')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_type'></a>
-`type` [OpenTK.Graphics.OpenGL4.PixelType](https://www.google.com/search?q=opengl+PixelType 'OpenTK.Graphics.OpenGL4.PixelType')  
+`type` [OpenTK.Graphics.OpenGL4.PixelType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTexImage2D.xhtml 'OpenTK.Graphics.OpenGL4.PixelType')  
   
 <a name='GLOFC_GL4_GLFrameBuffer_ReadPixels(OpenTK_Graphics_OpenGL4_ReadBufferMode_int_int_int_int_OpenTK_Graphics_OpenGL4_PixelFormat_OpenTK_Graphics_OpenGL4_PixelType_int)_bufsize'></a>
 `bufsize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  

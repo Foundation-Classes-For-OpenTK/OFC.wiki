@@ -27,13 +27,14 @@ public static void Off();
   
 <a name='GLOFC_GL4_GLStencil_OnlyIf(OpenTK_Graphics_OpenGL4_StencilFunction_int_int_OpenTK_Graphics_OpenGL4_StencilFace)'></a>
 ## GLStencil.OnlyIf(StencilFunction, int, int, StencilFace) Method
-Set up the stencil operation without enable. Full control  
+Use after drawing, to set up next draw with stencil conditions  
+Set up the stencil condition  
 ```csharp
 public static void OnlyIf(OpenTK.Graphics.OpenGL4.StencilFunction function, int refvalue=1, int mask=255, OpenTK.Graphics.OpenGL4.StencilFace face=OpenTK.Graphics.OpenGL4.StencilFace.FrontAndBack);
 ```
 #### Parameters
 <a name='GLOFC_GL4_GLStencil_OnlyIf(OpenTK_Graphics_OpenGL4_StencilFunction_int_int_OpenTK_Graphics_OpenGL4_StencilFace)_function'></a>
-`function` [OpenTK.Graphics.OpenGL4.StencilFunction](https://www.google.com/search?q=opengl+StencilFunction 'OpenTK.Graphics.OpenGL4.StencilFunction')  
+`function` [OpenTK.Graphics.OpenGL4.StencilFunction](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilFuncSeparate.xhtml 'OpenTK.Graphics.OpenGL4.StencilFunction')  
 Stencil function
   
 <a name='GLOFC_GL4_GLStencil_OnlyIf(OpenTK_Graphics_OpenGL4_StencilFunction_int_int_OpenTK_Graphics_OpenGL4_StencilFace)_refvalue'></a>
@@ -45,13 +46,13 @@ Reference value
 Stencil test mask (ref AND mask) func (stencil AND mask)
   
 <a name='GLOFC_GL4_GLStencil_OnlyIf(OpenTK_Graphics_OpenGL4_StencilFunction_int_int_OpenTK_Graphics_OpenGL4_StencilFace)_face'></a>
-`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.google.com/search?q=opengl+StencilFace 'OpenTK.Graphics.OpenGL4.StencilFace')  
+`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilFuncSeparate.xhtml 'OpenTK.Graphics.OpenGL4.StencilFace')  
 For this face (default front and back) perform stencil operation on
   
   
 <a name='GLOFC_GL4_GLStencil_OnlyIfEqual(int_int_OpenTK_Graphics_OpenGL4_StencilFace)'></a>
 ## GLStencil.OnlyIfEqual(int, int, StencilFace) Method
-Quick setup for equal function  
+Use after drawing, setup for equal function  
 ```csharp
 public static void OnlyIfEqual(int refvalue=0, int mask=255, OpenTK.Graphics.OpenGL4.StencilFace face=OpenTK.Graphics.OpenGL4.StencilFace.FrontAndBack);
 ```
@@ -65,13 +66,13 @@ Reference value
 Stencil test mask (ref AND mask) func (stencil AND mask)
   
 <a name='GLOFC_GL4_GLStencil_OnlyIfEqual(int_int_OpenTK_Graphics_OpenGL4_StencilFace)_face'></a>
-`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.google.com/search?q=opengl+StencilFace 'OpenTK.Graphics.OpenGL4.StencilFace')  
+`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilFuncSeparate.xhtml 'OpenTK.Graphics.OpenGL4.StencilFace')  
 For this face (default front and back) perform stencil operation on
   
   
 <a name='GLOFC_GL4_GLStencil_OnlyIfGreater(int_int_OpenTK_Graphics_OpenGL4_StencilFace)'></a>
 ## GLStencil.OnlyIfGreater(int, int, StencilFace) Method
-Quick setup for greater function  
+Use after drawing, setup for greater function  
 ```csharp
 public static void OnlyIfGreater(int refvalue=2, int mask=255, OpenTK.Graphics.OpenGL4.StencilFace face=OpenTK.Graphics.OpenGL4.StencilFace.FrontAndBack);
 ```
@@ -85,13 +86,13 @@ Reference value
 Stencil test mask (ref AND mask) func (stencil AND mask)
   
 <a name='GLOFC_GL4_GLStencil_OnlyIfGreater(int_int_OpenTK_Graphics_OpenGL4_StencilFace)_face'></a>
-`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.google.com/search?q=opengl+StencilFace 'OpenTK.Graphics.OpenGL4.StencilFace')  
+`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilFuncSeparate.xhtml 'OpenTK.Graphics.OpenGL4.StencilFace')  
 For this face (default front and back) perform stencil operation on
   
   
 <a name='GLOFC_GL4_GLStencil_OnlyIfLess(int_int_OpenTK_Graphics_OpenGL4_StencilFace)'></a>
 ## GLStencil.OnlyIfLess(int, int, StencilFace) Method
-Quick setup for less function  
+Use after drawing, setup for less function  
 ```csharp
 public static void OnlyIfLess(int refvalue=0, int mask=255, OpenTK.Graphics.OpenGL4.StencilFace face=OpenTK.Graphics.OpenGL4.StencilFace.FrontAndBack);
 ```
@@ -105,13 +106,16 @@ Reference value
 Stencil test mask (ref AND mask) func (stencil AND mask)
   
 <a name='GLOFC_GL4_GLStencil_OnlyIfLess(int_int_OpenTK_Graphics_OpenGL4_StencilFace)_face'></a>
-`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.google.com/search?q=opengl+StencilFace 'OpenTK.Graphics.OpenGL4.StencilFace')  
+`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilFuncSeparate.xhtml 'OpenTK.Graphics.OpenGL4.StencilFace')  
 For this face (default front and back) perform stencil operation on
   
   
 <a name='GLOFC_GL4_GLStencil_SetStencil(int_int_OpenTK_Graphics_OpenGL4_StencilFace_int)'></a>
 ## GLStencil.SetStencil(int, int, StencilFace, int) Method
-Quick setup of all stencil parameters for a StencilFunction.Always and enable  
+Setup and enable stencil  
+See <href>https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilFuncSeparate.xhtml</href>  
+See <href>https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilOpSeparate.xhtml</href>  
+See <href>https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilMask.xhtml</href>
 ```csharp
 public static void SetStencil(int refvalue=1, int mask=255, OpenTK.Graphics.OpenGL4.StencilFace face=OpenTK.Graphics.OpenGL4.StencilFace.FrontAndBack, int stencilactivebits=255);
 ```
@@ -125,7 +129,7 @@ Reference value
 Stencil test mask (ref AND mask) func (stencil AND mask)
   
 <a name='GLOFC_GL4_GLStencil_SetStencil(int_int_OpenTK_Graphics_OpenGL4_StencilFace_int)_face'></a>
-`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.google.com/search?q=opengl+StencilFace 'OpenTK.Graphics.OpenGL4.StencilFace')  
+`face` [OpenTK.Graphics.OpenGL4.StencilFace](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glStencilFuncSeparate.xhtml 'OpenTK.Graphics.OpenGL4.StencilFace')  
 For this face (default front and back) perform stencil operation on
   
 <a name='GLOFC_GL4_GLStencil_SetStencil(int_int_OpenTK_Graphics_OpenGL4_StencilFace_int)_stencilactivebits'></a>

@@ -26,7 +26,7 @@ Implements [IGLProgramShader](GLOFC_GL4_IGLProgramShader 'GLOFC.GL4.IGLProgramSh
 ### Constructors
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_GLShaderStandard()'></a>
 ## GLShaderStandard.GLShaderStandard() Constructor
-Empty Constructor 
+Default Constructor 
 ```csharp
 public GLShaderStandard();
 ```
@@ -164,7 +164,7 @@ List of constant values to use. Set of {name,value} pairs
 List of varyings to report
   
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varymode'></a>
-`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.google.com/search?q=opengl+TransformFeedbackMode 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
+`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTransformFeedbackVaryings.xhtml 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
 How to write the varying to the buffer
   
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_saveable'></a>
@@ -198,7 +198,7 @@ public byte[] GetBinary(out OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 ```
 #### Parameters
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_GetBinary(OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetProgramBinary.xhtml 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
 #### Returns
 [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
@@ -234,7 +234,7 @@ public T GetShader<T>(OpenTK.Graphics.OpenGL4.ShaderType t)
   
 #### Parameters
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_GetShader_T_(OpenTK_Graphics_OpenGL4_ShaderType)_t'></a>
-`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateShader.xhtml 'OpenTK.Graphics.OpenGL4.ShaderType')  
   
 #### Returns
 [T](GLOFC_GL4_Shaders_GLShaderStandard#GLOFC_GL4_Shaders_GLShaderStandard_GetShader_T_(OpenTK_Graphics_OpenGL4_ShaderType)_T 'GLOFC.GL4.Shaders.GLShaderStandard.GetShader&lt;T&gt;(OpenTK.Graphics.OpenGL4.ShaderType).T')  
@@ -249,7 +249,7 @@ public GLOFC.GL4.IGLShader GetShader(OpenTK.Graphics.OpenGL4.ShaderType t);
 ```
 #### Parameters
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_GetShader(OpenTK_Graphics_OpenGL4_ShaderType)_t'></a>
-`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.google.com/search?q=opengl+ShaderType 'OpenTK.Graphics.OpenGL4.ShaderType')  
+`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateShader.xhtml 'OpenTK.Graphics.OpenGL4.ShaderType')  
   
 #### Returns
 [IGLShader](GLOFC_GL4_IGLShader 'GLOFC.GL4.IGLShader')  
@@ -267,7 +267,7 @@ public void Load(byte[] bin, OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 `bin` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)_binformat'></a>
-`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`binformat` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetProgramBinary.xhtml 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
 
 Implements [Load(byte[], BinaryFormat)](GLOFC_GL4_IGLProgramShader#GLOFC_GL4_IGLProgramShader_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat) 'GLOFC.GL4.IGLProgramShader.Load(byte[], OpenTK.Graphics.OpenGL4.BinaryFormat)')  

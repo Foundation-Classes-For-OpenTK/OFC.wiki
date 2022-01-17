@@ -1,6 +1,7 @@
 #### [GLOFC](index 'index')
 ### [GLOFC.GL4.Operations](index#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
 ## GLOperationStencilClear Class
+Use to clear stencil  
 ```csharp
 public class GLOperationStencilClear : GLOFC.GL4.Operations.GLOperationsBase
 ```
@@ -9,6 +10,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Operations_GLOperationStencilClear_GLOperationStencilClear()'></a>
 ## GLOperationStencilClear.GLOperationStencilClear() Constructor
+Constructor 
 ```csharp
 public GLOperationStencilClear();
 ```

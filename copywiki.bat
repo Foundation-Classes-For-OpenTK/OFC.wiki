@@ -1,1 +1,1 @@
-copy \code\ofc\ofc\bin\release\mddoc .
+copy \code\ofc\ofc\bin\mddoc .

@@ -28,7 +28,7 @@ public GLPLVertexShaderColorModelObjectTranslation(byte[] bin, OpenTK.Graphics.O
 `bin` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderColorModelObjectTranslation_GLPLVertexShaderColorModelObjectTranslation(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)_bf'></a>
-`bf` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.google.com/search?q=opengl+BinaryFormat 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
+`bf` [OpenTK.Graphics.OpenGL4.BinaryFormat](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glGetProgramBinary.xhtml 'OpenTK.Graphics.OpenGL4.BinaryFormat')  
   
   
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderColorModelObjectTranslation_GLPLVertexShaderColorModelObjectTranslation(string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)'></a>
@@ -43,7 +43,7 @@ public GLPLVertexShaderColorModelObjectTranslation(string[] varyings=null, OpenT
 List of varyings to report
   
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderColorModelObjectTranslation_GLPLVertexShaderColorModelObjectTranslation(string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varymode'></a>
-`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.google.com/search?q=opengl+TransformFeedbackMode 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
+`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTransformFeedbackVaryings.xhtml 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
 How to write the varying to the buffer
   
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderColorModelObjectTranslation_GLPLVertexShaderColorModelObjectTranslation(string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_saveable'></a>

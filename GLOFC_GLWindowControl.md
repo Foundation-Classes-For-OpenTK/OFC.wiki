@@ -7,6 +7,10 @@ GLControlDisplay is a class based on it so that it can dispatch events in the sa
 ```csharp
 public interface GLWindowControl
 ```
+
+Derived  
+&#8627; [GLControlDisplay](GLOFC_GL4_Controls_GLControlDisplay 'GLOFC.GL4.Controls.GLControlDisplay')  
+&#8627; [GLWinFormControl](GLOFC_WinForm_GLWinFormControl 'GLOFC.WinForm.GLWinFormControl')  
 ### Properties
 <a name='GLOFC_GLWindowControl_ElapsedTimems'></a>
 ## GLWindowControl.ElapsedTimems Property
@@ -163,7 +167,7 @@ System.Drawing.Point MouseWindowPosition { get; }
   
 <a name='GLOFC_GLWindowControl_Paint'></a>
 ## GLWindowControl.Paint Property
-Paint call back 
+Paint call back. ulong is elapsed time in ms 
 ```csharp
 System.Action<object,ulong> Paint { get; set; }
 ```
@@ -220,14 +224,48 @@ bool IsCurrent();
 #### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
-<a name='GLOFC_GLWindowControl_SetCursor(GLOFC_GLCursorType)'></a>
+<a name='GLOFC_GLWindowControl_SetCursor(GLOFC_GLWindowControl_GLCursorType)'></a>
 ## GLWindowControl.SetCursor(GLCursorType) Method
 Set the cursor type
 ```csharp
-void SetCursor(GLOFC.GLCursorType t);
+void SetCursor(GLOFC.GLWindowControl.GLCursorType t);
 ```
 #### Parameters
-<a name='GLOFC_GLWindowControl_SetCursor(GLOFC_GLCursorType)_t'></a>
-`t` [GLCursorType](GLOFC_GLCursorType 'GLOFC.GLCursorType')  
+<a name='GLOFC_GLWindowControl_SetCursor(GLOFC_GLWindowControl_GLCursorType)_t'></a>
+`t` [GLCursorType](GLOFC_GLWindowControl#GLOFC_GLWindowControl_GLCursorType 'GLOFC.GLWindowControl.GLCursorType')  
+  
+  
+### Enums
+<a name='GLOFC_GLWindowControl_GLCursorType'></a>
+## GLWindowControl.GLCursorType Enum
+Cursor type
+```csharp
+public enum GLWindowControl.GLCursorType
+
+```
+#### Fields
+<a name='GLOFC_GLWindowControl_GLCursorType_EW'></a>
+`EW` 3  
+EW 
+  
+<a name='GLOFC_GLWindowControl_GLCursorType_Move'></a>
+`Move` 4  
+Move
+  
+<a name='GLOFC_GLWindowControl_GLCursorType_Normal'></a>
+`Normal` 0  
+Normal 
+  
+<a name='GLOFC_GLWindowControl_GLCursorType_NS'></a>
+`NS` 2  
+NS 
+  
+<a name='GLOFC_GLWindowControl_GLCursorType_NWSE'></a>
+`NWSE` 5  
+NWSE
+  
+<a name='GLOFC_GLWindowControl_GLCursorType_Wait'></a>
+`Wait` 1  
+Wait 
   
   
