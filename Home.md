@@ -1,6 +1,6 @@
 Welcome to the OFC wiki!
 
-[[Index|index]]
+[[Class Index|index]]
 
 [[Primitive-Type|Primitive-Type]]
 
