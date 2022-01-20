@@ -82,7 +82,7 @@ We create a color array to colour the render.
 
 Finally we create a [[renderable item|GLOFC_GL4_GLRenderableItem]] which holds the render draw.  It sets up the [[OpenGL vertex array|GLOFC_GL4_GLVertexArray]], creates [[GL Buffers|GLOFC_GL4_GLBuffer]] to hold the line vertex and color information (a Vector4Color4 set), sets the [[Primitive type|Primitive-Type]], and indicates the render state (rs1) to use during the draw.
 
-This render is added to a [[GLRenderProgramSortedList|GLOFC_GL4_GLRenderableProgramSortedList]] which holds a list of renders to execute, sorted by shader.
+This render is added to a [[GLRenderProgramSortedList|GLOFC_GL4_GLRenderProgramSortedList]] which holds a list of renders to execute, sorted by shader.
 
 ### Then we create more renderable items
 
@@ -144,6 +144,10 @@ private void Draw(object mc, ulong unused)
 }
 ```
 
-This stored into the matrix calc uniform block the current MatrixCalc values (static for this render) and then calls Render on the rObjects renderablelist, and throws the renders onto the screen.
+This stores into the matrix calc uniform block the current MatrixCalc values (static for this render) and then calls Render on the rObjects renderablelist, and throws the renders onto the screen.
 
-The constructor
+You should see two cubes and a texture, with a line grid around them.
+
+
+
+
