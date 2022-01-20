@@ -1,4 +1,4 @@
-#### [GLOFC](index 'index')
+#### [GLOFC](GLOFCClassList 'GLOFC Class List')
 ### Namespaces
 <a name='GLOFC'></a>
 ## GLOFC Namespace
@@ -38,7 +38,7 @@ This namespace contains the controller 3D classes which allow the lookat and eye
 | Classes | |
 | :--- | :--- |
 | [Controller3D](GLOFC_Controller_Controller3D 'GLOFC.Controller.Controller3D') | Class brings together keyboard, mouse, posdir, zoom to provide a means to move thru the playfield and zoom.<br/>Handles keyboard actions and mouse actions to provide a nice method of controlling the 3d playfield <br/>Attaches to a GLWindowControl and hooks its events to provide control <br/> |
-| [Controller3DBase](GLOFC_Controller_Controller3DBase 'GLOFC.Controller.Controller3DBase') | base class for 3dControllers - handles mouse and keyboard <br/> |
+| [Controller3DBase](GLOFC_Controller_Controller3DBase 'GLOFC.Controller.Controller3DBase') | Base class for 3dControllers - handles mouse and keyboard <br/> |
 | [Controller3Dd](GLOFC_Controller_Controller3Dd 'GLOFC.Controller.Controller3Dd') | Class brings together keyboard, mouse, posdir, zoom to provide a means to move thru the playfield and zoom.<br/>Handles keyboard actions and mouse actions to provide a nice method of controlling the 3d playfield <br/>Attaches to a GLWindowControl and hooks its events to provide control <br/> |
 | [KeyboardMonitor](GLOFC_Controller_KeyboardMonitor 'GLOFC.Controller.KeyboardMonitor') | Keyboard monitor - used to track keypresses<br/> |
 | [PositionCamera](GLOFC_Controller_PositionCamera 'GLOFC.Controller.PositionCamera') | Holds position (lookat, eye) and camera direction<br/> |
