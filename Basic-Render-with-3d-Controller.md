@@ -15,7 +15,7 @@ gl3dcontroller.Start(glwfc, new Vector3(0, 0, 0), new Vector3(135f, 0, 0f), 1F);
 
 ```
 
-This example sets up the [[3d controller|GLOFC_Controller_Controller3D]] with near and far perspective distances, speed of mouse movement, zoom 1 distance (see controller help). It then starts the controller, hooking it to glwfc, and setting the lookat point (0,0,0) and the eye position by [[camera position (135,0,0) and zoom (1)|GLOFC_Controller_PositionCamera]].
+This example sets up the [[3d controller|GLOFC_Controller_Controller3D]] with near and far perspective distances, speed of mouse movement, zoom 1 distance (see controller help). It then starts the controller, hooking it to glwfc, and setting the lookat point (0,0,0) and the eye position by camera position (135,0,0) and zoom (1) using [[PositionCamera|GLOFC_Controller_PositionCamera]].
 
 The default OFC system uses +Z away from the viewer (as per DirectX) but if you want +Z to be near to the viewer, [as per openGL, see Right Handed System](https://learnopengl.com/Getting-started/Coordinate-Systems) then the following bit of code puts it into that mode.
 
