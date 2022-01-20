@@ -40,7 +40,7 @@ items.Add(new GLColorShaderObjectTranslation(), "COSOT");
 items.Add( new GLTexturedShaderObjectTranslation(),"TEXOT");
 ```
 
-The shaders are taken from the stock set which ships with OFC, see [[GLOFC.GL4.Shaders Namespace in the class list|Index]]
+The shaders are taken from the stock set which ships with OFC, see [[GLOFC.GL4.Shaders Namespace in the class list|GLOFC-Class-List]]
 
 They are added to the [[GLItemsList heap|GLOFC_GL4_GLItemsList]] which was constructed as the class was made so they can be cleanly disposed of in ShaderTest_Closed callback. They are given names "COSW" etc to identify them.
 
@@ -50,7 +50,7 @@ They are added to the [[GLItemsList heap|GLOFC_GL4_GLItemsList]] which was const
 items.Add(new GLTexture2D(Properties.Resources.dotted2, SizedInternalFormat.Rgba8), "dotted2");
 ```
 
-The texture is made with a bitmap taken from project resources, and configured to be 8 bit RGBA. See [[GLOFC.GL4.Textures Namespace in the class list for a list of texture types|Index]]
+The texture is made with a bitmap taken from project resources, and configured to be 8 bit RGBA. See [[GLOFC.GL4.Textures Namespace in the class list for a list of texture types|GLOFC-Class-List]]
 
 ### Then we make some renderable items
 
@@ -76,7 +76,7 @@ rObjects.Add(items.Shader("COSW"), ri1);
 
 [[GLRenderState|GLOFC_GL4_GLRenderState]] is created, and holds all the switches OpenGL uses to control the render.  These get applied automatically on each render by OFC.  Here we are asking for a render state suitable for lines, with a line width of 1.
 
-Then we create a set of lines into a Vector4 (rs1) from the line factory found in [[GLOFC.GL4.ShapeFactory Namespace in the class list|Index]].
+Then we create a set of lines into a Vector4 (rs1) from the line factory found in [[GLOFC.GL4.ShapeFactory Namespace in the class list|GLOFC-Class-List]].
 
 We create a color array to colour the render.
 
