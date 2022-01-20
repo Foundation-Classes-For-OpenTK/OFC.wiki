@@ -1,4 +1,4 @@
-This render add the 3dController.
+[This example](https://github.com/Foundation-Classes-For-OpenTK/OFC/blob/master/Tests/TestSimple.cs) adds the 3dController to the basic render.
 
 ### Setting up the 3d controller
 
