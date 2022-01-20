@@ -273,6 +273,7 @@ public void SlewToPositionZoom(OpenTK.Vector3 normpos, float zoom, float timesle
 ## Controller3D.Start(GLMatrixCalc, PositionCamera, GLWindowControl, Vector3, Vector3, float) Method
 Start the class with this matrixcalc and position camera. Pass the GL window control, and the initial lookat/cameradirection and zoom   
            The controller implements the following eye and lookat control:  
+             
            Mouse:  
            Left Hold and drag: Rotate camera in Elevation and Azimuth  
            Right Hold and drag: Translate Lookat/Eye on the XZ plane (left/right/forward/backwards)  
