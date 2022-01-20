@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Textures](index#GLOFC_GL4_Textures 'GLOFC.GL4.Textures')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Textures](GLOFC-Class-List#GLOFC_GL4_Textures 'GLOFC.GL4.Textures')
 ## GLTexture2DArray Class
 2 Dimensional array texture. 2d arrays do not interpolate between z pixels, unlike 3d textures  
 ```csharp

@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.Utils](index#GLOFC_Utils 'GLOFC.Utils')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.Utils](GLOFC-Class-List#GLOFC_Utils 'GLOFC.Utils')
 ## PolledTimer Class
 A polled timer, handling as many timers as required.  
 Used in GL Controls, and you must call PolledTimer.ProcessTimers() in your system tick to make the timers work.  

@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Buffers](index#GLOFC_GL4_Buffers 'GLOFC.GL4.Buffers')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Buffers](GLOFC-Class-List#GLOFC_GL4_Buffers 'GLOFC.GL4.Buffers')
 ## GLSetOfObjectsWithLabels Class
 Set of GLObjectWithLabels  
 Add and remove blocks of tagged objects, will clean up empty OWL when required  

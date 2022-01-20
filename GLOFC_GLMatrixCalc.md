@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC](index#GLOFC 'GLOFC')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
 ## GLMatrixCalc Class
 This class holds and computes the model and projection matrices, and the screen co-ord matrix  
 ```csharp

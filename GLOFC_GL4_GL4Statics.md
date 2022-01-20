@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
 ## GL4Statics Class
 GL4 Statics functions are specific functions for GL4.  Some of these are used by the render state so you don't have to control them manually.  
 ```csharp

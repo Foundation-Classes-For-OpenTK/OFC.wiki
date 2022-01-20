@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.Controller](index#GLOFC_Controller 'GLOFC.Controller')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.Controller](GLOFC-Class-List#GLOFC_Controller 'GLOFC.Controller')
 ## PositionCamerad Class
 Holds position (lookat, eye) and camera direction  
 ```csharp

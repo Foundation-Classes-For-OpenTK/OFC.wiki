@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Shaders](index#GLOFC_GL4_Shaders 'GLOFC.GL4.Shaders')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Shaders](GLOFC-Class-List#GLOFC_GL4_Shaders 'GLOFC.GL4.Shaders')
 ## GLShaderCompute Class
 Compute Shader class. Inherit from this to make a compute shader   
 You can either run it directly, or you can add it to a RenderableList to mix it with renderable items  

@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Shaders.Basic](index#GLOFC_GL4_Shaders_Basic 'GLOFC.GL4.Shaders.Basic')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Shaders.Basic](GLOFC-Class-List#GLOFC_GL4_Shaders_Basic 'GLOFC.GL4.Shaders.Basic')
 ## GLMultipleTexturedBlended Class
 Shader, allows blending of multiple images, and selection of image base through matrix/position  
 instanced position.  Allows you to throw multiple blending differing images at random positions and common rotations.  

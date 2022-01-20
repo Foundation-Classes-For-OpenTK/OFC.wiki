@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Shaders.Fragment](index#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderFixedColor Class
 Pipeline shader, Fixed Colour fragment shader  
 Requires: No inputs   

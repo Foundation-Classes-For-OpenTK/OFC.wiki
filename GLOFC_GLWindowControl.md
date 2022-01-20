@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC](index#GLOFC 'GLOFC')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
 ## GLWindowControl Interface
 This is the base interface which feed thru events from the window driving to consumers  
 GLWinFormControl is based on it, and uses OpenTk.GLControl as the winforms control to receive all key/mouse events from  

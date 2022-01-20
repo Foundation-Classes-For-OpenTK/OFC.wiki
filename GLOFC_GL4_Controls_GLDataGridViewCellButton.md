@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Controls](index#GLOFC_GL4_Controls 'GLOFC.GL4.Controls')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Controls](GLOFC-Class-List#GLOFC_GL4_Controls 'GLOFC.GL4.Controls')
 ## GLDataGridViewCellButton Class
 Data grid view cell with a button.  
 Inherited from GLButton. Note most of the GLBaseControl functionality GLButton inherits is not applicable and should not be used.  

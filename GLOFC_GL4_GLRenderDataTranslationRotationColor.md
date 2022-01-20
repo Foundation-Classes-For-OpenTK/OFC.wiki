@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
 ## GLRenderDataTranslationRotationColor Class
 Rotation, Position, Scale plus Color data in ColorBind. Expands on GLRenderDataTranslationRotation  
 ```csharp

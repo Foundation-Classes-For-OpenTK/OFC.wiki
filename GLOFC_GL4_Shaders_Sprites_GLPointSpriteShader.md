@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Shaders.Sprites](index#GLOFC_GL4_Shaders_Sprites 'GLOFC.GL4.Shaders.Sprites')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Shaders.Sprites](GLOFC-Class-List#GLOFC_GL4_Shaders_Sprites 'GLOFC.GL4.Shaders.Sprites')
 ## GLPointSpriteShader Class
 Point sprite shader based on eye position vs sprite position.  Needs point sprite on and program point size   
 ```csharp

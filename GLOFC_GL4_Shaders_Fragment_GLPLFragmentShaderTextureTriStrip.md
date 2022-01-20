@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Shaders.Fragment](index#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderTextureTriStrip Class
 Shader, Co-ords are from a triangle strip, with a vertexid which must be modulo 4 aligned for the first primitive.   
 vertexid allows the shader to adjust to the front/back nature of the auto coords fed to it (00 01 10 11 .. 00 01 10 11)  

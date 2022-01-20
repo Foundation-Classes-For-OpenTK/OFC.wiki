@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
 ## GLMatrixCalcUniformBlock Class
 Matrix uniform block stored into uniform buffer 0 (fixed). The uniform block is formatted as follows:  
 layout(std140, binding=0) uniform MatrixCalc  

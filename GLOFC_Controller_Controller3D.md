@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.Controller](index#GLOFC_Controller 'GLOFC.Controller')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.Controller](GLOFC-Class-List#GLOFC_Controller 'GLOFC.Controller')
 ## Controller3D Class
 Class brings together keyboard, mouse, posdir, zoom to provide a means to move thru the playfield and zoom.  
 Handles keyboard actions and mouse actions to provide a nice method of controlling the 3d playfield   
@@ -271,7 +271,34 @@ public void SlewToPositionZoom(OpenTK.Vector3 normpos, float zoom, float timesle
   
 <a name='GLOFC_Controller_Controller3D_Start(GLOFC_GLMatrixCalc_GLOFC_Controller_PositionCamera_GLOFC_GLWindowControl_OpenTK_Vector3_OpenTK_Vector3_float)'></a>
 ## Controller3D.Start(GLMatrixCalc, PositionCamera, GLWindowControl, Vector3, Vector3, float) Method
-Start the class with this matrixcalc and position camera. Pass the GL window control, and the initial lookat/cameradirection and zoom 
+Start the class with this matrixcalc and position camera. Pass the GL window control, and the initial lookat/cameradirection and zoom   
+           The controller implements the following eye and lookat control:  
+           Mouse:  
+           Left Hold and drag: Rotate camera in Elevation and Azimuth  
+           Right Hold and drag: Translate Lookat/Eye on the XZ plane (left/right/forward/backwards)  
+           Left+Right Hold and drag: Translate Lookat/Eye on the YX plane (up/down)  
+           Key mapping for Translate:  
+           * Ctrl M = Change Y hold mode  
+           * Left Key, A = Left (X)  
+           * Right Key, D = Right (X)  
+           * Up Key, W = Forward (Z)  
+           * Down Key, S = Backward (Z)  
+           * Page Up Key, R = Up (Y)  
+           * Page Down Key, F = Down (Y)  
+           Shift doubles the speed when combined.  
+           Key mapping for Zoom:  
+           * Numpad +, M = Zoom in  
+           * Numpad -, N = Zoom out  
+           * Ctrl 1-9 Zoom to set distance  
+           Key mapping for camera:  
+           * Numpad 8, T = Pitch up (Elevation)  
+           * Numpad 2, G = Pitch down (Elevation)  
+           * Numpad 4, Q = Turn left (Azimuth)  
+           * Numpad 6, E = Turn right (Azimuth)  
+           * Numpad 9 Rotate camera left  
+           * Numpad 3 Rotate camera right  
+           Shift doubles the speed when combined.       
+           
 ```csharp
 public void Start(GLOFC.GLMatrixCalc mc, GLOFC.Controller.PositionCamera pc, GLOFC.GLWindowControl win, OpenTK.Vector3 lookat, OpenTK.Vector3 cameradirdegrees, float zoomn);
 ```

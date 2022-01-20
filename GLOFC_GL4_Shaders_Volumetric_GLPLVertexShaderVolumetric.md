@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Shaders.Volumetric](index#GLOFC_GL4_Shaders_Volumetric 'GLOFC.GL4.Shaders.Volumetric')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Shaders.Volumetric](GLOFC-Class-List#GLOFC_GL4_Shaders_Volumetric 'GLOFC.GL4.Shaders.Volumetric')
 ## GLPLVertexShaderVolumetric Class
 Vertex shader for volumetric shading.    
 ```csharp

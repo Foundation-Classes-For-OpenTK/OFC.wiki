@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.WaveFront](index#GLOFC_WaveFront 'GLOFC.WaveFront')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.WaveFront](GLOFC-Class-List#GLOFC_WaveFront 'GLOFC.WaveFront')
 ## GLWaveformObject Class
 Wavefront object, pointing to vertices (may be shared with other objects)    
 Indicies, and containing meta data like materials  

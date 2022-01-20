@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
 ## GLVertexArray Class
 Vertex Array indicate binding of buffers to draws. Mapping is usually dealt with by GLRenderableItem static setup functions.  
 ```csharp

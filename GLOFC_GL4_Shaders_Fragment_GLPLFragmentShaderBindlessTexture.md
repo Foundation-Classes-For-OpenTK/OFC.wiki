@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Shaders.Fragment](index#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderBindlessTexture Class
 Pipeline shader, texture shader,  
 renders an texture ARB dependent either on primitive number/2 (so to be used with a triangle strip) or image id in location 2  

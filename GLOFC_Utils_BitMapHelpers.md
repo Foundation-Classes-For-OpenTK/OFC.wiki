@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.Utils](index#GLOFC_Utils 'GLOFC.Utils')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.Utils](GLOFC-Class-List#GLOFC_Utils 'GLOFC.Utils')
 ## BitMapHelpers Class
 Static Class to help draw bitmaps  
 ```csharp

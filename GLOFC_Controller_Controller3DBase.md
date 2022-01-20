@@ -1,7 +1,7 @@
-#### [GLOFC](index 'index')
-### [GLOFC.Controller](index#GLOFC_Controller 'GLOFC.Controller')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.Controller](GLOFC-Class-List#GLOFC_Controller 'GLOFC.Controller')
 ## Controller3DBase Class
-base class for 3dControllers - handles mouse and keyboard   
+Base class for 3dControllers - handles mouse and keyboard   
 ```csharp
 public abstract class Controller3DBase
 ```

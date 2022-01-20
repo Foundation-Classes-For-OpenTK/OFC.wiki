@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.WinForm](index#GLOFC_WinForm 'GLOFC.WinForm')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.WinForm](GLOFC-Class-List#GLOFC_WinForm 'GLOFC.WinForm')
 ## GLWinFormControl Class
 A win form control version of GLWindowControl  
 Runs a GLControl from OpenTK, and vectors the GLControl events thru the GLWindowControl standard event interfaces.  

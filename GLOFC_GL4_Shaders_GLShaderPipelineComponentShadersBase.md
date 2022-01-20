@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Shaders](index#GLOFC_GL4_Shaders 'GLOFC.GL4.Shaders')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Shaders](GLOFC-Class-List#GLOFC_GL4_Shaders 'GLOFC.GL4.Shaders')
 ## GLShaderPipelineComponentShadersBase Class
 Base class for all pipeline shaders parts. Derive from this to create a pipeline shader  
 Once compiled and linked these are added to a GLShaderPipeline to form a complete shader  

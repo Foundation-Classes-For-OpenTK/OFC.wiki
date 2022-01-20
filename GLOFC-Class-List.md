@@ -1,4 +1,4 @@
-#### [GLOFC](GLOFCClassList 'GLOFC Class List')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
 ### Namespaces
 <a name='GLOFC'></a>
 ## GLOFC Namespace

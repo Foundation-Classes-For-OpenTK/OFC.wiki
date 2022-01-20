@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.ShapeFactory](index#GLOFC_GL4_ShapeFactory 'GLOFC.GL4.ShapeFactory')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.ShapeFactory](GLOFC-Class-List#GLOFC_GL4_ShapeFactory 'GLOFC.GL4.ShapeFactory')
 ## GLTapeObjectFactory Class
 Shape factor for tapes  
 ```csharp

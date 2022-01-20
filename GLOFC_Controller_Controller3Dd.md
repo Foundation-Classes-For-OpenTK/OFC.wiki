@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.Controller](index#GLOFC_Controller 'GLOFC.Controller')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.Controller](GLOFC-Class-List#GLOFC_Controller 'GLOFC.Controller')
 ## Controller3Dd Class
 Class brings together keyboard, mouse, posdir, zoom to provide a means to move thru the playfield and zoom.  
 Handles keyboard actions and mouse actions to provide a nice method of controlling the 3d playfield   

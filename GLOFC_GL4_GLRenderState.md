@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4](index#GLOFC_GL4 'GLOFC.GL4')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
 ## GLRenderState Class
 Wraps the openGL main state variables in a class so they get selected correctly for each render.  
              An instance of this class is associated with each GLRenderableItem  

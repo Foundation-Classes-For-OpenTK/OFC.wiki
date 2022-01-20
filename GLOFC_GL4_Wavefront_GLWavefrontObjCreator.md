@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Wavefront](index#GLOFC_GL4_Wavefront 'GLOFC.GL4.Wavefront')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Wavefront](GLOFC-Class-List#GLOFC_GL4_Wavefront 'GLOFC.GL4.Wavefront')
 ## GLWavefrontObjCreator Class
 This class takes a list of waveform objects, and creates shaders/renderable items to represent them, adding them  
 to the GLItemsList and GLRenderProgramSortedList.  

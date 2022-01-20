@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Textures](index#GLOFC_GL4_Textures 'GLOFC.GL4.Textures')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Textures](GLOFC-Class-List#GLOFC_GL4_Textures 'GLOFC.GL4.Textures')
 ## GLTexture1DArray Class
 1 Dimensional array texture.   
 ```csharp

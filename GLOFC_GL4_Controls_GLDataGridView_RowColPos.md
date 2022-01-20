@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Controls](index#GLOFC_GL4_Controls 'GLOFC.GL4.Controls').[GLDataGridView](GLOFC_GL4_Controls_GLDataGridView 'GLOFC.GL4.Controls.GLDataGridView')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Controls](GLOFC-Class-List#GLOFC_GL4_Controls 'GLOFC.GL4.Controls').[GLDataGridView](GLOFC_GL4_Controls_GLDataGridView 'GLOFC.GL4.Controls.GLDataGridView')
 ## GLDataGridView.RowColPos Class
 Class to hold a row, column, location and celllocation
 ```csharp

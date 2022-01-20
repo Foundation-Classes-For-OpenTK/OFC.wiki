@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC](index#GLOFC 'GLOFC')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
 ## GLKeyEventArgs Class
 Key arguments  
 ```csharp

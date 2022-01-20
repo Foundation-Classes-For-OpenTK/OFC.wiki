@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC](index#GLOFC 'GLOFC')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
 ## GLStaticsVector2 Class
 Static helper functions for Vector2  
 ```csharp

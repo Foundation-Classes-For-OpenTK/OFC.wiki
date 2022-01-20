@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Buffers](index#GLOFC_GL4_Buffers 'GLOFC.GL4.Buffers')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Buffers](GLOFC-Class-List#GLOFC_GL4_Buffers 'GLOFC.GL4.Buffers')
 ## GLVertexBufferIndirect Class
 Class holds a buffer for a vertex, and an set of indirect buffers, both have a defined size   
 you can add updates to it and remove sections by index  

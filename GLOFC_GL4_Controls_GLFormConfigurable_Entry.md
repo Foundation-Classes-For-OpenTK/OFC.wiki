@@ -1,5 +1,5 @@
-#### [GLOFC](index 'index')
-### [GLOFC.GL4.Controls](index#GLOFC_GL4_Controls 'GLOFC.GL4.Controls').[GLFormConfigurable](GLOFC_GL4_Controls_GLFormConfigurable 'GLOFC.GL4.Controls.GLFormConfigurable')
+#### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
+### [GLOFC.GL4.Controls](GLOFC-Class-List#GLOFC_GL4_Controls 'GLOFC.GL4.Controls').[GLFormConfigurable](GLOFC_GL4_Controls_GLFormConfigurable 'GLOFC.GL4.Controls.GLFormConfigurable')
 ## GLFormConfigurable.Entry Class
 This is an entry, descripting one visual element on the form. These are added to the form by the Add function before Init is called  
 ControlTypes supported are GLMultiLineTextBox, GLNumberBoxLong, GLNumberBoxDouble, GLNumberBoxFloat, GLCheckBox, GLLabel, GLDateTimePicker, GLComboBox  
