@@ -17,13 +17,10 @@ The OnLoad sets up and constructs the render.
 First it creates a [[MatrixCalc|GLOFC_GLMatrixCalc]] and initialises it.
 
 ``
-``
-
-            matrixcalc = new GLMatrixCalc();                            // must make after GL window is made
-            matrixcalc.ResizeViewPort(this, glwfc.Size);                // inform matrix calc of window size
-            matrixcalc.CalculateModelMatrix(new Vector3(0, 0, 0), new Vector2(135, 0), 50, 0);  // set up the lookat position, the camera direction, the distance and rotation
-            matrixcalc.CalculateProjectionMatrix();                     // and set the project matrix
-
+matrixcalc = new GLMatrixCalc();                            // must make after GL window is made
+matrixcalc.ResizeViewPort(this, glwfc.Size);                // inform matrix calc of window size
+matrixcalc.CalculateModelMatrix(new Vector3(0, 0, 0), new Vector2(135, 0), 50, 0);  // set up the positions
+matrixcalc.CalculateProjectionMatrix();                     // and set the project matrix
 ``
 
 This sets up the viewport, and calculates the [model and project matrices](https://learnopengl.com/Getting-started/Coordinate-Systems).
