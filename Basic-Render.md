@@ -1,4 +1,4 @@
-The most simplest render is detailed in [Test Render](https://github.com/Foundation-Classes-For-OpenTK/OFC/blob/master/Tests/TestRender.cs) test file. 
+[This example](https://github.com/Foundation-Classes-For-OpenTK/OFC/blob/master/Tests/TestRender.cs) is the most simplest render.
 
 This is a windows form, consisting of a docked panel called glControlContainer.  This panel will hold the GLControl from OpenTK
 
