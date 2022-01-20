@@ -1,5 +1,7 @@
 [This example](https://github.com/Foundation-Classes-For-OpenTK/OFC/blob/master/Tests/TestSimple.cs) adds the 3dController to the basic render.
 
+The controller keys and mouse bindings are described [[here in the Start function|GLOFC_Controller_Controller3D]]
+
 ### Setting up the 3d controller
 
 On load initialises the [[3d controller|GLOFC_Controller_Controller3D]]:
