@@ -8,20 +8,20 @@ public static class GLShapeObjectFactory
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; GLShapeObjectFactory  
 ### Properties
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_TexQuad'></a>
-## GLShapeObjectFactory.TexQuad Property
-A Tex Quad (-+,++,+-,--) clockwise winding
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_TexQuadCCW'></a>
+## GLShapeObjectFactory.TexQuadCCW Property
+A Tex Quad (--,+-,++,-+) anticlockwise winding
 ```csharp
-public static OpenTK.Vector2[] TexQuad { get; set; }
+public static OpenTK.Vector2[] TexQuadCCW { get; set; }
 ```
 #### Property Value
 [OpenTK.Vector2](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector2 'OpenTK.Vector2')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_TexQuadInv'></a>
-## GLShapeObjectFactory.TexQuadInv Property
-A Tex Quad Inverted (--,+-,++,-+) anticlockwise winding
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_TexQuadCW'></a>
+## GLShapeObjectFactory.TexQuadCW Property
+A Tex Quad (-+,++,+-,--) clockwise winding
 ```csharp
-public static OpenTK.Vector2[] TexQuadInv { get; set; }
+public static OpenTK.Vector2[] TexQuadCW { get; set; }
 ```
 #### Property Value
 [OpenTK.Vector2](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector2 'OpenTK.Vector2')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
@@ -103,94 +103,106 @@ Number of lines
 [OpenTK.Vector4](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector4 'OpenTK.Vector4')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 Line start/end points
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)'></a>
-## GLShapeObjectFactory.CreateQuad(float, float, Nullable&lt;Vector3&gt;, Nullable&lt;Vector3&gt;, float) Method
-Create a Quad  (--,+-,++,-+) winding anticlockwise  
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)'></a>
+## GLShapeObjectFactory.CreateQuad(float, float, Nullable&lt;Vector3&gt;, Nullable&lt;Vector3&gt;, float, bool) Method
+Create a Quad (--,+-,++,-+) winding anticlockwise  
 ```csharp
-public static OpenTK.Vector4[] CreateQuad(float width, float height, System.Nullable<OpenTK.Vector3> rotationradians=null, System.Nullable<OpenTK.Vector3> pos=null, float scale=1f);
+public static OpenTK.Vector4[] CreateQuad(float width, float height, System.Nullable<OpenTK.Vector3> rotationradians=null, System.Nullable<OpenTK.Vector3> pos=null, float scale=1f, bool ccw=true);
 ```
 #### Parameters
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_width'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_width'></a>
 `width` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 Width required
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_height'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_height'></a>
 `height` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 Height required
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_rotationradians'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_rotationradians'></a>
 `rotationradians` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 Any rotation
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_pos'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_pos'></a>
 `pos` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 World position
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_scale'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_scale'></a>
 `scale` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 Any sizing for both axis
+  
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_ccw'></a>
+`ccw` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Counter clock wise winding
   
 #### Returns
 [OpenTK.Vector4](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector4 'OpenTK.Vector4')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 Quad
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)'></a>
-## GLShapeObjectFactory.CreateQuad(float, int, int, Nullable&lt;Vector3&gt;, Nullable&lt;Vector3&gt;, float) Method
-Create Quad for bitmaps, scaling height to bitmap height/width ratio  
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)'></a>
+## GLShapeObjectFactory.CreateQuad(float, int, int, Nullable&lt;Vector3&gt;, Nullable&lt;Vector3&gt;, float, bool) Method
+Create Quad for bitmaps, scaling height to bitmap height/width ratio. (--,+-,++,-+) winding anticlockwise  
 ```csharp
-public static OpenTK.Vector4[] CreateQuad(float width, int bitmapwidth, int bitmapheight, System.Nullable<OpenTK.Vector3> rotationradians=null, System.Nullable<OpenTK.Vector3> pos=null, float scale=1f);
+public static OpenTK.Vector4[] CreateQuad(float width, int bitmapwidth, int bitmapheight, System.Nullable<OpenTK.Vector3> rotationradians=null, System.Nullable<OpenTK.Vector3> pos=null, float scale=1f, bool ccw=true);
 ```
 #### Parameters
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_width'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_width'></a>
 `width` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 Width required
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_bitmapwidth'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_bitmapwidth'></a>
 `bitmapwidth` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 Width of bitmap
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_bitmapheight'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_bitmapheight'></a>
 `bitmapheight` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 Height of bitmap
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_rotationradians'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_rotationradians'></a>
 `rotationradians` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 Any rotation
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_pos'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_pos'></a>
 `pos` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 World position
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_scale'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_scale'></a>
 `scale` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 Any sizing for both axis
+  
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_int_int_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_ccw'></a>
+`ccw` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Counter clock wise winding
   
 #### Returns
 [OpenTK.Vector4](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector4 'OpenTK.Vector4')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 Quad
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)'></a>
-## GLShapeObjectFactory.CreateQuad(float, Nullable&lt;Vector3&gt;, Nullable&lt;Vector3&gt;, float) Method
-Create Square Quad   
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)'></a>
+## GLShapeObjectFactory.CreateQuad(float, Nullable&lt;Vector3&gt;, Nullable&lt;Vector3&gt;, float, bool) Method
+Create Square Quad (--,+-,++,-+) winding anticlockwise  
 ```csharp
-public static OpenTK.Vector4[] CreateQuad(float widthheight, System.Nullable<OpenTK.Vector3> rotationradians=null, System.Nullable<OpenTK.Vector3> pos=null, float scale=1f);
+public static OpenTK.Vector4[] CreateQuad(float widthheight, System.Nullable<OpenTK.Vector3> rotationradians=null, System.Nullable<OpenTK.Vector3> pos=null, float scale=1f, bool ccw=true);
 ```
 #### Parameters
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_widthheight'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_widthheight'></a>
 `widthheight` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 Width and Height required
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_rotationradians'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_rotationradians'></a>
 `rotationradians` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 Any rotation
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_pos'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_pos'></a>
 `pos` [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 World position
   
-<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float)_scale'></a>
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_scale'></a>
 `scale` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
 Any sizing for both axis
+  
+<a name='GLOFC_GL4_ShapeFactory_GLShapeObjectFactory_CreateQuad(float_System_Nullable_OpenTK_Vector3__System_Nullable_OpenTK_Vector3__float_bool)_ccw'></a>
+`ccw` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Counter clock wise winding
   
 #### Returns
 [OpenTK.Vector4](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector4 'OpenTK.Vector4')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  

@@ -145,6 +145,15 @@ public bool InErrorCondition { get; set; }
 #### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
+<a name='GLOFC_GL4_Controls_GLMultiLineTextBox_Insert'></a>
+## GLMultiLineTextBox.Insert Property
+Insert mode 
+```csharp
+public bool Insert { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='GLOFC_GL4_Controls_GLMultiLineTextBox_IsSelectionActive'></a>
 ## GLMultiLineTextBox.IsSelectionActive Property
 Is selection active 
@@ -163,6 +172,15 @@ public System.Drawing.Color LineColor { get; set; }
 #### Property Value
 [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
   
+<a name='GLOFC_GL4_Controls_GLMultiLineTextBox_LineHeight'></a>
+## GLMultiLineTextBox.LineHeight Property
+Height of lines. Note changing Font changes this
+```csharp
+public int LineHeight { get; set; }
+```
+#### Property Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 <a name='GLOFC_GL4_Controls_GLMultiLineTextBox_MaxLineLength'></a>
 ## GLMultiLineTextBox.MaxLineLength Property
 Maximum line length found (not including line termination characters)
@@ -175,7 +193,9 @@ public int MaxLineLength { get; set; }
 <a name='GLOFC_GL4_Controls_GLMultiLineTextBox_MultiLineMode'></a>
 ## GLMultiLineTextBox.MultiLineMode Property
 Set true to enable multiline text box.   
-           Set false for a single line text box, in which case TextAlign then determines alignment in box (vert only)
+           Set false for a single line text box, in which case TextAlign then determines alignment in box (vert only)  
+           Do this before control becomes active.  
+           
 ```csharp
 public bool MultiLineMode { get; set; }
 ```
@@ -482,6 +502,19 @@ public void InsertTextWithCRLF(string text, bool insertinplace=false);
   
 <a name='GLOFC_GL4_Controls_GLMultiLineTextBox_InsertTextWithCRLF(string_bool)_insertinplace'></a>
 `insertinplace` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
+  
+<a name='GLOFC_GL4_Controls_GLMultiLineTextBox_OverwriteText(string)'></a>
+## GLMultiLineTextBox.OverwriteText(string) Method
+Overwrite text at cursor position. No CR/LF is allowed in text.  
+           Any current selection is removed.  
+           
+```csharp
+public void OverwriteText(string text);
+```
+#### Parameters
+<a name='GLOFC_GL4_Controls_GLMultiLineTextBox_OverwriteText(string)_text'></a>
+`text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
   
 <a name='GLOFC_GL4_Controls_GLMultiLineTextBox_Paste()'></a>

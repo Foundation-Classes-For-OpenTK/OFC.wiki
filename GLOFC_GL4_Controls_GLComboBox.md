@@ -47,60 +47,6 @@ public GLComboBox(string name, System.Drawing.Rectangle location, System.Collect
   
   
 ### Properties
-<a name='GLOFC_GL4_Controls_GLComboBox_ArrowBorderColor'></a>
-## GLComboBox.ArrowBorderColor Property
-Scroll bar arrow button border color
-```csharp
-public System.Drawing.Color ArrowBorderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ArrowButtonColor'></a>
-## GLComboBox.ArrowButtonColor Property
-Scroll bar arrow button color
-```csharp
-public System.Drawing.Color ArrowButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ArrowColor'></a>
-## GLComboBox.ArrowColor Property
-Scroll bar arrow color
-```csharp
-public System.Drawing.Color ArrowColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ArrowColorScaling'></a>
-## GLComboBox.ArrowColorScaling Property
-Scroll bar arrow color gradient scaling
-```csharp
-public float ArrowColorScaling { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ArrowDownDrawAngle'></a>
-## GLComboBox.ArrowDownDrawAngle Property
-Scroll bar arrow down button gradient fill draw angle
-```csharp
-public float ArrowDownDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ArrowUpDrawAngle'></a>
-## GLComboBox.ArrowUpDrawAngle Property
-Scroll bar arrow up button gradient fill draw angle
-```csharp
-public float ArrowUpDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
 <a name='GLOFC_GL4_Controls_GLComboBox_DisableChangeKeys'></a>
 ## GLComboBox.DisableChangeKeys Property
 Stop responding to up/down/left/right directly. Return will still work
@@ -218,15 +164,6 @@ public int[] ItemSeperators { get; set; }
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
-<a name='GLOFC_GL4_Controls_GLComboBox_MouseOverButtonColor'></a>
-## GLComboBox.MouseOverButtonColor Property
-Scroll bar mouse over color
-```csharp
-public System.Drawing.Color MouseOverButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
 <a name='GLOFC_GL4_Controls_GLComboBox_MouseOverColor'></a>
 ## GLComboBox.MouseOverColor Property
 Face color mouse over color 
@@ -236,14 +173,14 @@ public System.Drawing.Color MouseOverColor { get; set; }
 #### Property Value
 [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
   
-<a name='GLOFC_GL4_Controls_GLComboBox_MousePressedButtonColor'></a>
-## GLComboBox.MousePressedButtonColor Property
-Scroll bar mouse pressed color
+<a name='GLOFC_GL4_Controls_GLComboBox_ScrollBarTheme'></a>
+## GLComboBox.ScrollBarTheme Property
+Scroll bar theme
 ```csharp
-public System.Drawing.Color MousePressedButtonColor { get; set; }
+public GLOFC.GL4.Controls.GLScrollBarTheme ScrollBarTheme { get; }
 ```
 #### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
+[GLScrollBarTheme](GLOFC_GL4_Controls_GLScrollBarTheme 'GLOFC.GL4.Controls.GLScrollBarTheme')
   
 <a name='GLOFC_GL4_Controls_GLComboBox_SelectedIndex'></a>
 ## GLComboBox.SelectedIndex Property
@@ -281,15 +218,6 @@ public string SelectedItem { get; set; }
 #### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
   
-<a name='GLOFC_GL4_Controls_GLComboBox_SliderColor'></a>
-## GLComboBox.SliderColor Property
-Scroll bar slider color
-```csharp
-public System.Drawing.Color SliderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
 <a name='GLOFC_GL4_Controls_GLComboBox_Text'></a>
 ## GLComboBox.Text Property
 Current selected text 
@@ -298,42 +226,6 @@ public string Text { get; }
 ```
 #### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ThumbBorderColor'></a>
-## GLComboBox.ThumbBorderColor Property
-Scroll bar thumb border color
-```csharp
-public System.Drawing.Color ThumbBorderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ThumbButtonColor'></a>
-## GLComboBox.ThumbButtonColor Property
-Scroll bar button color
-```csharp
-public System.Drawing.Color ThumbButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ThumbColorScaling'></a>
-## GLComboBox.ThumbColorScaling Property
-Scroll bar thumb color gradient scaling
-```csharp
-public float ThumbColorScaling { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLComboBox_ThumbDrawAngle'></a>
-## GLComboBox.ThumbDrawAngle Property
-Scroll bar thumb color gradient angle
-```csharp
-public float ThumbDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
   
 ### Methods
 <a name='GLOFC_GL4_Controls_GLComboBox_IsThisOrChildOf(GLOFC_GL4_Controls_GLBaseControl)'></a>

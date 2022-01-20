@@ -117,11 +117,6 @@ This namespace contains a OFC User Interface which allows you to produce a UI fo
 
 | Classes | |
 | :--- | :--- |
-| [AnimateOpacity](GLOFC_GL4_Controls_AnimateOpacity 'GLOFC.GL4.Controls.AnimateOpacity') | Animator for Opacity. Top level controls only.<br/> |
-| [AnimateScale](GLOFC_GL4_Controls_AnimateScale 'GLOFC.GL4.Controls.AnimateScale') | Animator for ScaleWindow. Top level controls only.<br/> |
-| [AnimateSize](GLOFC_GL4_Controls_AnimateSize 'GLOFC.GL4.Controls.AnimateSize') | Animator for size<br/> |
-| [AnimateTimeBase](GLOFC_GL4_Controls_AnimateTimeBase 'GLOFC.GL4.Controls.AnimateTimeBase') | Animation Time Base class to provide most of the animation control logic<br/> |
-| [AnimateTranslate](GLOFC_GL4_Controls_AnimateTranslate 'GLOFC.GL4.Controls.AnimateTranslate') | Animator to move control<br/> |
 | [GLAutoCheckBoxMenuItem](GLOFC_GL4_Controls_GLAutoCheckBoxMenuItem 'GLOFC.GL4.Controls.GLAutoCheckBoxMenuItem') | Auto check menu item for menu strips<br/> |
 | [GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl') | Base class for all controls<br/> |
 | [GLButton](GLOFC_GL4_Controls_GLButton 'GLOFC.GL4.Controls.GLButton') | Button control<br/> |
@@ -132,6 +127,11 @@ This namespace contains a OFC User Interface which allows you to produce a UI fo
 | [GLCheckBoxBase](GLOFC_GL4_Controls_GLCheckBoxBase 'GLOFC.GL4.Controls.GLCheckBoxBase') | Base class for check boxes<br/> |
 | [GLComboBox](GLOFC_GL4_Controls_GLComboBox 'GLOFC.GL4.Controls.GLComboBox') | Combo Box control<br/> |
 | [GLContextMenu](GLOFC_GL4_Controls_GLContextMenu 'GLOFC.GL4.Controls.GLContextMenu') | Context Menu instance of GLMenuStrip<br/>Use Show() to make it visible and attach to parent.<br/> |
+| [GLControlAnimateOpacity](GLOFC_GL4_Controls_GLControlAnimateOpacity 'GLOFC.GL4.Controls.GLControlAnimateOpacity') | Animator for Opacity. Top level controls only.<br/> |
+| [GLControlAnimateScale](GLOFC_GL4_Controls_GLControlAnimateScale 'GLOFC.GL4.Controls.GLControlAnimateScale') | Animator for ScaleWindow. Top level controls only.<br/> |
+| [GLControlAnimateSize](GLOFC_GL4_Controls_GLControlAnimateSize 'GLOFC.GL4.Controls.GLControlAnimateSize') | Animator for size<br/> |
+| [GLControlAnimateTimeBase](GLOFC_GL4_Controls_GLControlAnimateTimeBase 'GLOFC.GL4.Controls.GLControlAnimateTimeBase') | Animation Time Base class to provide most of the animation control logic<br/> |
+| [GLControlAnimateTranslate](GLOFC_GL4_Controls_GLControlAnimateTranslate 'GLOFC.GL4.Controls.GLControlAnimateTranslate') | Animator to move control<br/> |
 | [GLControlDisplay](GLOFC_GL4_Controls_GLControlDisplay 'GLOFC.GL4.Controls.GLControlDisplay') | Control display implements a GLWindowControl interface to hook to GLWinFormControl<br/>And implements the top level control which holds all other controls as children.<br/> |
 | [GLDataGridView](GLOFC_GL4_Controls_GLDataGridView 'GLOFC.GL4.Controls.GLDataGridView') | Data Grid View control<br/>Control does not support editing - viewing only.<br/> |
 | [GLDataGridViewCellBase](GLOFC_GL4_Controls_GLDataGridViewCellBase 'GLOFC.GL4.Controls.GLDataGridViewCellBase') | Base class for various cell types<br/> |
@@ -164,6 +164,7 @@ This namespace contains a OFC User Interface which allows you to produce a UI fo
 | [GLNumberBoxLong](GLOFC_GL4_Controls_GLNumberBoxLong 'GLOFC.GL4.Controls.GLNumberBoxLong') | Number box for long<br/> |
 | [GLPanel](GLOFC_GL4_Controls_GLPanel 'GLOFC.GL4.Controls.GLPanel') | Panel control. Used to encapsulate other controls inside it.<br/> |
 | [GLScrollBar](GLOFC_GL4_Controls_GLScrollBar 'GLOFC.GL4.Controls.GLScrollBar') | Scroll bar control, horizontal or vertical<br/> |
+| [GLScrollBarTheme](GLOFC_GL4_Controls_GLScrollBarTheme 'GLOFC.GL4.Controls.GLScrollBarTheme') | This is the themeing class for a scroll bar. One is attached to each scroll bar. It can be shared between multiple scroll bars on some controls.<br/> |
 | [GLScrollPanel](GLOFC_GL4_Controls_GLScrollPanel 'GLOFC.GL4.Controls.GLScrollPanel') | Scroll panel control.<br/>Must not be a child of GLControlDisplay<br/> |
 | [GLScrollPanelScrollBar](GLOFC_GL4_Controls_GLScrollPanelScrollBar 'GLOFC.GL4.Controls.GLScrollPanelScrollBar') | Panel with scroll bar<br/> |
 | [GLSubmenuMenuItem](GLOFC_GL4_Controls_GLSubmenuMenuItem 'GLOFC.GL4.Controls.GLSubmenuMenuItem') | Sub Menu item for menu strips<br/> |
@@ -179,7 +180,7 @@ This namespace contains a OFC User Interface which allows you to produce a UI fo
 | Interfaces | |
 | :--- | :--- |
 | [GLDataGridViewCell](GLOFC_GL4_Controls_GLDataGridViewCell 'GLOFC.GL4.Controls.GLDataGridViewCell') | Data grid view cell interface<br/> |
-| [IControlAnimation](GLOFC_GL4_Controls_IControlAnimation 'GLOFC.GL4.Controls.IControlAnimation') | Interface for Animators<br/> |
+| [IGLControlAnimation](GLOFC_GL4_Controls_IGLControlAnimation 'GLOFC.GL4.Controls.IGLControlAnimation') | Interface for Animators<br/> |
   
 <a name='GLOFC_GL4_Operations'></a>
 ## GLOFC.GL4.Operations Namespace

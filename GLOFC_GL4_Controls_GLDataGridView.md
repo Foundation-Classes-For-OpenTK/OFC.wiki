@@ -31,32 +31,32 @@ public GLDataGridView(string name, System.Drawing.Rectangle location);
   
   
 ### Fields
-<a name='GLOFC_GL4_Controls_GLDataGridView_ContextPanelColumnHeaders'></a>
-## GLDataGridView.ContextPanelColumnHeaders Field
+<a name='GLOFC_GL4_Controls_GLDataGridView_ContextMenuColumnHeaders'></a>
+## GLDataGridView.ContextMenuColumnHeaders Field
 Context menu for column headers  
            The context menu Opening callback is fed with a tag with the class RowColPos so it knows what column and location has been clicked on. (col=-1 for top left)
 ```csharp
-public GLContextMenu ContextPanelColumnHeaders;
+public GLContextMenu ContextMenuColumnHeaders;
 ```
 #### Field Value
 [GLContextMenu](GLOFC_GL4_Controls_GLContextMenu 'GLOFC.GL4.Controls.GLContextMenu')
   
-<a name='GLOFC_GL4_Controls_GLDataGridView_ContextPanelContent'></a>
-## GLDataGridView.ContextPanelContent Field
-Context menu for content panel.  
+<a name='GLOFC_GL4_Controls_GLDataGridView_ContextMenuGrid'></a>
+## GLDataGridView.ContextMenuGrid Field
+Context menu for the grid  
            The context menu Opening callback is fed with a tag with the class RowColPos so it knows what cell and location has been clicked on (row=col=-1 if none)
 ```csharp
-public GLContextMenu ContextPanelContent;
+public GLContextMenu ContextMenuGrid;
 ```
 #### Field Value
 [GLContextMenu](GLOFC_GL4_Controls_GLContextMenu 'GLOFC.GL4.Controls.GLContextMenu')
   
-<a name='GLOFC_GL4_Controls_GLDataGridView_ContextPanelRowHeaders'></a>
-## GLDataGridView.ContextPanelRowHeaders Field
+<a name='GLOFC_GL4_Controls_GLDataGridView_ContextMenuRowHeaders'></a>
+## GLDataGridView.ContextMenuRowHeaders Field
 Context menu for row headers.  
            The context menu Opening callback is fed with a tag with the class RowColPos so it knows what row and location has been clicked on. 
 ```csharp
-public GLContextMenu ContextPanelRowHeaders;
+public GLContextMenu ContextMenuRowHeaders;
 ```
 #### Field Value
 [GLContextMenu](GLOFC_GL4_Controls_GLContextMenu 'GLOFC.GL4.Controls.GLContextMenu')
@@ -257,6 +257,24 @@ public int FirstDisplayIndex { get; set; }
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
+<a name='GLOFC_GL4_Controls_GLDataGridView_HorizontalScrollVisible'></a>
+## GLDataGridView.HorizontalScrollVisible Property
+Enable Horizontal scroll bar visibility 
+```csharp
+public bool HorizontalScrollVisible { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='GLOFC_GL4_Controls_GLDataGridView_RowCountOffset'></a>
+## GLDataGridView.RowCountOffset Property
+Row count offset to add to RowIndex when showing row count 
+```csharp
+public int RowCountOffset { get; set; }
+```
+#### Property Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 <a name='GLOFC_GL4_Controls_GLDataGridView_RowHeaderEnable'></a>
 ## GLDataGridView.RowHeaderEnable Property
 Row header show/no show
@@ -284,6 +302,15 @@ public System.Collections.Generic.IList<GLOFC.GL4.Controls.GLDataGridViewRow> Ro
 #### Property Value
 [System.Collections.Generic.IList&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IList-1 'System.Collections.Generic.IList`1')[GLDataGridViewRow](GLOFC_GL4_Controls_GLDataGridViewRow 'GLOFC.GL4.Controls.GLDataGridViewRow')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IList-1 'System.Collections.Generic.IList`1')
   
+<a name='GLOFC_GL4_Controls_GLDataGridView_ScrollBarTheme'></a>
+## GLDataGridView.ScrollBarTheme Property
+Scroll bar theme
+```csharp
+public GLOFC.GL4.Controls.GLScrollBarTheme ScrollBarTheme { get; }
+```
+#### Property Value
+[GLScrollBarTheme](GLOFC_GL4_Controls_GLScrollBarTheme 'GLOFC.GL4.Controls.GLScrollBarTheme')
+  
 <a name='GLOFC_GL4_Controls_GLDataGridView_ScrollBarWidth'></a>
 ## GLDataGridView.ScrollBarWidth Property
 Scroll bar width 
@@ -295,7 +322,7 @@ public int ScrollBarWidth { get; set; }
   
 <a name='GLOFC_GL4_Controls_GLDataGridView_SelectCellSelectsRow'></a>
 ## GLDataGridView.SelectCellSelectsRow Property
-Clicking on a cell in a row selects the whole row 
+Left clicking on a cell in a row selects the whole row 
 ```csharp
 public bool SelectCellSelectsRow { get; set; }
 ```
@@ -328,6 +355,15 @@ public System.Action SelectionCleared { get; set; }
 ```
 #### Property Value
 [System.Action](https://docs.microsoft.com/en-us/dotnet/api/System.Action 'System.Action')
+  
+<a name='GLOFC_GL4_Controls_GLDataGridView_SelectRowOnRightClick'></a>
+## GLDataGridView.SelectRowOnRightClick Property
+Right clicking on a cell in a row selects the whole row 
+```csharp
+public bool SelectRowOnRightClick { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
 <a name='GLOFC_GL4_Controls_GLDataGridView_SortAscending'></a>
 ## GLDataGridView.SortAscending Property
@@ -383,6 +419,15 @@ public System.Action<System.Drawing.Graphics,System.Drawing.Rectangle> UserPaint
 #### Property Value
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Drawing.Graphics](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Graphics 'System.Drawing.Graphics')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Drawing.Rectangle](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Rectangle 'System.Drawing.Rectangle')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
+<a name='GLOFC_GL4_Controls_GLDataGridView_VerticalScrollVisible'></a>
+## GLDataGridView.VerticalScrollVisible Property
+Enable Vertical scroll bar visibility 
+```csharp
+public bool VerticalScrollVisible { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 ### Methods
 <a name='GLOFC_GL4_Controls_GLDataGridView_AddColumn(GLOFC_GL4_Controls_GLDataGridViewColumn)'></a>
 ## GLDataGridView.AddColumn(GLDataGridViewColumn) Method
@@ -408,6 +453,13 @@ public void AddRow(GLOFC.GL4.Controls.GLDataGridViewRow row, int insertatrow=-1)
 <a name='GLOFC_GL4_Controls_GLDataGridView_AddRow(GLOFC_GL4_Controls_GLDataGridViewRow_int)_insertatrow'></a>
 `insertatrow` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
+  
+<a name='GLOFC_GL4_Controls_GLDataGridView_Clear()'></a>
+## GLDataGridView.Clear() Method
+Clear the DGV 
+```csharp
+public void Clear();
+```
   
 <a name='GLOFC_GL4_Controls_GLDataGridView_ClearSelection()'></a>
 ## GLDataGridView.ClearSelection() Method

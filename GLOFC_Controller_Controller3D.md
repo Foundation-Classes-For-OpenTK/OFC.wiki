@@ -148,6 +148,13 @@ public void PanZoomTo(OpenTK.Vector3 normtarget, float zoom, float time=0f);
 `time` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
   
   
+<a name='GLOFC_Controller_Controller3D_RecalcMatrices()'></a>
+## Controller3D.RecalcMatrices() Method
+Recalculate matrix - only use if changed a fundamental in matrixcalc 
+```csharp
+public void RecalcMatrices();
+```
+  
 <a name='GLOFC_Controller_Controller3D_RecalcMatrixIfMoved(float_float)'></a>
 ## Controller3D.RecalcMatrixIfMoved(float, float) Method
 Recalc matrix if moved 

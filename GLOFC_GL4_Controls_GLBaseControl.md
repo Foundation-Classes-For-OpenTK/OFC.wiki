@@ -43,10 +43,10 @@ public GLOFC.GL4.Controls.GLBaseControl.AnchorType Anchor { get; set; }
 ## GLBaseControl.Animators Property
 List of animators for this control 
 ```csharp
-public System.Collections.Generic.List<GLOFC.GL4.Controls.IControlAnimation> Animators { get; set; }
+public System.Collections.Generic.List<GLOFC.GL4.Controls.IGLControlAnimation> Animators { get; set; }
 ```
 #### Property Value
-[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[IControlAnimation](GLOFC_GL4_Controls_IControlAnimation 'GLOFC.GL4.Controls.IControlAnimation')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[IGLControlAnimation](GLOFC_GL4_Controls_IGLControlAnimation 'GLOFC.GL4.Controls.IGLControlAnimation')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_AutoSize'></a>
 ## GLBaseControl.AutoSize Property

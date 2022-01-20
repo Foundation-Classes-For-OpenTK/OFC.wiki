@@ -34,60 +34,6 @@ public GLScrollPanelScrollBar(string name, System.Drawing.Rectangle location);
   
   
 ### Properties
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ArrowBorderColor'></a>
-## GLScrollPanelScrollBar.ArrowBorderColor Property
-Scroll bar arrow button border color
-```csharp
-public System.Drawing.Color ArrowBorderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ArrowButtonColor'></a>
-## GLScrollPanelScrollBar.ArrowButtonColor Property
-Scroll bar arrow button color
-```csharp
-public System.Drawing.Color ArrowButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ArrowColor'></a>
-## GLScrollPanelScrollBar.ArrowColor Property
-Scroll bar arrow color
-```csharp
-public System.Drawing.Color ArrowColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ArrowColorScaling'></a>
-## GLScrollPanelScrollBar.ArrowColorScaling Property
-Scroll bar arrow color gradient scaling
-```csharp
-public float ArrowColorScaling { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ArrowDownDrawAngle'></a>
-## GLScrollPanelScrollBar.ArrowDownDrawAngle Property
-Scroll bar arrow down button gradient fill draw angle
-```csharp
-public float ArrowDownDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ArrowUpDrawAngle'></a>
-## GLScrollPanelScrollBar.ArrowUpDrawAngle Property
-Scroll bar arrow up button gradient fill draw angle
-```csharp
-public float ArrowUpDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
 <a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_AutoSize'></a>
 ## GLScrollPanelScrollBar.AutoSize Property
 Disable autosize 
@@ -133,24 +79,6 @@ public bool EnableVertScrolling { get; set; }
 #### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_MouseOverButtonColor'></a>
-## GLScrollPanelScrollBar.MouseOverButtonColor Property
-Scroll bar mouse over color
-```csharp
-public System.Drawing.Color MouseOverButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_MousePressedButtonColor'></a>
-## GLScrollPanelScrollBar.MousePressedButtonColor Property
-Scroll bar mouse pressed color
-```csharp
-public System.Drawing.Color MousePressedButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
 <a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ScrollBackColor'></a>
 ## GLScrollPanelScrollBar.ScrollBackColor Property
 Scroll panelback color
@@ -160,6 +88,15 @@ public System.Drawing.Color ScrollBackColor { get; set; }
 #### Property Value
 [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
   
+<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ScrollBarTheme'></a>
+## GLScrollPanelScrollBar.ScrollBarTheme Property
+Scroll bar theme
+```csharp
+public GLOFC.GL4.Controls.GLScrollBarTheme ScrollBarTheme { get; }
+```
+#### Property Value
+[GLScrollBarTheme](GLOFC_GL4_Controls_GLScrollBarTheme 'GLOFC.GL4.Controls.GLScrollBarTheme')
+  
 <a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ScrollBarWidth'></a>
 ## GLScrollPanelScrollBar.ScrollBarWidth Property
 Scroll bar width 
@@ -168,51 +105,6 @@ public int ScrollBarWidth { get; }
 ```
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_SliderColor'></a>
-## GLScrollPanelScrollBar.SliderColor Property
-Scroll bar slider color 
-```csharp
-public System.Drawing.Color SliderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ThumbBorderColor'></a>
-## GLScrollPanelScrollBar.ThumbBorderColor Property
-Scroll bar thumb border color
-```csharp
-public System.Drawing.Color ThumbBorderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ThumbButtonColor'></a>
-## GLScrollPanelScrollBar.ThumbButtonColor Property
-Scroll bar thumb button color
-```csharp
-public System.Drawing.Color ThumbButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ThumbColorScaling'></a>
-## GLScrollPanelScrollBar.ThumbColorScaling Property
-Scroll bar thumb color gradient scaling
-```csharp
-public float ThumbColorScaling { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_ThumbDrawAngle'></a>
-## GLScrollPanelScrollBar.ThumbDrawAngle Property
-Scroll bar thumb color gradient angle
-```csharp
-public float ThumbDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
   
 ### Methods
 <a name='GLOFC_GL4_Controls_GLScrollPanelScrollBar_Add(GLOFC_GL4_Controls_GLBaseControl_bool)'></a>

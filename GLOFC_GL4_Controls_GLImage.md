@@ -18,6 +18,7 @@ public GLImage();
 <a name='GLOFC_GL4_Controls_GLImage_GLImage(string_System_Drawing_Rectangle_System_Drawing_Image_System_Nullable_System_Drawing_Color_)'></a>
 ## GLImage.GLImage(string, Rectangle, Image, Nullable&lt;Color&gt;) Constructor
 Create an image control  
+Image may be null, in which case you will get a empty square of BackColor, which may be useful.  
 ```csharp
 public GLImage(string name, System.Drawing.Rectangle location, System.Drawing.Image img, System.Nullable<System.Drawing.Color> backcolour=null);
 ```

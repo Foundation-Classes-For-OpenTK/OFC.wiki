@@ -115,6 +115,15 @@ public bool ShowHeaderText { get; set; }
 #### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
+<a name='GLOFC_GL4_Controls_GLDataGridViewRow_Tag'></a>
+## GLDataGridViewRow.Tag Property
+User tag
+```csharp
+public object Tag { get; set; }
+```
+#### Property Value
+[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')
+  
 <a name='GLOFC_GL4_Controls_GLDataGridViewRow_this_int_'></a>
 ## GLDataGridViewRow.this[int] Property
 Return cell at column index.  Null if cell does not exist

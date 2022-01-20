@@ -44,60 +44,6 @@ public GLScrollBar(string name, System.Drawing.Rectangle pos, int min, int max);
   
   
 ### Properties
-<a name='GLOFC_GL4_Controls_GLScrollBar_ArrowBorderColor'></a>
-## GLScrollBar.ArrowBorderColor Property
-Scroll bar arrow button border color
-```csharp
-public System.Drawing.Color ArrowBorderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_ArrowButtonColor'></a>
-## GLScrollBar.ArrowButtonColor Property
-Scroll bar arrow button color
-```csharp
-public System.Drawing.Color ArrowButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_ArrowColor'></a>
-## GLScrollBar.ArrowColor Property
-Scroll bar arrow color
-```csharp
-public System.Drawing.Color ArrowColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_ArrowColorScaling'></a>
-## GLScrollBar.ArrowColorScaling Property
-Scroll bar arrow color gradient scaling
-```csharp
-public float ArrowColorScaling { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_ArrowDownDrawAngle'></a>
-## GLScrollBar.ArrowDownDrawAngle Property
-Scroll bar arrow down button gradient fill draw angle
-```csharp
-public float ArrowDownDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_ArrowUpDrawAngle'></a>
-## GLScrollBar.ArrowUpDrawAngle Property
-Scroll bar arrow up button gradient fill draw angle
-```csharp
-public float ArrowUpDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
 <a name='GLOFC_GL4_Controls_GLScrollBar_AutoSize'></a>
 ## GLScrollBar.AutoSize Property
 Disable autosize 
@@ -152,24 +98,6 @@ public int Minimum { get; set; }
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
-<a name='GLOFC_GL4_Controls_GLScrollBar_MouseOverButtonColor'></a>
-## GLScrollBar.MouseOverButtonColor Property
-Scroll bar mouse over color
-```csharp
-public System.Drawing.Color MouseOverButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_MousePressedButtonColor'></a>
-## GLScrollBar.MousePressedButtonColor Property
-Scroll bar mouse pressed color
-```csharp
-public System.Drawing.Color MousePressedButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
 <a name='GLOFC_GL4_Controls_GLScrollBar_Scroll'></a>
 ## GLScrollBar.Scroll Property
 Callback when scroll bar is moved 
@@ -178,15 +106,6 @@ public System.Action<GLOFC.GL4.Controls.GLScrollBar,GLOFC.GL4.Controls.GLScrollB
 ```
 #### Property Value
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLScrollBar](GLOFC_GL4_Controls_GLScrollBar 'GLOFC.GL4.Controls.GLScrollBar')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[ScrollEventArgs](GLOFC_GL4_Controls_GLScrollBar#GLOFC_GL4_Controls_GLScrollBar_ScrollEventArgs 'GLOFC.GL4.Controls.GLScrollBar.ScrollEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_SliderColor'></a>
-## GLScrollBar.SliderColor Property
-Scroll bar slider color 
-```csharp
-public System.Drawing.Color SliderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
   
 <a name='GLOFC_GL4_Controls_GLScrollBar_SmallChange'></a>
 ## GLScrollBar.SmallChange Property
@@ -197,41 +116,14 @@ public int SmallChange { get; set; }
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
-<a name='GLOFC_GL4_Controls_GLScrollBar_ThumbBorderColor'></a>
-## GLScrollBar.ThumbBorderColor Property
-Scroll bar thumb border color
+<a name='GLOFC_GL4_Controls_GLScrollBar_Theme'></a>
+## GLScrollBar.Theme Property
+Themeing control for the scrollbar 
 ```csharp
-public System.Drawing.Color ThumbBorderColor { get; set; }
+public GLOFC.GL4.Controls.GLScrollBarTheme Theme { get; set; }
 ```
 #### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_ThumbButtonColor'></a>
-## GLScrollBar.ThumbButtonColor Property
-Scroll bar thumb button color
-```csharp
-public System.Drawing.Color ThumbButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_ThumbColorScaling'></a>
-## GLScrollBar.ThumbColorScaling Property
-Scroll bar thumb color gradient scaling
-```csharp
-public float ThumbColorScaling { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLScrollBar_ThumbDrawAngle'></a>
-## GLScrollBar.ThumbDrawAngle Property
-Scroll bar thumb color gradient angle
-```csharp
-public float ThumbDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
+[GLScrollBarTheme](GLOFC_GL4_Controls_GLScrollBarTheme 'GLOFC.GL4.Controls.GLScrollBarTheme')
   
 <a name='GLOFC_GL4_Controls_GLScrollBar_Value'></a>
 ## GLScrollBar.Value Property

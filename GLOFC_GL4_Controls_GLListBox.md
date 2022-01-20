@@ -33,60 +33,6 @@ public GLListBox(string n, System.Drawing.Rectangle pos, System.Collections.Gene
   
   
 ### Properties
-<a name='GLOFC_GL4_Controls_GLListBox_ArrowBorderColor'></a>
-## GLListBox.ArrowBorderColor Property
-Scroll bar arrow button border color
-```csharp
-public System.Drawing.Color ArrowBorderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ArrowButtonColor'></a>
-## GLListBox.ArrowButtonColor Property
-Scroll bar arrow button color
-```csharp
-public System.Drawing.Color ArrowButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ArrowColor'></a>
-## GLListBox.ArrowColor Property
-Scroll bar arrow color
-```csharp
-public System.Drawing.Color ArrowColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ArrowColorScaling'></a>
-## GLListBox.ArrowColorScaling Property
-Scroll bar arrow color gradient scaling
-```csharp
-public float ArrowColorScaling { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ArrowDownDrawAngle'></a>
-## GLListBox.ArrowDownDrawAngle Property
-Scroll bar arrow down button gradient fill draw angle
-```csharp
-public float ArrowDownDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ArrowUpDrawAngle'></a>
-## GLListBox.ArrowUpDrawAngle Property
-Scroll bar arrow up button gradient fill draw angle
-```csharp
-public float ArrowUpDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
 <a name='GLOFC_GL4_Controls_GLListBox_DisplayableItems'></a>
 ## GLListBox.DisplayableItems Property
 Number of items that can fit within box. Not valid until layout has occurred
@@ -177,29 +123,11 @@ public int[] ItemSeperators { get; set; }
 #### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
-<a name='GLOFC_GL4_Controls_GLListBox_MouseOverButtonColor'></a>
-## GLListBox.MouseOverButtonColor Property
-Scroll bar mouse over color
-```csharp
-public System.Drawing.Color MouseOverButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
 <a name='GLOFC_GL4_Controls_GLListBox_MouseOverColor'></a>
 ## GLListBox.MouseOverColor Property
 Mouse over color 
 ```csharp
 public System.Drawing.Color MouseOverColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_MousePressedButtonColor'></a>
-## GLListBox.MousePressedButtonColor Property
-Scroll bar mouse pressed color
-```csharp
-public System.Drawing.Color MousePressedButtonColor { get; set; }
 ```
 #### Property Value
 [System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
@@ -212,6 +140,15 @@ public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLKeyEventArgs> Othe
 ```
 #### Property Value
 [System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+  
+<a name='GLOFC_GL4_Controls_GLListBox_ScrollBarTheme'></a>
+## GLListBox.ScrollBarTheme Property
+Scroll bar theme
+```csharp
+public GLOFC.GL4.Controls.GLScrollBarTheme ScrollBarTheme { get; }
+```
+#### Property Value
+[GLScrollBarTheme](GLOFC_GL4_Controls_GLScrollBarTheme 'GLOFC.GL4.Controls.GLScrollBarTheme')
   
 <a name='GLOFC_GL4_Controls_GLListBox_ScrollBarWidth'></a>
 ## GLListBox.ScrollBarWidth Property
@@ -294,15 +231,6 @@ public bool ShowFocusHighlight { get; set; }
 #### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
-<a name='GLOFC_GL4_Controls_GLListBox_SliderColor'></a>
-## GLListBox.SliderColor Property
-Scroll bar slider color
-```csharp
-public System.Drawing.Color SliderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
 <a name='GLOFC_GL4_Controls_GLListBox_Text'></a>
 ## GLListBox.Text Property
 Return selected item text or null if not selected. On set, does not call SelectedIndexChanged. Set is case sensitive 
@@ -311,42 +239,6 @@ public string Text { get; set; }
 ```
 #### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ThumbBorderColor'></a>
-## GLListBox.ThumbBorderColor Property
-Scroll bar thumb border color
-```csharp
-public System.Drawing.Color ThumbBorderColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ThumbButtonColor'></a>
-## GLListBox.ThumbButtonColor Property
-Scroll bar thumb button color
-```csharp
-public System.Drawing.Color ThumbButtonColor { get; set; }
-```
-#### Property Value
-[System.Drawing.Color](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Color 'System.Drawing.Color')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ThumbColorScaling'></a>
-## GLListBox.ThumbColorScaling Property
-Scroll bar thumb color gradient scaling
-```csharp
-public float ThumbColorScaling { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
-  
-<a name='GLOFC_GL4_Controls_GLListBox_ThumbDrawAngle'></a>
-## GLListBox.ThumbDrawAngle Property
-Scroll bar thumb color gradient angle
-```csharp
-public float ThumbDrawAngle { get; set; }
-```
-#### Property Value
-[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
   
 ### Methods
 <a name='GLOFC_GL4_Controls_GLListBox_FocusDown(int)'></a>

@@ -47,7 +47,7 @@ public float ForeDisabledScaling { get; set; }
   
 <a name='GLOFC_GL4_Controls_GLImageBase_Image'></a>
 ## GLImageBase.Image Property
-Image to display 
+Image to display.
 ```csharp
 public System.Drawing.Image Image { get; set; }
 ```

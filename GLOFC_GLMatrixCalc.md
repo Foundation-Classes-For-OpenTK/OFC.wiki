@@ -15,18 +15,6 @@ Construct
 public GLMatrixCalc();
 ```
   
-### Fields
-<a name='GLOFC_GLMatrixCalc_ModelAxisFlipY'></a>
-## GLMatrixCalc.ModelAxisFlipY Field
-Axis flip to set direction of +x,+y,+z.   
-notice flipping y affects the order of vertex for winding.. the vertex models need to have a opposite winding order  
-to make the ccw cull test work.  this also affects things in shaders if you do rotations inside them  
-```csharp
-public bool ModelAxisFlipY;
-```
-#### Field Value
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
-  
 ### Properties
 <a name='GLOFC_GLMatrixCalc_CountMatrixCalcs'></a>
 ## GLMatrixCalc.CountMatrixCalcs Property
@@ -117,6 +105,19 @@ public OpenTK.Vector3 LookAt { get; set; }
 ```
 #### Property Value
 [OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')
+  
+<a name='GLOFC_GLMatrixCalc_ModelAxisPositiveZAwayFromViewer'></a>
+## GLMatrixCalc.ModelAxisPositiveZAwayFromViewer Property
+OpenGL operates a +X to right, +Y upwards, and +Z towards the viewer.  
+You may want to operate a +X to right, +Y upwards, and +Z away from viewer.  The majority of OFC is in this mode.  
+Setting this to true enables this.   
+Note the winding of surfaces will be affected. The winding of surfaces will need changing or changing the FrontFace mode will be required.   
+This should be set at startup. Changing it requires new Model and Project matrix calculations  
+```csharp
+public bool ModelAxisPositiveZAwayFromViewer { get; set; }
+```
+#### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
 <a name='GLOFC_GLMatrixCalc_ModelMatrix'></a>
 ## GLMatrixCalc.ModelMatrix Property
@@ -307,61 +308,67 @@ public virtual System.Drawing.Point AdjustWindowCoordToViewPortCoord(System.Draw
   
 <a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector2_float_float)'></a>
 ## GLMatrixCalc.CalculateModelMatrix(Vector3, Vector2, float, float) Method
-Calculate the model matrix, which is the model translated to world space then to view space..
+Calculate the model matrix, which is the model translated to world space then to view space, using a lookat, camera direction and distance  
 ```csharp
 public void CalculateModelMatrix(OpenTK.Vector3 lookat, OpenTK.Vector2 cameradirection, float distance, float camerarotation);
 ```
 #### Parameters
 <a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector2_float_float)_lookat'></a>
 `lookat` [OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')  
+The lookat position 
   
 <a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector2_float_float)_cameradirection'></a>
 `cameradirection` [OpenTK.Vector2](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector2 'OpenTK.Vector2')  
+The camera direction in degrees.  
+            * camera.x rotates around the x axis (elevation) and camera.y rotates around the y axis (aziumth)  
+            * Elevation: 0 is straignt up, 180 is straight down, 90 is level  
+            * Azimuth in opengl +Z towards the viewer: 180 is straight forward, 0 is straight back  
+            * Azimuth in +Z away from the viewer: 0 is straight forward, 180 is straight back  
+            
   
 <a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector2_float_float)_distance'></a>
 `distance` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+Distance between eye and lookat
   
 <a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector2_float_float)_camerarotation'></a>
 `camerarotation` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+Camera rotation in degrees. 0 is upright
   
   
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_OpenTK_Vector2_float)'></a>
-## GLMatrixCalc.CalculateModelMatrix(Vector3, Vector3, Vector2, float) Method
-Calculate the model matrix, which is the model translated to world space then to view space..
+<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_float)'></a>
+## GLMatrixCalc.CalculateModelMatrix(Vector3, Vector3, float) Method
+Calculate the model matrix, which is the model translated to world space then to view space, using a lookat, camera direction and distance  
 ```csharp
-public void CalculateModelMatrix(OpenTK.Vector3 lookat, OpenTK.Vector3 eyeposition, OpenTK.Vector2 cameradirection, float camerarotation);
+public void CalculateModelMatrix(OpenTK.Vector3 lookat, OpenTK.Vector3 eyeposition, float camerarotation);
 ```
 #### Parameters
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_OpenTK_Vector2_float)_lookat'></a>
+<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_float)_lookat'></a>
 `lookat` [OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')  
+The lookat position 
   
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_OpenTK_Vector2_float)_eyeposition'></a>
+<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_float)_eyeposition'></a>
 `eyeposition` [OpenTK.Vector3](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3 'OpenTK.Vector3')  
+Where the eye is 
   
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_OpenTK_Vector2_float)_cameradirection'></a>
-`cameradirection` [OpenTK.Vector2](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector2 'OpenTK.Vector2')  
-  
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_OpenTK_Vector2_float)_camerarotation'></a>
+<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3_OpenTK_Vector3_float)_camerarotation'></a>
 `camerarotation` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+Camera rotation in degrees. 0 is upright
   
   
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_OpenTK_Vector2d_double)'></a>
-## GLMatrixCalc.CalculateModelMatrix(Vector3d, Vector3d, Vector2d, double) Method
+<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_double)'></a>
+## GLMatrixCalc.CalculateModelMatrix(Vector3d, Vector3d, double) Method
 Calculate the Projection matrix - projects the 3d model space to the 2D screen
 ```csharp
-public void CalculateModelMatrix(OpenTK.Vector3d lookatd, OpenTK.Vector3d eyepositiond, OpenTK.Vector2d cameradirection, double camerarotation);
+public void CalculateModelMatrix(OpenTK.Vector3d lookatd, OpenTK.Vector3d eyepositiond, double camerarotation);
 ```
 #### Parameters
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_OpenTK_Vector2d_double)_lookatd'></a>
+<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_double)_lookatd'></a>
 `lookatd` [OpenTK.Vector3d](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3d 'OpenTK.Vector3d')  
   
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_OpenTK_Vector2d_double)_eyepositiond'></a>
+<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_double)_eyepositiond'></a>
 `eyepositiond` [OpenTK.Vector3d](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector3d 'OpenTK.Vector3d')  
   
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_OpenTK_Vector2d_double)_cameradirection'></a>
-`cameradirection` [OpenTK.Vector2d](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Vector2d 'OpenTK.Vector2d')  
-  
-<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_OpenTK_Vector2d_double)_camerarotation'></a>
+<a name='GLOFC_GLMatrixCalc_CalculateModelMatrix(OpenTK_Vector3d_OpenTK_Vector3d_double)_camerarotation'></a>
 `camerarotation` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
   
   
