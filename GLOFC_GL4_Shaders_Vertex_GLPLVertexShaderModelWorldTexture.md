@@ -2,17 +2,6 @@
 ### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
 ## GLPLVertexShaderModelWorldTexture Class
 Shader, Common Model Translation, Seperate World pos, transform  
-Requires:  
-     location 0 : position: vec4 vertex array of positions model coords, w is ignored  
-     location 1 : texco-ords   
-     location 2 : world-position: vec4 vertex array of world pos for model, instanced, w ignored  
-     uniform buffer 0 : GL MatrixCalc  
-     uniform 22 : objecttransform: mat4 transform of model before world applied (for rotation/scaling)  
-Out:  
-     gl_Position  
-     location 0 : texco  
-     location 1 : modelpos  
-     location 2 : instance id  
 ```csharp
 public class GLPLVertexShaderModelWorldTexture : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -21,7 +10,19 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderModelWorldTexture_GLPLVertexShaderModelWorldTexture()'></a>
 ## GLPLVertexShaderModelWorldTexture.GLPLVertexShaderModelWorldTexture() Constructor
-Constructor 
+Constructor   
+           Requires:  
+                location 0 : position: vec4 vertex array of positions model coords, w is ignored  
+                location 1 : texco-ords   
+                location 2 : world-position: vec4 vertex array of world pos for model, instanced, w ignored  
+                uniform buffer 0 : GL MatrixCalc  
+                uniform 22 : objecttransform: mat4 transform of model before world applied (for rotation/scaling)  
+           Out:  
+                gl_Position  
+                location 0 : texco  
+                location 1 : modelpos  
+                location 2 : instance id  
+           
 ```csharp
 public GLPLVertexShaderModelWorldTexture();
 ```

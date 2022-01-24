@@ -11,7 +11,12 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Shaders_Basic_GLMultipleTexturedBlended_GLMultipleTexturedBlended(bool_int)'></a>
 ## GLMultipleTexturedBlended.GLMultipleTexturedBlended(bool, int) Constructor
-Constructor. Matrix determines if using matrix or vector4 for position. Blendimages gives the number of images to blend, 0 for not 
+Constructor. Matrix determines if using matrix or vector4 for position. Blendimages gives the number of images to blend, 0 for not   
+           Requires:  
+           0 : vec4 of model positions (w not read)  
+           1 : vec2 of texture positions  
+           2 : vec4 of instance positions w = image to display, -1 disable  
+           
 ```csharp
 public GLMultipleTexturedBlended(bool matrix, int blendimages);
 ```

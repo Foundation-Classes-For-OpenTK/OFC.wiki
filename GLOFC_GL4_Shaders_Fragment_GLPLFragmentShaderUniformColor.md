@@ -2,8 +2,6 @@
 ### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderUniformColor Class
 Pipeline shader, uniform decides colour, use GLRenderDataTranslationRotationColour or similar to set the uniform on a per draw basis  
-Requires:  
-     uniform : vec4 of colour  
 ```csharp
 public class GLPLFragmentShaderUniformColor : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -13,6 +11,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderUniformColor_GLPLFragmentShaderUniformColor(int_bool)'></a>
 ## GLPLFragmentShaderUniformColor.GLPLFragmentShaderUniformColor(int, bool) Constructor
 Constructor  
+Requires:  
+     uniform : vec4 of colour  
 ```csharp
 public GLPLFragmentShaderUniformColor(int uniform=25, bool saveable=false);
 ```

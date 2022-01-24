@@ -2,9 +2,6 @@
 ### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderTexture Class
 Shader for a 2D texture bound with 2D vertexes  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
-     texture : 2D texture bound on binding point  
 ```csharp
 public class GLPLFragmentShaderTexture : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -14,6 +11,9 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderTexture_GLPLFragmentShaderTexture(int)'></a>
 ## GLPLFragmentShaderTexture.GLPLFragmentShaderTexture(int) Constructor
 Constructor  
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
+     texture : 2D texture bound on binding point  
 ```csharp
 public GLPLFragmentShaderTexture(int binding=1);
 ```

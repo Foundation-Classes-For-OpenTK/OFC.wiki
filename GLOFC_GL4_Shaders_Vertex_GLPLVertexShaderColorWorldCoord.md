@@ -2,14 +2,6 @@
 ### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
 ## GLPLVertexShaderColorWorldCoord Class
 Shader with colour input  
-Requires:  
-     location 0 : vec4 positions in world space (W ignored)  
-     location 1 : vec4 color components  
-     uniform buffer 0 : standard Matrix uniform block GLMatrixCalcUniformBlock  
-     uniform 22 : optional offset  
-Out:  
-     location 0: vs_color  
-     gl_Position  
 ```csharp
 public class GLPLVertexShaderColorWorldCoord : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -18,7 +10,16 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderColorWorldCoord_GLPLVertexShaderColorWorldCoord(bool)'></a>
 ## GLPLVertexShaderColorWorldCoord.GLPLVertexShaderColorWorldCoord(bool) Constructor
-Constructor 
+Constructor   
+           Requires:  
+                location 0 : vec4 positions in world space (W ignored)  
+                location 1 : vec4 color components  
+                uniform buffer 0 : standard Matrix uniform block GLMatrixCalcUniformBlock  
+                uniform 22 : optional offset  
+           Out:  
+                location 0: vs_color  
+                gl_Position  
+           
 ```csharp
 public GLPLVertexShaderColorWorldCoord(bool useoffset=false);
 ```

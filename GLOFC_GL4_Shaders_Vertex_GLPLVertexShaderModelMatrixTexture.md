@@ -3,6 +3,15 @@
 ## GLPLVertexShaderModelMatrixTexture Class
 Shader, Translation, Texture, autoscale and with matrix controlling rotation, position  
 image scaling with min/max per object  
+```csharp
+public class GLPLVertexShaderModelMatrixTexture : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
+```
+
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLShaderPipelineComponentShadersBase](GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase 'GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase') &#129106; GLPLVertexShaderModelMatrixTexture  
+### Constructors
+<a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderModelMatrixTexture_GLPLVertexShaderModelMatrixTexture(float_bool)'></a>
+## GLPLVertexShaderModelMatrixTexture.GLPLVertexShaderModelMatrixTexture(float, bool) Constructor
+Constructor  
 Requires:  
      location 0 : position: vec4 vertex array of positions model coords  
      location 1 : vec2 texture co-ordinates  
@@ -18,15 +27,6 @@ Out:
      location 2 : instance count  
      location 4 : transform[3][3] image no value as int  
      gl_Position  
-```csharp
-public class GLPLVertexShaderModelMatrixTexture : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
-```
-
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLShaderPipelineComponentShadersBase](GLOFC_GL4_Shaders_GLShaderPipelineComponentShadersBase 'GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase') &#129106; GLPLVertexShaderModelMatrixTexture  
-### Constructors
-<a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderModelMatrixTexture_GLPLVertexShaderModelMatrixTexture(float_bool)'></a>
-## GLPLVertexShaderModelMatrixTexture.GLPLVertexShaderModelMatrixTexture(float, bool) Constructor
-Constructor  
 ```csharp
 public GLPLVertexShaderModelMatrixTexture(float autoscale=0f, bool useeyedistance=true);
 ```

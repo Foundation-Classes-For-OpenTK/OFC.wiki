@@ -2,14 +2,6 @@
 ### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderTextureOffset Class
 Shader for a 2D texture bound with a variable texture offset  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
-     tex binding X : textureObject : 2D texture  
-Pipeline shader, Co-ords are from a triangle strip  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord   
-     tex binding 1 : textureObject : 2D array texture of two bitmaps, 0 and 1.  
-     location 24 : uniform of texture offset (written by start automatically)  
 ```csharp
 public class GLPLFragmentShaderTextureOffset : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -19,6 +11,14 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderTextureOffset_GLPLFragmentShaderTextureOffset(int)'></a>
 ## GLPLFragmentShaderTextureOffset.GLPLFragmentShaderTextureOffset(int) Constructor
 Constructor  
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
+     tex binding X : textureObject : 2D texture  
+Pipeline shader, Co-ords are from a triangle strip  
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord   
+     tex binding 1 : textureObject : 2D array texture of two bitmaps, 0 and 1.  
+     location 24 : uniform of texture offset (written by start automatically)  
 ```csharp
 public GLPLFragmentShaderTextureOffset(int binding=1);
 ```

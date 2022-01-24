@@ -3,11 +3,6 @@
 ## GLPLFragmentShaderTexture2DIndexed Class
 Shader for a 2D Array texture bound using instance to pick between them. Use with GLVertexShaderTextureMatrixTransform  
 discard if alpha is too small or replace with colour  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
-     location 2 : vs_in.vs_instance - instance id to pick texture (added by offset in constructor)E.   
-     location 3 : alpha (if alpha blend enabled) float  
-     tex binding : textureObject : 2D Array texture  
 ```csharp
 public class GLPLFragmentShaderTexture2DIndexed : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -17,6 +12,11 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderTexture2DIndexed_GLPLFragmentShaderTexture2DIndexed(int_int_bool_System_Nullable_System_Drawing_Color_)'></a>
 ## GLPLFragmentShaderTexture2DIndexed.GLPLFragmentShaderTexture2DIndexed(int, int, bool, Nullable&lt;Color&gt;) Constructor
 Constructor  
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
+     location 2 : vs_in.vs_instance - instance id to pick texture (added by offset in constructor)E.   
+     location 3 : alpha (if alpha blend enabled) float  
+     tex binding : textureObject : 2D Array texture  
 ```csharp
 public GLPLFragmentShaderTexture2DIndexed(int offset, int binding=1, bool alphablend=false, System.Nullable<System.Drawing.Color> alphazerocolour=null);
 ```

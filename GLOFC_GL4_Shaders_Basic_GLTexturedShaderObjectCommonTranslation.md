@@ -2,13 +2,6 @@
 ### [GLOFC.GL4.Shaders.Basic](GLOFC-Class-List#GLOFC_GL4_Shaders_Basic 'GLOFC.GL4.Shaders.Basic')
 ## GLTexturedShaderObjectCommonTranslation Class
 Texture, translation, common translation  
-Requires:  
-     location 0 : position: vec4 vertex array of positions  
-     location 1 : vec2 texture co-ords  
-     tex binding 1 : textureObject : 2D   
-     uniform block 0 : GL MatrixCalc  
-     uniform 22 : objecttransform: mat4 transform  
-     uniform 23 : commontransform: mat4 transform  
 ```csharp
 public class GLTexturedShaderObjectCommonTranslation : GLOFC.GL4.Shaders.GLShaderPipeline
 ```
@@ -18,6 +11,13 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Basic_GLTexturedShaderObjectCommonTranslation_GLTexturedShaderObjectCommonTranslation(System_Action_GLOFC_GL4_IGLProgramShader_GLOFC_GLMatrixCalc__System_Action_GLOFC_GL4_IGLProgramShader_)'></a>
 ## GLTexturedShaderObjectCommonTranslation.GLTexturedShaderObjectCommonTranslation(Action&lt;IGLProgramShader,GLMatrixCalc&gt;, Action&lt;IGLProgramShader&gt;) Constructor
 Constructor  
+equires:  
+    location 0 : position: vec4 vertex array of positions  
+    location 1 : vec2 texture co-ords  
+    tex binding 1 : textureObject : 2D   
+    uniform block 0 : GL MatrixCalc  
+    uniform 22 : objecttransform: mat4 transform  
+    uniform 23 : commontransform: mat4 transform  
 ```csharp
 public GLTexturedShaderObjectCommonTranslation(System.Action<GLOFC.GL4.IGLProgramShader,GLOFC.GLMatrixCalc> start=null, System.Action<GLOFC.GL4.IGLProgramShader> finish=null);
 ```

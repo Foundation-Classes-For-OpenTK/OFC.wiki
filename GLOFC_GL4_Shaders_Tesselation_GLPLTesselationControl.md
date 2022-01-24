@@ -2,14 +2,6 @@
 ### [GLOFC.GL4.Shaders.Tesselation](GLOFC-Class-List#GLOFC_GL4_Shaders_Tesselation 'GLOFC.GL4.Shaders.Tesselation')
 ## GLPLTesselationControl Class
 Shader, Tesselation , select tess level  
-Requires:  
-    gl_in  
-    1: worldposinstance  
-    2: instance  
-Output:  
-    gl_out  
-    1: tcs_worldposinstance  
-    2: tcs_instance   
 ```csharp
 public class GLPLTesselationControl : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -19,6 +11,14 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Tesselation_GLPLTesselationControl_GLPLTesselationControl(float)'></a>
 ## GLPLTesselationControl.GLPLTesselationControl(float) Constructor
 Constructor  
+Requires:  
+    gl_in  
+    1: worldposinstance  
+    2: instance  
+Output:  
+    gl_out  
+    1: tcs_worldposinstance  
+    2: tcs_instance   
 ```csharp
 public GLPLTesselationControl(float tess);
 ```

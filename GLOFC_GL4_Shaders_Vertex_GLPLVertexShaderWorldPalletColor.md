@@ -2,12 +2,6 @@
 ### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
 ## GLPLVertexShaderWorldPalletColor Class
 Shader Colours  
-Requires:  
-     location 0 : position: vec4 vertex array of world positions, w = colour image index,  fixed Y if required  
-     uniform buffer 0 : GL MatrixCalc with ScreenMatrix set up  
-Out:  
-     location 0: vs_color  
-     gl_Position  
 ```csharp
 public class GLPLVertexShaderWorldPalletColor : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -17,6 +11,12 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderWorldPalletColor_GLPLVertexShaderWorldPalletColor(OpenTK_Vector4___bool)'></a>
 ## GLPLVertexShaderWorldPalletColor.GLPLVertexShaderWorldPalletColor(Vector4[], bool) Constructor
 Contructor  
+Requires:  
+     location 0 : position: vec4 vertex array of world positions, w = colour image index,  fixed Y if required  
+     uniform buffer 0 : GL MatrixCalc with ScreenMatrix set up  
+Out:  
+     location 0: vs_color  
+     gl_Position  
 ```csharp
 public GLPLVertexShaderWorldPalletColor(OpenTK.Vector4[] colourarray, bool yfromuniform=false);
 ```

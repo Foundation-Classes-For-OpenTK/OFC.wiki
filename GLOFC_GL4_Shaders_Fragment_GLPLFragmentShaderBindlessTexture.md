@@ -3,13 +3,7 @@
 ## GLPLFragmentShaderBindlessTexture Class
 Pipeline shader, texture shader,  
 renders an texture ARB dependent either on primitive number/2 (so to be used with a triangle strip) or image id in location 2  
-with alphablending and discard if transparent  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord   
-     location 3 : flat in wvalue for opacity control (if enabled by usealphablending)  
-     location 4 : image id (if useprimidover2=false)  
-     uniform binding config: ARB bindless texture handles, int 64s  
-     location 24 : uniform of texture offset (written by start automatically)  
+With alphablending and discard if transparent  
 ```csharp
 public class GLPLFragmentShaderBindlessTexture : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -19,6 +13,12 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderBindlessTexture_GLPLFragmentShaderBindlessTexture(int_bool_bool_bool)'></a>
 ## GLPLFragmentShaderBindlessTexture.GLPLFragmentShaderBindlessTexture(int, bool, bool, bool) Constructor
 Constructor  
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord   
+     location 3 : flat in wvalue for opacity control (if enabled by usealphablending)  
+     location 4 : image id (if useprimidover2=false)  
+     uniform binding config: ARB bindless texture handles, int 64s  
+     location 24 : uniform of texture offset (written by start automatically)  
 ```csharp
 public GLPLFragmentShaderBindlessTexture(int arbblock, bool usealphablending=false, bool discardiftransparent=false, bool useprimidover2=true);
 ```

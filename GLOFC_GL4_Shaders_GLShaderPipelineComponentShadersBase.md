@@ -50,6 +50,7 @@ Derived
 &#8627; [GLPLVertexShaderWorldPalletColor](GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderWorldPalletColor 'GLOFC.GL4.Shaders.Vertex.GLPLVertexShaderWorldPalletColor')  
 &#8627; [GLPLVertexShaderWorldTexture](GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderWorldTexture 'GLOFC.GL4.Shaders.Vertex.GLPLVertexShaderWorldTexture')  
 &#8627; [GLPLVertexShaderWorldTextureTriStrip](GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderWorldTextureTriStrip 'GLOFC.GL4.Shaders.Vertex.GLPLVertexShaderWorldTextureTriStrip')  
+&#8627; [GLPLVertexShaderWorldTextureTriStripNorm](GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderWorldTextureTriStripNorm 'GLOFC.GL4.Shaders.Vertex.GLPLVertexShaderWorldTextureTriStripNorm')  
 &#8627; [GLPLGeometricShaderVolumetric](GLOFC_GL4_Shaders_Volumetric_GLPLGeometricShaderVolumetric 'GLOFC.GL4.Shaders.Volumetric.GLPLGeometricShaderVolumetric')  
 &#8627; [GLPLVertexShaderVolumetric](GLOFC_GL4_Shaders_Volumetric_GLPLVertexShaderVolumetric 'GLOFC.GL4.Shaders.Volumetric.GLPLVertexShaderVolumetric')  
 

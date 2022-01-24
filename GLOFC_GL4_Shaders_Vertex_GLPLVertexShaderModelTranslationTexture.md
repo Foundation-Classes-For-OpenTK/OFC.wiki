@@ -3,15 +3,6 @@
 ## GLPLVertexShaderModelTranslationTexture Class
 Shader, Translation, Texture, Common transform, Object transform, Auto Scale  
 uniform 22 should be supplied via RenderItemData  
-Requires:  
-     location 0 : position: vec4 vertex array of model positions  
-     location 1 : vec2 texture co-ords  
-     uniform 0 : GL MatrixCalc  
-     uniform 22 : objecttransform: mat4 array of transforms  
-     uniform 23 : commontransform: mat4 array of transforms  
-Out:  
-     location 0: vs_textureCoordinate  
-     gl_Position  
 ```csharp
 public class GLPLVertexShaderModelTranslationTexture : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -21,6 +12,15 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderModelTranslationTexture_GLPLVertexShaderModelTranslationTexture(float_float_float_bool)'></a>
 ## GLPLVertexShaderModelTranslationTexture.GLPLVertexShaderModelTranslationTexture(float, float, float, bool) Constructor
 Constructor  
+equires:  
+    location 0 : position: vec4 vertex array of model positions  
+    location 1 : vec2 texture co-ords  
+    uniform 0 : GL MatrixCalc  
+    uniform 22 : objecttransform: mat4 array of transforms  
+    uniform 23 : commontransform: mat4 array of transforms  
+ut:  
+    location 0: vs_textureCoordinate  
+    gl_Position  
 ```csharp
 public GLPLVertexShaderModelTranslationTexture(float autoscale=0f, float autoscalemin=0.1f, float autoscalemax=3f, bool useeyedistance=true);
 ```
@@ -45,7 +45,8 @@ Use eye distance to lookat to autoscale, else use distance between object and ey
 ### Properties
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderModelTranslationTexture_Transform'></a>
 ## GLPLVertexShaderModelTranslationTexture.Transform Property
-Rotation to apply 
+Rotation to apply   
+           
 ```csharp
 public GLOFC.GL4.GLRenderDataTranslationRotation Transform { get; set; }
 ```

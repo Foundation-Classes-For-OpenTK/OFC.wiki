@@ -2,15 +2,6 @@
 ### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
 ## GLPLVertexShaderModelCommonObjectColor Class
 Shader, Translation, Color, Common transform, Object transform  
-Requires:  
-     location 0 : position: vec4 vertex array of model positions  
-     location 1 : vec4 colours of vertexs  
-     uniform 0 : GL MatrixCalc  
-     uniform 22 : objecttransform: mat4 array of transforms  
-     uniform 23 : commontransform: mat4 array of transforms  
-Out:  
-     location 0 : vs_textureCoordinate  
-     gl_Position  
 ```csharp
 public class GLPLVertexShaderModelCommonObjectColor : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -19,7 +10,17 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderModelCommonObjectColor_GLPLVertexShaderModelCommonObjectColor()'></a>
 ## GLPLVertexShaderModelCommonObjectColor.GLPLVertexShaderModelCommonObjectColor() Constructor
-Constructor 
+Constructor   
+           Requires:  
+                location 0 : position: vec4 vertex array of model positions  
+                location 1 : vec4 colours of vertexs  
+                uniform 0 : GL MatrixCalc  
+                uniform 22 : objecttransform: mat4 array of transforms  
+                uniform 23 : commontransform: mat4 array of transforms  
+           Out:  
+                location 0 : vs_textureCoordinate  
+                gl_Position  
+           
 ```csharp
 public GLPLVertexShaderModelCommonObjectColor();
 ```

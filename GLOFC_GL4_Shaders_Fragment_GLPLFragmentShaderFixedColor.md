@@ -2,7 +2,6 @@
 ### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderFixedColor Class
 Pipeline shader, Fixed Colour fragment shader  
-Requires: No inputs   
 ```csharp
 public class GLPLFragmentShaderFixedColor : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -12,6 +11,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderFixedColor_GLPLFragmentShaderFixedColor(OpenTK_Graphics_Color4_bool)'></a>
 ## GLPLFragmentShaderFixedColor.GLPLFragmentShaderFixedColor(Color4, bool) Constructor
 Construcor for fixed colour shader  
+Requires: No inputs   
 ```csharp
 public GLPLFragmentShaderFixedColor(OpenTK.Graphics.Color4 color, bool saveable=false);
 ```

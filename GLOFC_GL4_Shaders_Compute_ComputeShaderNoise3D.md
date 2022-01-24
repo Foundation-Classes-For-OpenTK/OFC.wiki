@@ -2,8 +2,6 @@
 ### [GLOFC.GL4.Shaders.Compute](GLOFC-Class-List#GLOFC_GL4_Shaders_Compute 'GLOFC.GL4.Shaders.Compute')
 ## ComputeShaderNoise3D Class
 Compute shader, 3d noise, 8x8x8 multiple  
-Requires:  
-    3D texture to write to, bound on binding point  
 ```csharp
 public class ComputeShaderNoise3D : GLOFC.GL4.Shaders.GLShaderCompute
 ```
@@ -13,6 +11,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Compute_ComputeShaderNoise3D_ComputeShaderNoise3D(int_int_int_int_int_int_int_bool)'></a>
 ## ComputeShaderNoise3D.ComputeShaderNoise3D(int, int, int, int, int, int, int, bool) Constructor
 Constructor  
+Requires:  
+    3D texture to write to, bound on binding point  
 ```csharp
 public ComputeShaderNoise3D(int width, int height, int depth, int wb, int hb, int db, int binding=3, bool saveable=false);
 ```

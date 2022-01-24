@@ -1,15 +1,7 @@
 #### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
 ### [GLOFC.GL4.Shaders.Tesselation](GLOFC-Class-List#GLOFC_GL4_Shaders_Tesselation 'GLOFC.GL4.Shaders.Tesselation')
 ## GLPLTesselationEvaluateSinewave Class
-Shader, Tesselation Control, with sinewave  
-Requires:  
-    gl_in  
-    1: tcs_worldposinstance - w holds the image no. image no bit16 = don't animate.  
-    2: tcs_instance  
-Output:  
-    0: vs_textureCoordinate  
-    1: imageno - from w in tcs_worldposinstance  
-     2: instance number from first vertex of primitive  
+Shader, Tesselation Evaluation, with sinewave  
 ```csharp
 public class GLPLTesselationEvaluateSinewave : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -19,6 +11,14 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Tesselation_GLPLTesselationEvaluateSinewave_GLPLTesselationEvaluateSinewave(float_float)'></a>
 ## GLPLTesselationEvaluateSinewave.GLPLTesselationEvaluateSinewave(float, float) Constructor
 Constructor  
+Requires:  
+    gl_in  
+    1: tcs_worldposinstance - w holds the image no. image no bit16 = don't animate.  
+    2: tcs_instance  
+Output:  
+    0: vs_textureCoordinate  
+    1: imageno - from w in tcs_worldposinstance  
+     2: instance number from first vertex of primitive  
 ```csharp
 public GLPLTesselationEvaluateSinewave(float amplitude, float repeats);
 ```

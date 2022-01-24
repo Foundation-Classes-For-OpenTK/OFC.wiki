@@ -2,8 +2,6 @@
 ### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderVSColor Class
 Vertex shader colour pass to it   
-Requires:  
-     location 0 : vec4 of colour  
 ```csharp
 public class GLPLFragmentShaderVSColor : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -13,6 +11,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderVSColor_GLPLFragmentShaderVSColor(bool)'></a>
 ## GLPLFragmentShaderVSColor.GLPLFragmentShaderVSColor(bool) Constructor
 Constructor  
+Requires:  
+     location 0 : vec4 of colour  
 ```csharp
 public GLPLFragmentShaderVSColor(bool saveable=false);
 ```

@@ -285,6 +285,26 @@ public T Get<T>(string name);
 #### Returns
 [T](GLOFC_GL4_GLItemsList#GLOFC_GL4_GLItemsList_Get_T_(string)_T 'GLOFC.GL4.GLItemsList.Get&lt;T&gt;(string).T')  
   
+<a name='GLOFC_GL4_GLItemsList_GetPLComponent_T_(string_OpenTK_Graphics_OpenGL4_ShaderType)'></a>
+## GLItemsList.GetPLComponent&lt;T&gt;(string, ShaderType) Method
+Get a pipeline shader of this type from the GLShaderPipeline of this name, will except if not found or wrong type 
+```csharp
+public T GetPLComponent<T>(string name, OpenTK.Graphics.OpenGL4.ShaderType t);
+```
+#### Type parameters
+<a name='GLOFC_GL4_GLItemsList_GetPLComponent_T_(string_OpenTK_Graphics_OpenGL4_ShaderType)_T'></a>
+`T`  
+  
+#### Parameters
+<a name='GLOFC_GL4_GLItemsList_GetPLComponent_T_(string_OpenTK_Graphics_OpenGL4_ShaderType)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='GLOFC_GL4_GLItemsList_GetPLComponent_T_(string_OpenTK_Graphics_OpenGL4_ShaderType)_t'></a>
+`t` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateShader.xhtml 'OpenTK.Graphics.OpenGL4.ShaderType')  
+  
+#### Returns
+[T](GLOFC_GL4_GLItemsList#GLOFC_GL4_GLItemsList_GetPLComponent_T_(string_OpenTK_Graphics_OpenGL4_ShaderType)_T 'GLOFC.GL4.GLItemsList.GetPLComponent&lt;T&gt;(string, OpenTK.Graphics.OpenGL4.ShaderType).T')  
+  
 <a name='GLOFC_GL4_GLItemsList_Last_T_(int)'></a>
 ## GLItemsList.Last&lt;T&gt;(int) Method
 Find last of type, will except if does not exist 

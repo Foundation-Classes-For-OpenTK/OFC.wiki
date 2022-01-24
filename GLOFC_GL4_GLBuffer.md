@@ -212,26 +212,26 @@ public void AllocateStartWrite(int datasize);
 `datasize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   
-<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_GLVertexArray_int_int_int_int)'></a>
-## GLBuffer.Bind(GLVertexArray, int, int, int, int) Method
+<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_IGLVertexArray_int_int_int_int)'></a>
+## GLBuffer.Bind(IGLVertexArray, int, int, int, int) Method
 Bind buffer to vertext array at this bindingindex, with the start position stride and divisor
 ```csharp
-public void Bind(GLOFC.GL4.GLVertexArray va, int bindingindex, int start, int stride, int divisor=0);
+public void Bind(GLOFC.GL4.IGLVertexArray va, int bindingindex, int start, int stride, int divisor=0);
 ```
 #### Parameters
-<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_GLVertexArray_int_int_int_int)_va'></a>
-`va` [GLVertexArray](GLOFC_GL4_GLVertexArray 'GLOFC.GL4.GLVertexArray')  
+<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_IGLVertexArray_int_int_int_int)_va'></a>
+`va` [IGLVertexArray](GLOFC_GL4_IGLVertexArray 'GLOFC.GL4.IGLVertexArray')  
   
-<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_GLVertexArray_int_int_int_int)_bindingindex'></a>
+<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_IGLVertexArray_int_int_int_int)_bindingindex'></a>
 `bindingindex` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_GLVertexArray_int_int_int_int)_start'></a>
+<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_IGLVertexArray_int_int_int_int)_start'></a>
 `start` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_GLVertexArray_int_int_int_int)_stride'></a>
+<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_IGLVertexArray_int_int_int_int)_stride'></a>
 `stride` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_GLVertexArray_int_int_int_int)_divisor'></a>
+<a name='GLOFC_GL4_GLBuffer_Bind(GLOFC_GL4_IGLVertexArray_int_int_int_int)_divisor'></a>
 `divisor` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
   

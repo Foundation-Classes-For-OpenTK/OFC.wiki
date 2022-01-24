@@ -2,10 +2,6 @@
 ### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
 ## GLPLVertexShaderWorldCoord Class
 Shader, No extra translation, direct move, but with posibility of using external Y  
-Requires:  
-     location 0 : vec4 positions (W ignored)  
-     uniform buffer 0 : standard Matrix uniform block GLMatrixCalcUniformBlock  
-     uniform 22 : float Y optional  
 ```csharp
 public class GLPLVertexShaderWorldCoord : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -14,7 +10,12 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderWorldCoord_GLPLVertexShaderWorldCoord(bool)'></a>
 ## GLPLVertexShaderWorldCoord.GLPLVertexShaderWorldCoord(bool) Constructor
-Constructor 
+Constructor   
+           Requires:  
+                location 0 : vec4 positions (W ignored)  
+                uniform buffer 0 : standard Matrix uniform block GLMatrixCalcUniformBlock  
+                uniform 22 : float Y optional  
+           
 ```csharp
 public GLPLVertexShaderWorldCoord(bool yfromuniform=false);
 ```

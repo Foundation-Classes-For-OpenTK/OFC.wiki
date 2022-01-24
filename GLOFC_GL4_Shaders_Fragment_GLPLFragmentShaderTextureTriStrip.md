@@ -3,11 +3,6 @@
 ## GLPLFragmentShaderTextureTriStrip Class
 Shader, Co-ords are from a triangle strip, with a vertexid which must be modulo 4 aligned for the first primitive.   
 vertexid allows the shader to adjust to the front/back nature of the auto coords fed to it (00 01 10 11 .. 00 01 10 11)  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord   
-     location 2 : flat in vertexid, used to work out the primitive.  vertex's id starts must be module 4 aligned  
-     tex binding : textureObject : 2D array texture of two bitmaps, 0 and 1.  
-     location 24 : uniform of texture offset (written by start automatically)  
 ```csharp
 public class GLPLFragmentShaderTextureTriStrip : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -17,6 +12,11 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderTextureTriStrip_GLPLFragmentShaderTextureTriStrip(int)'></a>
 ## GLPLFragmentShaderTextureTriStrip.GLPLFragmentShaderTextureTriStrip(int) Constructor
 Constructor  
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord   
+     location 2 : flat in vertexid, used to work out the primitive.  vertex's id starts must be module 4 aligned  
+     tex binding : textureObject : 2D array texture of two bitmaps, 0 and 1.  
+     location 24 : uniform of texture offset (written by start automatically)  
 ```csharp
 public GLPLFragmentShaderTextureTriStrip(int binding=1);
 ```

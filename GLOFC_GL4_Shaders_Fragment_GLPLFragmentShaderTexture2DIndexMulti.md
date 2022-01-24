@@ -1,16 +1,8 @@
 #### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
 ### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderTexture2DIndexMulti Class
-Shader for an array of 2D Array textures.  
-vs_instance input is used to pick array and 2d depth image  
-Discard if small alpha  
-Use with GLVertexShaderTextureMatrixTransform  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
-     location 2 : vs_in.vs_instance - instance id/texture offset.   
-                 bits 0..15 = image index in texture array, bits 16.. texture array to pick   
-     location 3 : alpha (if alpha blend enabled) float  
-     tex binding [N..] : textureObject : 2D textures, multiple ones. select  
+Shader for an array of 2D Array textures. vs_instance input is used to pick array and 2d depth image  
+Discard if small alpha, use with GLVertexShaderTextureMatrixTransform  
 ```csharp
 public class GLPLFragmentShaderTexture2DIndexMulti : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -20,6 +12,12 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderTexture2DIndexMulti_GLPLFragmentShaderTexture2DIndexMulti(int_int_bool_int)'></a>
 ## GLPLFragmentShaderTexture2DIndexMulti.GLPLFragmentShaderTexture2DIndexMulti(int, int, bool, int) Constructor
 Constructor.   
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
+     location 2 : vs_in.vs_instance - instance id/texture offset.   
+                 bits 0..15 = image index in texture array, bits 16.. texture array to pick   
+     location 3 : alpha (if alpha blend enabled) float  
+     tex binding [N..] : textureObject : 2D textures, multiple ones. select  
 ```csharp
 public GLPLFragmentShaderTexture2DIndexMulti(int offset, int binding=1, bool alphablend=false, int maxtextures=16);
 ```

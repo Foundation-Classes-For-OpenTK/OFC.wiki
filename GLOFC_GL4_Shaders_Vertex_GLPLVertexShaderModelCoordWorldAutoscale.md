@@ -3,18 +3,6 @@
 ## GLPLVertexShaderModelCoordWorldAutoscale Class
 Pipeline shader, Common Model Translation, Seperate World pos, transform, autoscaling of model due to eyedistance  
 colour is given by an array of basecolours, and the world position.W selectes the base colour  
-Requires:  
-     location 0 : position: vec4 vertex array of positions model coords  
-     location 1 : world-position: vec4 vertex array of world pos for model, instanced.  
-                  W>=0 selects the base colour to present, W less or equal to -1 disables the model at this position  
-     uniform buffer 0 : GL MatrixCalc  
-     uniform 22 : objecttransform: mat4 transform of model before world applied (for rotation/scaling)  
-Out:  
-     gl_Position  
-     location 1 modelpos  
-     location 2 instance id  
-     location 3 basecolor for fragment shader  
-     location 4 drawid (4.6) for multidraws  
 ```csharp
 public class GLPLVertexShaderModelCoordWorldAutoscale : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -52,7 +40,20 @@ Use eye distance to lookat to autoscale, else use distance between object and ey
 ### Properties
 <a name='GLOFC_GL4_Shaders_Vertex_GLPLVertexShaderModelCoordWorldAutoscale_ModelTranslation'></a>
 ## GLPLVertexShaderModelCoordWorldAutoscale.ModelTranslation Property
-Translation matrix to rotate all models
+Translation matrix to rotate all models  
+            Requires:  
+                 location 0 : position: vec4 vertex array of positions model coords  
+                 location 1 : world-position: vec4 vertex array of world pos for model, instanced.  
+                              W>=0 selects the base colour to present, W less or equal to -1 disables the model at this position  
+                 uniform buffer 0 : GL MatrixCalc  
+                 uniform 22 : objecttransform: mat4 transform of model before world applied (for rotation/scaling)  
+            Out:  
+                 gl_Position  
+                 location 1 modelpos  
+                 location 2 instance id  
+                 location 3 basecolor for fragment shader  
+                 location 4 drawid (4.6) for multidraws  
+            
 ```csharp
 public OpenTK.Matrix4 ModelTranslation { get; set; }
 ```

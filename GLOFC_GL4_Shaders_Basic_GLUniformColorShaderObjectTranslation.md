@@ -2,11 +2,6 @@
 ### [GLOFC.GL4.Shaders.Basic](GLOFC-Class-List#GLOFC_GL4_Shaders_Basic 'GLOFC.GL4.Shaders.Basic')
 ## GLUniformColorShaderObjectTranslation Class
 Translation shader with vertex colours, fixed colour  
-Requires:  
-     location 0 vec4 positions of model  
-     uniform 0 standard Matrix uniform block GLMatrixCalcUniformBlock  
-     uniform 22 matrix4 transform of model->world positions, supply using per object binding  
-     uniform 25 colour of object  
 ```csharp
 public class GLUniformColorShaderObjectTranslation : GLOFC.GL4.Shaders.GLShaderPipeline
 ```
@@ -15,7 +10,13 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Shaders_Basic_GLUniformColorShaderObjectTranslation_GLUniformColorShaderObjectTranslation(System_Action_GLOFC_GL4_IGLProgramShader_GLOFC_GLMatrixCalc__System_Action_GLOFC_GL4_IGLProgramShader_)'></a>
 ## GLUniformColorShaderObjectTranslation.GLUniformColorShaderObjectTranslation(Action&lt;IGLProgramShader,GLMatrixCalc&gt;, Action&lt;IGLProgramShader&gt;) Constructor
-Constructor 
+Constructor   
+           Requires:  
+                location 0 vec4 positions of model  
+                uniform 0 standard Matrix uniform block GLMatrixCalcUniformBlock  
+                uniform 22 matrix4 transform of model->world positions, supply using per object binding  
+                uniform 25 colour of object  
+           
 ```csharp
 public GLUniformColorShaderObjectTranslation(System.Action<GLOFC.GL4.IGLProgramShader,GLOFC.GLMatrixCalc> start=null, System.Action<GLOFC.GL4.IGLProgramShader> finish=null);
 ```

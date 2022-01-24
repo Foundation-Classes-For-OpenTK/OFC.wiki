@@ -3,13 +3,6 @@
 ## GLPLGeoShaderFindTriangles Class
 Geo shader, find triangle under cursor. Combine with your chosen vertex shader feeding in ProjectionModelMatrix values  
 using a RenderableItem. Call SetScreenCoords before render executes   
-Optional call SetGroup to pass in a group number for the results to pass it back out  
-Call GetResult after Executing the shader/RI combo.   
-Requires:  
-    gl_in positions triangles  
-    2 : instance[] instance number.   
-    4 : drawid[] instance number.   
-output to buffer bound structure Positions  
 ```csharp
 public class GLPLGeoShaderFindTriangles : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -19,6 +12,14 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Geo_GLPLGeoShaderFindTriangles_GLPLGeoShaderFindTriangles(GLOFC_GL4_GLStorageBlock_int_bool)'></a>
 ## GLPLGeoShaderFindTriangles.GLPLGeoShaderFindTriangles(GLStorageBlock, int, bool) Constructor
 Constructor  
+Requires:  
+    gl_in positions triangles  
+    2 : instance[] instance number.   
+    4 : drawid[] instance number.   
+output:  
+    To buffer bound structure Positions  
+Optional call SetGroup to pass in a group number for the results to pass it back out  
+Call GetResult after Executing the shader/RI combo.   
 ```csharp
 public GLPLGeoShaderFindTriangles(GLOFC.GL4.GLStorageBlock buffer, int maximumresultsp, bool forwardfacing=true);
 ```

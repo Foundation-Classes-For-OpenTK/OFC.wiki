@@ -2,6 +2,15 @@
 ### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
 ## GLMatrixCalcUniformBlock Class
 Matrix uniform block stored into uniform buffer 0 (fixed). The uniform block is formatted as follows:  
+```csharp
+public class GLMatrixCalcUniformBlock : GLOFC.GL4.GLUniformBlock
+```
+
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards 'GLOFC.GL4.GLLayoutStandards') &#129106; [GLBuffer](GLOFC_GL4_GLBuffer 'GLOFC.GL4.GLBuffer') &#129106; [GLDataBlock](GLOFC_GL4_GLDataBlock 'GLOFC.GL4.GLDataBlock') &#129106; [GLUniformBlock](GLOFC_GL4_GLUniformBlock 'GLOFC.GL4.GLUniformBlock') &#129106; GLMatrixCalcUniformBlock  
+### Constructors
+<a name='GLOFC_GL4_GLMatrixCalcUniformBlock_GLMatrixCalcUniformBlock()'></a>
+## GLMatrixCalcUniformBlock.GLMatrixCalcUniformBlock() Constructor
+Construct and make the block of this layout:  
 layout(std140, binding=0) uniform MatrixCalc  
 {  
 mat4 ProjectionModelMatrix;  
@@ -12,15 +21,8 @@ vec4 EyePosition;			// vertex position, before ModelMatrix
 float EyeDistance;          // between eye and target  
 mat4 ScreenMatrix;			// for co-ordinate transforms between screen coords and display coords  
 } mc;  
-```csharp
-public class GLMatrixCalcUniformBlock : GLOFC.GL4.GLUniformBlock
-```
-
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLLayoutStandards](GLOFC_GL4_GLLayoutStandards 'GLOFC.GL4.GLLayoutStandards') &#129106; [GLBuffer](GLOFC_GL4_GLBuffer 'GLOFC.GL4.GLBuffer') &#129106; [GLDataBlock](GLOFC_GL4_GLDataBlock 'GLOFC.GL4.GLDataBlock') &#129106; [GLUniformBlock](GLOFC_GL4_GLUniformBlock 'GLOFC.GL4.GLUniformBlock') &#129106; GLMatrixCalcUniformBlock  
-### Constructors
-<a name='GLOFC_GL4_GLMatrixCalcUniformBlock_GLMatrixCalcUniformBlock()'></a>
-## GLMatrixCalcUniformBlock.GLMatrixCalcUniformBlock() Constructor
-Construct and make the block  
+  
+Include in your project by #include UniformStorageBlocks.matrixcalc.glsl  
 ```csharp
 public GLMatrixCalcUniformBlock();
 ```

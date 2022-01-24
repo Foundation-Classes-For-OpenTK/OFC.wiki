@@ -2,10 +2,6 @@
 ### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderTexture2DBlend Class
 Shader, 2d texture array (0,1), 2d co-ords, with blend between them via a uniform  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
-     tex binding : textureObject : 2D array texture of two bitmaps, 0 and 1.  
-     location 30 : uniform float blend between the two texture  
 ```csharp
 public class GLPLFragmentShaderTexture2DBlend : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -15,6 +11,10 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderTexture2DBlend_GLPLFragmentShaderTexture2DBlend(int)'></a>
 ## GLPLFragmentShaderTexture2DBlend.GLPLFragmentShaderTexture2DBlend(int) Constructor
 Constructor  
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
+     tex binding : textureObject : 2D array texture of two bitmaps, 0 and 1.  
+     location 30 : uniform float blend between the two texture  
 ```csharp
 public GLPLFragmentShaderTexture2DBlend(int binding=1);
 ```

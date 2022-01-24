@@ -11,6 +11,8 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 <a name='GLOFC_GL4_Shaders_Basic_GLTesselationShaderSinewave_GLTesselationShaderSinewave(float_float_float)'></a>
 ## GLTesselationShaderSinewave.GLTesselationShaderSinewave(float, float, float) Constructor
 Constructor  
+Requires  
+0 : Vertex positions  
 ```csharp
 public GLTesselationShaderSinewave(float tesselation, float amplitude, float repeats);
 ```

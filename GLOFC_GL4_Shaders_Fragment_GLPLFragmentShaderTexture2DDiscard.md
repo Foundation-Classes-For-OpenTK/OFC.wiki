@@ -2,10 +2,6 @@
 ### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
 ## GLPLFragmentShaderTexture2DDiscard Class
 Shader for a 2D array texture with discard  
-Requires:  
-     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
-     location 1 : flat in imageno to select, less than 0 discard  
-     texture : 2D texture bound on binding point  
 ```csharp
 public class GLPLFragmentShaderTexture2DDiscard : GLOFC.GL4.Shaders.GLShaderPipelineComponentShadersBase
 ```
@@ -14,6 +10,11 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 ### Constructors
 <a name='GLOFC_GL4_Shaders_Fragment_GLPLFragmentShaderTexture2DDiscard_GLPLFragmentShaderTexture2DDiscard(int_System_Nullable_System_Drawing_Color_)'></a>
 ## GLPLFragmentShaderTexture2DDiscard.GLPLFragmentShaderTexture2DDiscard(int, Nullable&lt;Color&gt;) Constructor
+Constructor  
+Requires:  
+     location 0 : vs_texturecoordinate : vec2 of texture co-ord  
+     location 1 : flat in imageno to select, less than 0 discard  
+     texture : 2D texture bound on binding point  
 ```csharp
 public GLPLFragmentShaderTexture2DDiscard(int binding=1, System.Nullable<System.Drawing.Color> alphazerocolour=null);
 ```
