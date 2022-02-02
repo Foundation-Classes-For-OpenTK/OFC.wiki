@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Bitmaps](GLOFC-Class-List#GLOFC_GL4_Bitmaps 'GLOFC.GL4.Bitmaps')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Bitmaps](Class-List#GLOFC.GL4.Bitmaps 'GLOFC.GL4.Bitmaps')
 ***
 ### GLBitmaps Class
 Class can hold varying number of bitmaps, all of the same size, each can be rotated/sized/lookat individually.  

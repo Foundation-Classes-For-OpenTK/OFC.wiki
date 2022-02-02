@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4](Class-List#GLOFC.GL4 'GLOFC.GL4')
 ***
 ### GLRenderDataTranslationRotation Class
 Called per object, by the RenderableItem, to bind any data needed to place/rotate the object etc  

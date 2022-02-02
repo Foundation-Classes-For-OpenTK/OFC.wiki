@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC](Class-List#GLOFC 'GLOFC')
 ***
 ### GLStaticsMatrix4 Class
 Matrix 4 helpers  

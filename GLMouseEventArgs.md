@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC](Class-List#GLOFC 'GLOFC')
 ***
 ### GLMouseEventArgs Class
 Mouse Event Args to program  

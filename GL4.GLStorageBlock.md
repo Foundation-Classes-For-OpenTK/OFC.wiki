@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4](Class-List#GLOFC.GL4 'GLOFC.GL4')
 ***
 ### GLStorageBlock Class
 Storage blocks - std140 and 430. Writable. Can perform Atomics.  Storage blocks are global across shaders.  IDs really need to be unique or you will have to rebind   

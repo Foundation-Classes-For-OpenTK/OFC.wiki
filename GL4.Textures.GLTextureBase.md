@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Textures](GLOFC-Class-List#GLOFC_GL4_Textures 'GLOFC.GL4.Textures')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Textures](Class-List#GLOFC.GL4.Textures 'GLOFC.GL4.Textures')
 ***
 ### GLTextureBase Class
 Base class for all texture types. Abstract class so cannot be instanced itself.  

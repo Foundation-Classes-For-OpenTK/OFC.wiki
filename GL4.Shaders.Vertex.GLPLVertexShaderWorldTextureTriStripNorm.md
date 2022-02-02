@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Vertex](Class-List#GLOFC.GL4.Shaders.Vertex 'GLOFC.GL4.Shaders.Vertex')
 ***
 ### GLPLVertexShaderWorldTextureTriStripNorm Class
 Pipeline shader, Texture, Worldpos with normals, Tri Strips, with color feed, Autoscaling  

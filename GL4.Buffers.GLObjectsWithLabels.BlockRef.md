@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Buffers](GLOFC-Class-List#GLOFC_GL4_Buffers 'GLOFC.GL4.Buffers').[GLObjectsWithLabels](GLOFC_GL4_Buffers_GLObjectsWithLabels 'GLOFC.GL4.Buffers.GLObjectsWithLabels')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Buffers](Class-List#GLOFC.GL4.Buffers 'GLOFC.GL4.Buffers').[GLObjectsWithLabels](GLOFC_GL4_Buffers_GLObjectsWithLabels 'GLOFC.GL4.Buffers.GLObjectsWithLabels')
 ***
 ### GLObjectsWithLabels.BlockRef Class
 Block information for a object 

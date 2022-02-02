@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4](Class-List#GLOFC.GL4 'GLOFC.GL4')
 ***
 ### GLRenderBuffer Class
 A render buffer can be used as a target for GLFrameBuffer instead of a texture

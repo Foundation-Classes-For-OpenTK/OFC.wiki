@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Operations](GLOFC-Class-List#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Operations](Class-List#GLOFC.GL4.Operations 'GLOFC.GL4.Operations')
 ***
 ### GLOperationEndTransformFeedback Class
 Object to end transform feedback set up by GLOperationTransformFeedback  

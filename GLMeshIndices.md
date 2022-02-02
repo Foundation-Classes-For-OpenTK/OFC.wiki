@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC](Class-List#GLOFC 'GLOFC')
 ***
 ### GLMeshIndices Class
 Class holds a list of Mesh Indices for Vertex, Textures and Normals  

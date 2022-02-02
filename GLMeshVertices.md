@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC](Class-List#GLOFC 'GLOFC')
 ***
 ### GLMeshVertices Class
 Class holds a mesh consisting of vertices, texture vertices, Normals  

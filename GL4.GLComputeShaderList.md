@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4](GLOFC-Class-List#GLOFC_GL4 'GLOFC.GL4')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4](Class-List#GLOFC.GL4 'GLOFC.GL4')
 ***
 ### GLComputeShaderList Class
 A compute shader list. Use Run() to execute all compute shaders

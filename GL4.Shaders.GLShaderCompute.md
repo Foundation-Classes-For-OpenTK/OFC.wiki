@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders](GLOFC-Class-List#GLOFC_GL4_Shaders 'GLOFC.GL4.Shaders')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders](Class-List#GLOFC.GL4.Shaders 'GLOFC.GL4.Shaders')
 ***
 ### GLShaderCompute Class
 Compute Shader class. Inherit from this to make a compute shader   

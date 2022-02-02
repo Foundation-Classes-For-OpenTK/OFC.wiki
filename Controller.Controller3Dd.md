@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.Controller](GLOFC-Class-List#GLOFC_Controller 'GLOFC.Controller')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.Controller](Class-List#GLOFC.Controller 'GLOFC.Controller')
 ***
 ### Controller3Dd Class
 Class brings together keyboard, mouse, posdir, zoom to provide a means to move thru the playfield and zoom.  

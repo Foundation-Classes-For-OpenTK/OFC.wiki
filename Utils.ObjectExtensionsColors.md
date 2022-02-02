@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.Utils](GLOFC-Class-List#GLOFC_Utils 'GLOFC.Utils')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.Utils](Class-List#GLOFC.Utils 'GLOFC.Utils')
 ***
 ### ObjectExtensionsColors Class
 Static extensions for helping with Color  

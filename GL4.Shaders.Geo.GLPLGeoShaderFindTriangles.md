@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Geo](GLOFC-Class-List#GLOFC_GL4_Shaders_Geo 'GLOFC.GL4.Shaders.Geo')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Geo](Class-List#GLOFC.GL4.Shaders.Geo 'GLOFC.GL4.Shaders.Geo')
 ***
 ### GLPLGeoShaderFindTriangles Class
 Geo shader, find triangle under cursor. Combine with your chosen vertex shader feeding in ProjectionModelMatrix values  

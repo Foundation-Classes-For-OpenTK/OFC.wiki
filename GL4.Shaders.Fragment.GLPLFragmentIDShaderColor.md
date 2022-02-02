@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Fragment](Class-List#GLOFC.GL4.Shaders.Fragment 'GLOFC.GL4.Shaders.Fragment')
 ***
 ### GLPLFragmentIDShaderColor Class
 Shader, Fixed shader of one of six colours based on primitive ID, selectable divisor, mostly for testing  

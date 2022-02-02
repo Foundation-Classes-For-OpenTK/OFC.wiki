@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Vertex](Class-List#GLOFC.GL4.Shaders.Vertex 'GLOFC.GL4.Shaders.Vertex')
 ***
 ### GLPLVertexShaderModelWorldUniform Class
 Shader, Model co-ords with uniform 22 being set up by render list with world offset  

@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.Controller](GLOFC-Class-List#GLOFC_Controller 'GLOFC.Controller')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.Controller](Class-List#GLOFC.Controller 'GLOFC.Controller')
 ***
 ### PositionCamera Class
 Holds position (lookat, eye) and camera direction  

@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Compute](GLOFC-Class-List#GLOFC_GL4_Shaders_Compute 'GLOFC.GL4.Shaders.Compute')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Compute](Class-List#GLOFC.GL4.Shaders.Compute 'GLOFC.GL4.Shaders.Compute')
 ***
 ### ComputeShaderNoise3D Class
 Compute shader, 3d noise, 8x8x8 multiple  

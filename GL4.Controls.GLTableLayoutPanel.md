@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Controls](GLOFC-Class-List#GLOFC_GL4_Controls 'GLOFC.GL4.Controls')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Controls](Class-List#GLOFC.GL4.Controls 'GLOFC.GL4.Controls')
 ***
 ### GLTableLayoutPanel Class
 Table layout panel, using the Row and Column properties of controls to assign them to cells  

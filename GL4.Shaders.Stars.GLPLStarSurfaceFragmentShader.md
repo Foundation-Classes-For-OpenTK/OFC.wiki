@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Stars](GLOFC-Class-List#GLOFC_GL4_Shaders_Stars 'GLOFC.GL4.Shaders.Stars')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Stars](Class-List#GLOFC.GL4.Shaders.Stars 'GLOFC.GL4.Shaders.Stars')
 ***
 ### GLPLStarSurfaceFragmentShader Class
 Star surface shader  

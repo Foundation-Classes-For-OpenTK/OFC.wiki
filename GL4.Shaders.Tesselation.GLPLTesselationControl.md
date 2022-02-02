@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Tesselation](GLOFC-Class-List#GLOFC_GL4_Shaders_Tesselation 'GLOFC.GL4.Shaders.Tesselation')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Tesselation](Class-List#GLOFC.GL4.Shaders.Tesselation 'GLOFC.GL4.Shaders.Tesselation')
 ***
 ### GLPLTesselationControl Class
 Shader, Tesselation , select tess level  

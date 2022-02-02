@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Vertex](Class-List#GLOFC.GL4.Shaders.Vertex 'GLOFC.GL4.Shaders.Vertex')
 ***
 ### GLPLVertexShaderScreenTexture Class
 Shader, Texture, real screen coords (0-glcontrol.Width,0-glcontrol.height, 0,0 at top left)  

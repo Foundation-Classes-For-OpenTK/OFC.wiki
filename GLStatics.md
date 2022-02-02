@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC](GLOFC-Class-List#GLOFC 'GLOFC')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC](Class-List#GLOFC 'GLOFC')
 ***
 ### GLStatics Class
 GL Statics functions are generic to GL as a whole (not specifically for GL4).  Most of these are used by the render state so you don't have to control them manually.  

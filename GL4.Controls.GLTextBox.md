@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Controls](GLOFC-Class-List#GLOFC_GL4_Controls 'GLOFC.GL4.Controls')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Controls](Class-List#GLOFC.GL4.Controls 'GLOFC.GL4.Controls')
 ***
 ### GLTextBox Class
 Text Box, a MultiLineTextBox with MultiLineMode turned off  

@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Vertex](Class-List#GLOFC.GL4.Shaders.Vertex 'GLOFC.GL4.Shaders.Vertex')
 ***
 ### GLPLVertexShaderModelMatrix Class
 Shader, Common Model Translation, Seperate World pos as a matrix, transform of model, common worldpos offset from matrix  

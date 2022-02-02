@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.WinForm](GLOFC-Class-List#GLOFC_WinForm 'GLOFC.WinForm')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.WinForm](Class-List#GLOFC.WinForm 'GLOFC.WinForm')
 ***
 ### GLControlKeyOverride Class
 GLControl specialised to override key handling  

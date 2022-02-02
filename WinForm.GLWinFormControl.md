@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.WinForm](GLOFC-Class-List#GLOFC_WinForm 'GLOFC.WinForm')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.WinForm](Class-List#GLOFC.WinForm 'GLOFC.WinForm')
 ***
 ### GLWinFormControl Class
 A win form control version of GLWindowControl  

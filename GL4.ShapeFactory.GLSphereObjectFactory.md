@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.ShapeFactory](GLOFC-Class-List#GLOFC_GL4_ShapeFactory 'GLOFC.GL4.ShapeFactory')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.ShapeFactory](Class-List#GLOFC.GL4.ShapeFactory 'GLOFC.GL4.ShapeFactory')
 ***
 ### GLSphereObjectFactory Class
 Shape factory for spheres  

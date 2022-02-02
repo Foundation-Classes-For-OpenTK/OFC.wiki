@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Operations](GLOFC-Class-List#GLOFC_GL4_Operations 'GLOFC.GL4.Operations')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Operations](Class-List#GLOFC.GL4.Operations 'GLOFC.GL4.Operations')
 ***
 ### GLOperationEndQueryBuffer Class
 Operation which unbinds the query buffer. Use if your writing the results of a query to a query buffer.  

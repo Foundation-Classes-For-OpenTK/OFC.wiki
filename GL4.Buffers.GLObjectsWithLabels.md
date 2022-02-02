@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Buffers](GLOFC-Class-List#GLOFC_GL4_Buffers 'GLOFC.GL4.Buffers')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Buffers](Class-List#GLOFC.GL4.Buffers 'GLOFC.GL4.Buffers')
 ***
 ### GLObjectsWithLabels Class
 Class holds a set of objects, with labels underneath them  

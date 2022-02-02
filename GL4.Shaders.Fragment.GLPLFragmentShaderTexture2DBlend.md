@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Fragment](Class-List#GLOFC.GL4.Shaders.Fragment 'GLOFC.GL4.Shaders.Fragment')
 ***
 ### GLPLFragmentShaderTexture2DBlend Class
 Shader, 2d texture array (0,1), 2d co-ords, with blend between them via a uniform  

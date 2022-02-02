@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders](GLOFC-Class-List#GLOFC_GL4_Shaders 'GLOFC.GL4.Shaders')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders](Class-List#GLOFC.GL4.Shaders 'GLOFC.GL4.Shaders')
 ***
 ### GLShaderStandard Class
 Inherit from this if you have a shader which items makes its own set of vertext/fragment shaders all in one go, non pipelined  

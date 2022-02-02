@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Vertex](GLOFC-Class-List#GLOFC_GL4_Shaders_Vertex 'GLOFC.GL4.Shaders.Vertex')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Vertex](Class-List#GLOFC.GL4.Shaders.Vertex 'GLOFC.GL4.Shaders.Vertex')
 ***
 ### GLPLVertexShaderModelCommonObjectColor Class
 Shader, Translation, Color, Common transform, Object transform  

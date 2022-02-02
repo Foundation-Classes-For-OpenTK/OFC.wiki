@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.WaveFront](GLOFC-Class-List#GLOFC_WaveFront 'GLOFC.WaveFront')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.WaveFront](Class-List#GLOFC.WaveFront 'GLOFC.WaveFront')
 ***
 ### GLWaveformObjReader Class
 Read text for a definition of a waveform object  

@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.Controller](GLOFC-Class-List#GLOFC_Controller 'GLOFC.Controller')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.Controller](Class-List#GLOFC.Controller 'GLOFC.Controller')
 ***
 ### Controller3DBase Class
 Base class for 3dControllers - handles mouse and keyboard   

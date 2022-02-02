@@ -1,5 +1,5 @@
-﻿##### [GLOFC](GLOFC-Class-List 'GLOFC-Class-List')
-#### [GLOFC.GL4.Shaders.Fragment](GLOFC-Class-List#GLOFC_GL4_Shaders_Fragment 'GLOFC.GL4.Shaders.Fragment')
+﻿##### [GLOFC](Class-List 'GLOFC-Class-List')
+#### [GLOFC.GL4.Shaders.Fragment](Class-List#GLOFC.GL4.Shaders.Fragment 'GLOFC.GL4.Shaders.Fragment')
 ***
 ### GLPLFragmentShaderTexture2DIndexMulti Class
 Shader for an array of 2D Array textures. vs_instance input is used to pick array and 2d depth image  
