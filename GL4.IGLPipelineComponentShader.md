@@ -2,7 +2,7 @@
 #### [GLOFC.GL4](Class-List#GLOFC.GL4 'GLOFC.GL4')
 ***
 ### IGLPipelineComponentShader Interface
-Pipleine Component Shader Interface. All pipeline components must come from this  
+Pipeline Component Shader Interface. All pipeline components must come from this  
 ```csharp
 public interface IGLPipelineComponentShader :
 GLOFC.GL4.IGLShader,
@@ -15,6 +15,16 @@ Derived
 Implements [IGLShader](GL4.IGLShader 'GLOFC.GL4.IGLShader'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ***
 # Properties
+<a name='GLOFC_GL4_IGLPipelineComponentShader_Compiled'></a>
+***
+### IGLPipelineComponentShader.Compiled Property
+Is it successfully compiled
+```csharp
+bool Compiled { get; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='GLOFC_GL4_IGLPipelineComponentShader_References'></a>
 ***
 ### IGLPipelineComponentShader.References Property

@@ -69,38 +69,47 @@ public static System.Collections.Generic.List<string> IncludePaths { get; set; }
   
 ***
 # Methods
-<a name='GLOFC_GL4_GLShader_Compile(string_object___string)'></a>
+<a name='GLOFC_GL4_GLShader_Compile(string_string_object___string)'></a>
 ***
-### GLShader.Compile(string, object[], string) Method
-Compile. The codelisting is glsl with the following extensions:  
-#include resourcename  
-..   resourcename can either be a reference to an OFC glsl file, from the GL4 root, such as Shaders.Volumetric.volumetricgeoshader.glsl  
-..   or it can be a fully qualified resource reference: TestOpenTk.Volumetrics.volumetricgeo3.glsl  
-..   or it can be a partial resource reference from a include modules path (no . at the end, fully qualified : TestOpenTk.Volumetrics)  
-..   or it can be a fully qualified filename (no quotes)  
-..   or a partial path from one of the static includepaths  
-const values:  
-..   constvalues allow you to override definitions in the script for const type var = value  
-..   declare your variables in glsl like this (const int iterations = 10 for example)  
-..   then include in call a list of (string,value) pairs to set the const values to (new object[] {"iterations",20})  
-..   glsl types: int, float (passed in as float or double), System.Drawing.Color, bool,  
-..   vec2 (OpenTK.Vector2), vec3 (OpenTK.Vector3), vec4 (as OpenTK.Vector4)  
-..   vec4[] (OpenTK.Vector4[]), Color[]  )
+### GLShader.Compile(string, string, object[], string) Method
+Compile a shader with optional constvalues, report back the compiler report, an optional outfile of the text compiled, and true/false if the compile worked.  
 ```csharp
-public string Compile(string codelisting, object[] constvalues=null, string completeoutfile=null);
+public bool Compile(string codelisting, out string compilereport, object[] constvalues=null, string completeoutfile=null);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_GLShader_Compile(string_object___string)_codelisting'></a>
+<a name='GLOFC_GL4_GLShader_Compile(string_string_object___string)_codelisting'></a>
 `codelisting` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The codelisting is glsl with the following extensions:  
+             #include resourcename  
+             Resourcename can either be a reference to an OFC glsl file, from the GL4 root, such as Shaders.Volumetric.volumetricgeoshader.glsl  
+             or it can be a fully qualified resource reference: TestOpenTk.Volumetrics.volumetricgeo3.glsl  
+             or it can be a partial resource reference from a include modules path (no . at the end, fully qualified : TestOpenTk.Volumetrics)  
+             or it can be a fully qualified filename (no quotes)  
+             or a partial path from one of the static includepaths  
+             Constant values (see constvalues) in the form:  
+             const type Name = value  
+             
   
-<a name='GLOFC_GL4_GLShader_Compile(string_object___string)_constvalues'></a>
+<a name='GLOFC_GL4_GLShader_Compile(string_string_object___string)_compilereport'></a>
+`compilereport` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Compiler report, empty if no compiler info
+  
+<a name='GLOFC_GL4_GLShader_Compile(string_string_object___string)_constvalues'></a>
 `constvalues` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+constvalues allow you to override definitions in the script for const type var = value  
+declare your variables in glsl like this (const int iterations = 10 for example)  
+then include in call a list of (string,value) pairs to set the const values to (new object[] {"iterations",20})  
+glsl types: int, float (passed in as float or double), System.Drawing.Color, bool,  
+vec2 (OpenTK.Vector2), vec3 (OpenTK.Vector3), vec4 (as OpenTK.Vector4)  
+vec4[] (OpenTK.Vector4[]), Color[]  )
   
-<a name='GLOFC_GL4_GLShader_Compile(string_object___string)_completeoutfile'></a>
+<a name='GLOFC_GL4_GLShader_Compile(string_string_object___string)_completeoutfile'></a>
 `completeoutfile` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+If you want the compiled code to be outputted
   
 ##### Returns
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if shader compiled, even if compiler reported text
   
 <a name='GLOFC_GL4_GLShader_Dispose()'></a>
 ***

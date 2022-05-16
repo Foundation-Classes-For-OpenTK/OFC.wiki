@@ -63,6 +63,18 @@ public GLShaderCompute(System.Action<GLOFC.GL4.IGLProgramShader,GLOFC.GLMatrixCa
   
 ***
 # Properties
+<a name='GLOFC_GL4_Shaders_GLShaderCompute_Compiled'></a>
+***
+### GLShaderCompute.Compiled Property
+Is it successfully compiled
+```csharp
+public bool Compiled { get; set; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+
+Implements [Compiled](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.Compiled 'GLOFC.GL4.IGLProgramShader.Compiled')  
+  
 <a name='GLOFC_GL4_Shaders_GLShaderCompute_Enable'></a>
 ***
 ### GLShaderCompute.Enable Property
@@ -121,6 +133,18 @@ public GLOFC.GL4.GLProgram Program { get; set; }
 ##### Property Value
 [GLProgram](GL4.GLProgram 'GLOFC.GL4.GLProgram')
   
+<a name='GLOFC_GL4_Shaders_GLShaderCompute_RenderState'></a>
+***
+### GLShaderCompute.RenderState Property
+Optional Render state. The shader can order a render state instead of each renderable item having one, if required 
+```csharp
+public GLOFC.GL4.GLRenderState RenderState { get; set; }
+```
+##### Property Value
+[GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')
+
+Implements [RenderState](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.RenderState 'GLOFC.GL4.IGLProgramShader.RenderState')  
+  
 <a name='GLOFC_GL4_Shaders_GLShaderCompute_StartAction'></a>
 ***
 ### GLShaderCompute.StartAction Property
@@ -165,30 +189,37 @@ public int ZWorkgroupSize { get; set; }
   
 ***
 # Methods
-<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_object___bool_string)'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_string_object___bool_string)'></a>
 ***
-### GLShaderCompute.CompileLink(string, object[], bool, string) Method
+### GLShaderCompute.CompileLink(string, string, object[], bool, string) Method
 Compile the compute program  
 ```csharp
-public void CompileLink(string codelisting, object[] constvalues=null, bool saveable=false, string completeoutfile=null);
+public bool CompileLink(string codelisting, out string compilerreport, object[] constvalues=null, bool saveable=false, string completeoutfile=null);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_object___bool_string)_codelisting'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_string_object___bool_string)_codelisting'></a>
 `codelisting` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The code
   
-<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_object___bool_string)_constvalues'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_string_object___bool_string)_compilerreport'></a>
+`compilerreport` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Compiler and linker report 
+  
+<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_string_object___bool_string)_constvalues'></a>
 `constvalues` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of constant values to use. Set of {name,value} pairs
   
-<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_object___bool_string)_saveable'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_string_object___bool_string)_saveable'></a>
 `saveable` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 True if want to save to binary
   
-<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_object___bool_string)_completeoutfile'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderCompute_CompileLink(string_string_object___bool_string)_completeoutfile'></a>
 `completeoutfile` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 If non null, output the post processed code listing to this file
   
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if shader compiled and linked, even if compiler reported text
   
 <a name='GLOFC_GL4_Shaders_GLShaderCompute_Dispose()'></a>
 ***

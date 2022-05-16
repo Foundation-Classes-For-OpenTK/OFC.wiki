@@ -75,33 +75,37 @@ public void Add(GLOFC.GL4.GLShader s);
 `s` [GLShader](GL4.GLShader 'GLOFC.GL4.GLShader')  
   
   
-<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)'></a>
+<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_string_object___string)'></a>
 ***
-### GLProgram.Compile(ShaderType, string, object[], string) Method
+### GLProgram.Compile(ShaderType, string, string, object[], string) Method
 Compile the program  
 ```csharp
-public string Compile(OpenTK.Graphics.OpenGL4.ShaderType shadertype, string codelisting, object[] constvalues=null, string completeoutfile=null);
+public bool Compile(OpenTK.Graphics.OpenGL4.ShaderType shadertype, string codelisting, out string compilerreport, object[] constvalues=null, string completeoutfile=null);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_shadertype'></a>
+<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_string_object___string)_shadertype'></a>
 `shadertype` [OpenTK.Graphics.OpenGL4.ShaderType](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glCreateShader.xhtml 'OpenTK.Graphics.OpenGL4.ShaderType')  
 Shader type,Fragment, Vertex etc 
   
-<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_codelisting'></a>
+<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_string_object___string)_codelisting'></a>
 `codelisting` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The code
   
-<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_constvalues'></a>
+<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_string_object___string)_compilerreport'></a>
+`compilerreport` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Compiler report, empty if no compiler info
+  
+<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_string_object___string)_constvalues'></a>
 `constvalues` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of constant values to use. Set of {name,value} pairs
   
-<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_object___string)_completeoutfile'></a>
+<a name='GLOFC_GL4_GLProgram_Compile(OpenTK_Graphics_OpenGL4_ShaderType_string_string_object___string)_completeoutfile'></a>
 `completeoutfile` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 If non null, output the post processed code listing to this file
   
 ##### Returns
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-Null string if sucessful, or error text
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if shader compiled
   
 <a name='GLOFC_GL4_GLProgram_Dispose()'></a>
 ***
@@ -127,33 +131,38 @@ public byte[] GetBinary(out OpenTK.Graphics.OpenGL4.BinaryFormat binformat);
 ##### Returns
 [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
-<a name='GLOFC_GL4_GLProgram_Link(bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)'></a>
+<a name='GLOFC_GL4_GLProgram_Link(string_bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)'></a>
 ***
-### GLProgram.Link(bool, string[], TransformFeedbackMode, bool) Method
+### GLProgram.Link(string, bool, string[], TransformFeedbackMode, bool) Method
 Link the program.  
 If you specify varyings, you must set up a buffer, and a start action of Gl.BindBuffer(GL.TRANSFORM_FEEDBACK_BUFFER,bufid) AND BeingTransformFeedback.  
 ```csharp
-public string Link(bool separable=false, string[] varyings=null, OpenTK.Graphics.OpenGL4.TransformFeedbackMode varymode=OpenTK.Graphics.OpenGL4.TransformFeedbackMode.InterleavedAttribs, bool wantbinary=false);
+public bool Link(out string linkerreport, bool separable=false, string[] varyings=null, OpenTK.Graphics.OpenGL4.TransformFeedbackMode varymode=OpenTK.Graphics.OpenGL4.TransformFeedbackMode.InterleavedAttribs, bool wantbinary=false);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_GLProgram_Link(bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_separable'></a>
+<a name='GLOFC_GL4_GLProgram_Link(string_bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_linkerreport'></a>
+`linkerreport` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Linker report, empty if no linker info
+  
+<a name='GLOFC_GL4_GLProgram_Link(string_bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_separable'></a>
 `separable` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Set to true to allow for pipeline shaders
   
-<a name='GLOFC_GL4_GLProgram_Link(bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varyings'></a>
+<a name='GLOFC_GL4_GLProgram_Link(string_bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varyings'></a>
 `varyings` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of varyings to report. See <href>https://www.khronos.org/opengl/wiki/Transform_Feedback</href> for details on how you can send varying to various binding indexes
   
-<a name='GLOFC_GL4_GLProgram_Link(bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varymode'></a>
+<a name='GLOFC_GL4_GLProgram_Link(string_bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varymode'></a>
 `varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTransformFeedbackVaryings.xhtml 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
 How to write the varying to the buffer
   
-<a name='GLOFC_GL4_GLProgram_Link(bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_wantbinary'></a>
+<a name='GLOFC_GL4_GLProgram_Link(string_bool_string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_wantbinary'></a>
 `wantbinary` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Set to true to allow GetBinary to work
   
 ##### Returns
-[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if shader linked
   
 <a name='GLOFC_GL4_GLProgram_Load(byte___OpenTK_Graphics_OpenGL4_BinaryFormat)'></a>
 ***

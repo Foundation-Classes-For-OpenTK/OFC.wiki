@@ -121,63 +121,96 @@ protected int HandleKeyboardSlews(ulong curtime, bool focused, bool activated, S
 ##### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_Controller_Controller3DBase_KeyDown(object_GLOFC_GLKeyEventArgs)'></a>
+<a name='GLOFC_Controller_Controller3DBase_Hook(GLOFC_GL4_Controls_GLBaseControl_GLOFC_GLWindowControl)'></a>
 ***
-### Controller3DBase.KeyDown(object, GLKeyEventArgs) Method
+### Controller3DBase.Hook(GLBaseControl, GLWindowControl) Method
+Hook a GL base control to our handlers 
+```csharp
+public void Hook(GLOFC.GL4.Controls.GLBaseControl c, GLOFC.GLWindowControl wc);
+```
+##### Parameters
+<a name='GLOFC_Controller_Controller3DBase_Hook(GLOFC_GL4_Controls_GLBaseControl_GLOFC_GLWindowControl)_c'></a>
+`c` [GLBaseControl](GL4.Controls.GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')  
+  
+<a name='GLOFC_Controller_Controller3DBase_Hook(GLOFC_GL4_Controls_GLBaseControl_GLOFC_GLWindowControl)_wc'></a>
+`wc` [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
+  
+  
+<a name='GLOFC_Controller_Controller3DBase_Hook(GLOFC_GLWindowControl_bool_bool)'></a>
+***
+### Controller3DBase.Hook(GLWindowControl, bool, bool) Method
+Hook glwindow control to our handlers 
+```csharp
+public void Hook(GLOFC.GLWindowControl win, bool registermouseui=true, bool registerkeyui=true);
+```
+##### Parameters
+<a name='GLOFC_Controller_Controller3DBase_Hook(GLOFC_GLWindowControl_bool_bool)_win'></a>
+`win` [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
+  
+<a name='GLOFC_Controller_Controller3DBase_Hook(GLOFC_GLWindowControl_bool_bool)_registermouseui'></a>
+`registermouseui` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
+<a name='GLOFC_Controller_Controller3DBase_Hook(GLOFC_GLWindowControl_bool_bool)_registerkeyui'></a>
+`registerkeyui` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
+  
+<a name='GLOFC_Controller_Controller3DBase_KeyDown(GLOFC_GLWindowControl_GLOFC_GLKeyEventArgs)'></a>
+***
+### Controller3DBase.KeyDown(GLWindowControl, GLKeyEventArgs) Method
 Key Down handler - hook to GLWindowControl 
 ```csharp
-public void KeyDown(object sender, GLOFC.GLKeyEventArgs e);
+public void KeyDown(GLOFC.GLWindowControl sender, GLOFC.GLKeyEventArgs e);
 ```
 ##### Parameters
-<a name='GLOFC_Controller_Controller3DBase_KeyDown(object_GLOFC_GLKeyEventArgs)_sender'></a>
-`sender` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+<a name='GLOFC_Controller_Controller3DBase_KeyDown(GLOFC_GLWindowControl_GLOFC_GLKeyEventArgs)_sender'></a>
+`sender` [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
   
-<a name='GLOFC_Controller_Controller3DBase_KeyDown(object_GLOFC_GLKeyEventArgs)_e'></a>
+<a name='GLOFC_Controller_Controller3DBase_KeyDown(GLOFC_GLWindowControl_GLOFC_GLKeyEventArgs)_e'></a>
 `e` [GLKeyEventArgs](GLKeyEventArgs 'GLOFC.GLKeyEventArgs')  
   
   
-<a name='GLOFC_Controller_Controller3DBase_KeyUp(object_GLOFC_GLKeyEventArgs)'></a>
+<a name='GLOFC_Controller_Controller3DBase_KeyUp(GLOFC_GLWindowControl_GLOFC_GLKeyEventArgs)'></a>
 ***
-### Controller3DBase.KeyUp(object, GLKeyEventArgs) Method
+### Controller3DBase.KeyUp(GLWindowControl, GLKeyEventArgs) Method
 Key Up handler - hook to GLWindowControl
 ```csharp
-public void KeyUp(object sender, GLOFC.GLKeyEventArgs e);
+public void KeyUp(GLOFC.GLWindowControl sender, GLOFC.GLKeyEventArgs e);
 ```
 ##### Parameters
-<a name='GLOFC_Controller_Controller3DBase_KeyUp(object_GLOFC_GLKeyEventArgs)_sender'></a>
-`sender` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+<a name='GLOFC_Controller_Controller3DBase_KeyUp(GLOFC_GLWindowControl_GLOFC_GLKeyEventArgs)_sender'></a>
+`sender` [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
   
-<a name='GLOFC_Controller_Controller3DBase_KeyUp(object_GLOFC_GLKeyEventArgs)_e'></a>
+<a name='GLOFC_Controller_Controller3DBase_KeyUp(GLOFC_GLWindowControl_GLOFC_GLKeyEventArgs)_e'></a>
 `e` [GLKeyEventArgs](GLKeyEventArgs 'GLOFC.GLKeyEventArgs')  
   
   
-<a name='GLOFC_Controller_Controller3DBase_MouseDown(object_GLOFC_GLMouseEventArgs)'></a>
+<a name='GLOFC_Controller_Controller3DBase_MouseDown(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)'></a>
 ***
-### Controller3DBase.MouseDown(object, GLMouseEventArgs) Method
+### Controller3DBase.MouseDown(GLWindowControl, GLMouseEventArgs) Method
 Mouse Down handler - hook to GLWindowControl 
 ```csharp
-public void MouseDown(object sender, GLOFC.GLMouseEventArgs e);
+public void MouseDown(GLOFC.GLWindowControl sender, GLOFC.GLMouseEventArgs e);
 ```
 ##### Parameters
-<a name='GLOFC_Controller_Controller3DBase_MouseDown(object_GLOFC_GLMouseEventArgs)_sender'></a>
-`sender` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+<a name='GLOFC_Controller_Controller3DBase_MouseDown(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)_sender'></a>
+`sender` [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
   
-<a name='GLOFC_Controller_Controller3DBase_MouseDown(object_GLOFC_GLMouseEventArgs)_e'></a>
+<a name='GLOFC_Controller_Controller3DBase_MouseDown(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)_e'></a>
 `e` [GLMouseEventArgs](GLMouseEventArgs 'GLOFC.GLMouseEventArgs')  
   
   
-<a name='GLOFC_Controller_Controller3DBase_MouseMove(object_GLOFC_GLMouseEventArgs)'></a>
+<a name='GLOFC_Controller_Controller3DBase_MouseMove(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)'></a>
 ***
-### Controller3DBase.MouseMove(object, GLMouseEventArgs) Method
+### Controller3DBase.MouseMove(GLWindowControl, GLMouseEventArgs) Method
 Mouse Move handler - hook to GLWindowControl
 ```csharp
-public void MouseMove(object sender, GLOFC.GLMouseEventArgs e);
+public void MouseMove(GLOFC.GLWindowControl sender, GLOFC.GLMouseEventArgs e);
 ```
 ##### Parameters
-<a name='GLOFC_Controller_Controller3DBase_MouseMove(object_GLOFC_GLMouseEventArgs)_sender'></a>
-`sender` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+<a name='GLOFC_Controller_Controller3DBase_MouseMove(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)_sender'></a>
+`sender` [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
   
-<a name='GLOFC_Controller_Controller3DBase_MouseMove(object_GLOFC_GLMouseEventArgs)_e'></a>
+<a name='GLOFC_Controller_Controller3DBase_MouseMove(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)_e'></a>
 `e` [GLMouseEventArgs](GLMouseEventArgs 'GLOFC.GLMouseEventArgs')  
   
   
@@ -195,33 +228,33 @@ public int MouseMovedSq(GLOFC.GLMouseEventArgs e);
 ##### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-<a name='GLOFC_Controller_Controller3DBase_MouseUp(object_GLOFC_GLMouseEventArgs)'></a>
+<a name='GLOFC_Controller_Controller3DBase_MouseUp(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)'></a>
 ***
-### Controller3DBase.MouseUp(object, GLMouseEventArgs) Method
+### Controller3DBase.MouseUp(GLWindowControl, GLMouseEventArgs) Method
 Mouse Up handler - hook to GLWindowControl
 ```csharp
-public void MouseUp(object sender, GLOFC.GLMouseEventArgs e);
+public void MouseUp(GLOFC.GLWindowControl sender, GLOFC.GLMouseEventArgs e);
 ```
 ##### Parameters
-<a name='GLOFC_Controller_Controller3DBase_MouseUp(object_GLOFC_GLMouseEventArgs)_sender'></a>
-`sender` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+<a name='GLOFC_Controller_Controller3DBase_MouseUp(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)_sender'></a>
+`sender` [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
   
-<a name='GLOFC_Controller_Controller3DBase_MouseUp(object_GLOFC_GLMouseEventArgs)_e'></a>
+<a name='GLOFC_Controller_Controller3DBase_MouseUp(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)_e'></a>
 `e` [GLMouseEventArgs](GLMouseEventArgs 'GLOFC.GLMouseEventArgs')  
   
   
-<a name='GLOFC_Controller_Controller3DBase_MouseWheel(object_GLOFC_GLMouseEventArgs)'></a>
+<a name='GLOFC_Controller_Controller3DBase_MouseWheel(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)'></a>
 ***
-### Controller3DBase.MouseWheel(object, GLMouseEventArgs) Method
+### Controller3DBase.MouseWheel(GLWindowControl, GLMouseEventArgs) Method
 Mouse Wheel handler - hook to GLWindowControl
 ```csharp
-public void MouseWheel(object sender, GLOFC.GLMouseEventArgs e);
+public void MouseWheel(GLOFC.GLWindowControl sender, GLOFC.GLMouseEventArgs e);
 ```
 ##### Parameters
-<a name='GLOFC_Controller_Controller3DBase_MouseWheel(object_GLOFC_GLMouseEventArgs)_sender'></a>
-`sender` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+<a name='GLOFC_Controller_Controller3DBase_MouseWheel(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)_sender'></a>
+`sender` [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
   
-<a name='GLOFC_Controller_Controller3DBase_MouseWheel(object_GLOFC_GLMouseEventArgs)_e'></a>
+<a name='GLOFC_Controller_Controller3DBase_MouseWheel(GLOFC_GLWindowControl_GLOFC_GLMouseEventArgs)_e'></a>
 `e` [GLMouseEventArgs](GLMouseEventArgs 'GLOFC.GLMouseEventArgs')  
   
   

@@ -51,6 +51,18 @@ public GLShaderStandard(System.Action<GLOFC.GL4.IGLProgramShader,GLOFC.GLMatrixC
   
 ***
 # Properties
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_Compiled'></a>
+***
+### GLShaderStandard.Compiled Property
+Is it successfully compiled
+```csharp
+public bool Compiled { get; set; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+
+Implements [Compiled](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.Compiled 'GLOFC.GL4.IGLProgramShader.Compiled')  
+  
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_Enable'></a>
 ***
 ### GLShaderStandard.Enable Property
@@ -109,6 +121,18 @@ public GLOFC.GL4.GLProgram Program { get; set; }
 ##### Property Value
 [GLProgram](GL4.GLProgram 'GLOFC.GL4.GLProgram')
   
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_RenderState'></a>
+***
+### GLShaderStandard.RenderState Property
+Optional Render state. The shader can order a render state instead of each renderable item having one, if required 
+```csharp
+public GLOFC.GL4.GLRenderState RenderState { get; set; }
+```
+##### Property Value
+[GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')
+
+Implements [RenderState](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.RenderState 'GLOFC.GL4.IGLProgramShader.RenderState')  
+  
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_StartAction'></a>
 ***
 ### GLShaderStandard.StartAction Property
@@ -123,67 +147,147 @@ Implements [StartAction](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.StartAc
   
 ***
 # Methods
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)'></a>
 ***
-### GLShaderStandard.CompileLink(string, string, string, string, string, object[], object[], object[], object[], object[], string[], TransformFeedbackMode, bool) Method
+### GLShaderStandard.CompileLink(string, string, string, string, string, object[], object[], object[], object[], object[], string[], TransformFeedbackMode, bool, string) Method
 Compile and link the pipeline component.   
 If you specify varyings, you must set up a buffer, and a start action of Gl.BindBuffer(GL.TRANSFORM_FEEDBACK_BUFFER,bufid) AND BeingTransformFeedback.  
 ```csharp
-public void CompileLink(string vertex=null, string tcs=null, string tes=null, string geo=null, string frag=null, object[] vertexconstvars=null, object[] tcsconstvars=null, object[] tesconstvars=null, object[] geoconstvars=null, object[] fragconstvars=null, string[] varyings=null, OpenTK.Graphics.OpenGL4.TransformFeedbackMode varymode=OpenTK.Graphics.OpenGL4.TransformFeedbackMode.InterleavedAttribs, bool saveable=false);
+public bool CompileLink(string vertex=null, string tcs=null, string tes=null, string geo=null, string frag=null, object[] vertexconstvars=null, object[] tcsconstvars=null, object[] tesconstvars=null, object[] geoconstvars=null, object[] fragconstvars=null, string[] varyings=null, OpenTK.Graphics.OpenGL4.TransformFeedbackMode varymode=OpenTK.Graphics.OpenGL4.TransformFeedbackMode.InterleavedAttribs, bool saveable=false, string completeoutfile=null);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_vertex'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_vertex'></a>
 `vertex` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The code for this shader type, or null
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_tcs'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_tcs'></a>
 `tcs` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The code for this shader type, or null
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_tes'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_tes'></a>
 `tes` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The code for this shader type, or null
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_geo'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_geo'></a>
 `geo` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The code for this shader type, or null
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_frag'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_frag'></a>
 `frag` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The code for this shader type, or null
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_vertexconstvars'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_vertexconstvars'></a>
 `vertexconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of constant values to use. Set of {name,value} pairs
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_tcsconstvars'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_tcsconstvars'></a>
 `tcsconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of constant values to use. Set of {name,value} pairs
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_tesconstvars'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_tesconstvars'></a>
 `tesconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of constant values to use. Set of {name,value} pairs
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_geoconstvars'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_geoconstvars'></a>
 `geoconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of constant values to use. Set of {name,value} pairs
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_fragconstvars'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_fragconstvars'></a>
 `fragconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of constant values to use. Set of {name,value} pairs
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varyings'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_varyings'></a>
 `varyings` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of varyings to report
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_varymode'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_varymode'></a>
 `varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTransformFeedbackVaryings.xhtml 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
 How to write the varying to the buffer
   
-<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool)_saveable'></a>
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_saveable'></a>
 `saveable` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 True if want to save to binary
   
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_completeoutfile'></a>
+`completeoutfile` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+If non null, save compiler source to this root namd and extension
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if shader compiled and linked, even if compiler reported text
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)'></a>
+***
+### GLShaderStandard.CompileLink(string, string, string, string, string, string, object[], object[], object[], object[], object[], string[], TransformFeedbackMode, bool, string) Method
+Compile and link the pipeline component.   
+If you specify varyings, you must set up a buffer, and a start action of Gl.BindBuffer(GL.TRANSFORM_FEEDBACK_BUFFER,bufid) AND BeingTransformFeedback.  
+```csharp
+public bool CompileLink(out string compilerreport, string vertex=null, string tcs=null, string tes=null, string geo=null, string frag=null, object[] vertexconstvars=null, object[] tcsconstvars=null, object[] tesconstvars=null, object[] geoconstvars=null, object[] fragconstvars=null, string[] varyings=null, OpenTK.Graphics.OpenGL4.TransformFeedbackMode varymode=OpenTK.Graphics.OpenGL4.TransformFeedbackMode.InterleavedAttribs, bool saveable=false, string completeoutfile=null);
+```
+##### Parameters
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_compilerreport'></a>
+`compilerreport` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Compiler and linker report 
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_vertex'></a>
+`vertex` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The code for this shader type, or null
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_tcs'></a>
+`tcs` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The code for this shader type, or null
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_tes'></a>
+`tes` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The code for this shader type, or null
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_geo'></a>
+`geo` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The code for this shader type, or null
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_frag'></a>
+`frag` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+The code for this shader type, or null
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_vertexconstvars'></a>
+`vertexconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+List of constant values to use. Set of {name,value} pairs
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_tcsconstvars'></a>
+`tcsconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+List of constant values to use. Set of {name,value} pairs
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_tesconstvars'></a>
+`tesconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+List of constant values to use. Set of {name,value} pairs
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_geoconstvars'></a>
+`geoconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+List of constant values to use. Set of {name,value} pairs
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_fragconstvars'></a>
+`fragconstvars` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+List of constant values to use. Set of {name,value} pairs
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_varyings'></a>
+`varyings` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+List of varyings to report
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_varymode'></a>
+`varymode` [OpenTK.Graphics.OpenGL4.TransformFeedbackMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glTransformFeedbackVaryings.xhtml 'OpenTK.Graphics.OpenGL4.TransformFeedbackMode')  
+How to write the varying to the buffer
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_saveable'></a>
+`saveable` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+True if want to save to binary
+  
+<a name='GLOFC_GL4_Shaders_GLShaderStandard_CompileLink(string_string_string_string_string_string_object___object___object___object___object___string___OpenTK_Graphics_OpenGL4_TransformFeedbackMode_bool_string)_completeoutfile'></a>
+`completeoutfile` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+If non null, save compiler source to this root namd and extension
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if shader compiled and linked, even if compiler reported text
   
 <a name='GLOFC_GL4_Shaders_GLShaderStandard_Dispose()'></a>
 ***

@@ -16,21 +16,33 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 Implements [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ***
 # Constructors
-<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode)'></a>
+<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode_int_int_OpenTK_Graphics_GraphicsContextFlags)'></a>
 ***
-### GLWinFormControl.GLWinFormControl(Control, GraphicsMode) Constructor
+### GLWinFormControl.GLWinFormControl(Control, GraphicsMode, int, int, GraphicsContextFlags) Constructor
 Make a GL Control and attach to control.  
 ```csharp
-public GLWinFormControl(System.Windows.Forms.Control attachcontrol, OpenTK.Graphics.GraphicsMode mode=null);
+public GLWinFormControl(System.Windows.Forms.Control attachcontrol, OpenTK.Graphics.GraphicsMode mode=null, int major=1, int minor=0, OpenTK.Graphics.GraphicsContextFlags flags=OpenTK.Graphics.GraphicsContextFlags.Default);
 ```
 ##### Parameters
-<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode)_attachcontrol'></a>
+<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode_int_int_OpenTK_Graphics_GraphicsContextFlags)_attachcontrol'></a>
 `attachcontrol` [System.Windows.Forms.Control](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Forms.Control 'System.Windows.Forms.Control')  
 Control to attach the GL Control to
   
-<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode)_mode'></a>
+<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode_int_int_OpenTK_Graphics_GraphicsContextFlags)_mode'></a>
 `mode` [OpenTK.Graphics.GraphicsMode](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.GraphicsMode 'OpenTK.Graphics.GraphicsMode')  
-TK graphics mode
+TK graphics mode. If null, GraphicsMode.Default is used
+  
+<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode_int_int_OpenTK_Graphics_GraphicsContextFlags)_major'></a>
+`major` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+Major GL mode (default 1. 1.0 asks for the latest version compatible with 1.0)
+  
+<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode_int_int_OpenTK_Graphics_GraphicsContextFlags)_minor'></a>
+`minor` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+Minor GL mode (default 0)
+  
+<a name='GLOFC_WinForm_GLWinFormControl_GLWinFormControl(System_Windows_Forms_Control_OpenTK_Graphics_GraphicsMode_int_int_OpenTK_Graphics_GraphicsContextFlags)_flags'></a>
+`flags` [OpenTK.Graphics.GraphicsContextFlags](https://docs.microsoft.com/en-us/dotnet/api/OpenTK.Graphics.GraphicsContextFlags 'OpenTK.Graphics.GraphicsContextFlags')  
+Graphic context flags, default is Default
   
   
 ***
@@ -118,10 +130,10 @@ Implements [Height](GLWindowControl#GLOFC.GLWindowControl.Height 'GLOFC.GLWindow
 ### GLWinFormControl.KeyDown Property
 Key down call back
 ```csharp
-public System.Action<object,GLOFC.GLKeyEventArgs> KeyDown { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLKeyEventArgs> KeyDown { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [KeyDown](GLWindowControl#GLOFC.GLWindowControl.KeyDown 'GLOFC.GLWindowControl.KeyDown')  
   
@@ -130,10 +142,10 @@ Implements [KeyDown](GLWindowControl#GLOFC.GLWindowControl.KeyDown 'GLOFC.GLWind
 ### GLWinFormControl.KeyPress Property
 Key press call back
 ```csharp
-public System.Action<object,GLOFC.GLKeyEventArgs> KeyPress { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLKeyEventArgs> KeyPress { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [KeyPress](GLWindowControl#GLOFC.GLWindowControl.KeyPress 'GLOFC.GLWindowControl.KeyPress')  
   
@@ -142,10 +154,10 @@ Implements [KeyPress](GLWindowControl#GLOFC.GLWindowControl.KeyPress 'GLOFC.GLWi
 ### GLWinFormControl.KeyUp Property
 Key up call back
 ```csharp
-public System.Action<object,GLOFC.GLKeyEventArgs> KeyUp { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLKeyEventArgs> KeyUp { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [KeyUp](GLWindowControl#GLOFC.GLWindowControl.KeyUp 'GLOFC.GLWindowControl.KeyUp')  
   
@@ -154,10 +166,10 @@ Implements [KeyUp](GLWindowControl#GLOFC.GLWindowControl.KeyUp 'GLOFC.GLWindowCo
 ### GLWinFormControl.MouseClick Property
 Mouse click call back
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseClick { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLMouseEventArgs> MouseClick { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [MouseClick](GLWindowControl#GLOFC.GLWindowControl.MouseClick 'GLOFC.GLWindowControl.MouseClick')  
   
@@ -166,10 +178,10 @@ Implements [MouseClick](GLWindowControl#GLOFC.GLWindowControl.MouseClick 'GLOFC.
 ### GLWinFormControl.MouseDoubleClick Property
 Mouse double click call back
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseDoubleClick { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLMouseEventArgs> MouseDoubleClick { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [MouseDoubleClick](GLWindowControl#GLOFC.GLWindowControl.MouseDoubleClick 'GLOFC.GLWindowControl.MouseDoubleClick')  
   
@@ -178,10 +190,10 @@ Implements [MouseDoubleClick](GLWindowControl#GLOFC.GLWindowControl.MouseDoubleC
 ### GLWinFormControl.MouseDown Property
 Mouse down call back 
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseDown { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLMouseEventArgs> MouseDown { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [MouseDown](GLWindowControl#GLOFC.GLWindowControl.MouseDown 'GLOFC.GLWindowControl.MouseDown')  
   
@@ -190,10 +202,10 @@ Implements [MouseDown](GLWindowControl#GLOFC.GLWindowControl.MouseDown 'GLOFC.GL
 ### GLWinFormControl.MouseEnter Property
 Mouse enter call back
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseEnter { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLMouseEventArgs> MouseEnter { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [MouseEnter](GLWindowControl#GLOFC.GLWindowControl.MouseEnter 'GLOFC.GLWindowControl.MouseEnter')  
   
@@ -202,10 +214,10 @@ Implements [MouseEnter](GLWindowControl#GLOFC.GLWindowControl.MouseEnter 'GLOFC.
 ### GLWinFormControl.MouseLeave Property
 Mouse leave call back 
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseLeave { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLMouseEventArgs> MouseLeave { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [MouseLeave](GLWindowControl#GLOFC.GLWindowControl.MouseLeave 'GLOFC.GLWindowControl.MouseLeave')  
   
@@ -214,10 +226,10 @@ Implements [MouseLeave](GLWindowControl#GLOFC.GLWindowControl.MouseLeave 'GLOFC.
 ### GLWinFormControl.MouseMove Property
 Mouse move call back
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseMove { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLMouseEventArgs> MouseMove { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [MouseMove](GLWindowControl#GLOFC.GLWindowControl.MouseMove 'GLOFC.GLWindowControl.MouseMove')  
   
@@ -238,10 +250,10 @@ Implements [MousePosition](GLWindowControl#GLOFC.GLWindowControl.MousePosition '
 ### GLWinFormControl.MouseUp Property
 Mouse up call back 
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseUp { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLMouseEventArgs> MouseUp { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [MouseUp](GLWindowControl#GLOFC.GLWindowControl.MouseUp 'GLOFC.GLWindowControl.MouseUp')  
   
@@ -250,10 +262,10 @@ Implements [MouseUp](GLWindowControl#GLOFC.GLWindowControl.MouseUp 'GLOFC.GLWind
 ### GLWinFormControl.MouseWheel Property
 Mouse wheel call back
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseWheel { get; set; }
+public System.Action<GLOFC.GLWindowControl,GLOFC.GLMouseEventArgs> MouseWheel { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
 
 Implements [MouseWheel](GLWindowControl#GLOFC.GLWindowControl.MouseWheel 'GLOFC.GLWindowControl.MouseWheel')  
   
@@ -274,12 +286,24 @@ Implements [MouseWindowPosition](GLWindowControl#GLOFC.GLWindowControl.MouseWind
 ### GLWinFormControl.Paint Property
 Paint call back. ulong is elapsed time in ms 
 ```csharp
-public System.Action<object,ulong> Paint { get; set; }
+public System.Action<ulong> Paint { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
 
 Implements [Paint](GLWindowControl#GLOFC.GLWindowControl.Paint 'GLOFC.GLWindowControl.Paint')  
+  
+<a name='GLOFC_WinForm_GLWinFormControl_Profile'></a>
+***
+### GLWinFormControl.Profile Property
+GL profile 
+```csharp
+public GLOFC.GLWindowControl.GLProfile Profile { get; }
+```
+##### Property Value
+[GLProfile](GLWindowControl#GLOFC.GLWindowControl.GLProfile 'GLOFC.GLWindowControl.GLProfile')
+
+Implements [Profile](GLWindowControl#GLOFC.GLWindowControl.Profile 'GLOFC.GLWindowControl.Profile')  
   
 <a name='GLOFC_WinForm_GLWinFormControl_RenderState'></a>
 ***
@@ -296,10 +320,10 @@ public GLOFC.GL4.GLRenderState RenderState { get; set; }
 ### GLWinFormControl.Resize Property
 Resize call back 
 ```csharp
-public System.Action<object> Resize { get; set; }
+public System.Action<GLOFC.GLWindowControl> Resize { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[GLWindowControl](GLOFC_GLWindowControl 'GLOFC.GLWindowControl')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
 
 Implements [Resize](GLWindowControl#GLOFC.GLWindowControl.Resize 'GLOFC.GLWindowControl.Resize')  
   

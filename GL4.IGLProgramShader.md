@@ -18,6 +18,16 @@ Derived
 Implements [IGLShader](GL4.IGLShader 'GLOFC.GL4.IGLShader'), [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ***
 # Properties
+<a name='GLOFC_GL4_IGLProgramShader_Compiled'></a>
+***
+### IGLProgramShader.Compiled Property
+Is it successfully compiled
+```csharp
+bool Compiled { get; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='GLOFC_GL4_IGLProgramShader_Enable'></a>
 ***
 ### IGLProgramShader.Enable Property
@@ -47,6 +57,16 @@ string Name { get; }
 ```
 ##### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+<a name='GLOFC_GL4_IGLProgramShader_RenderState'></a>
+***
+### IGLProgramShader.RenderState Property
+Optional Render state. The shader can order a render state instead of each renderable item having one, if required 
+```csharp
+GLOFC.GL4.GLRenderState RenderState { get; set; }
+```
+##### Property Value
+[GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')
   
 <a name='GLOFC_GL4_IGLProgramShader_StartAction'></a>
 ***

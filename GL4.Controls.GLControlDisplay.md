@@ -2,16 +2,13 @@
 #### [GLOFC.GL4.Controls](Class-List#GLOFC.GL4.Controls 'GLOFC.GL4.Controls')
 ***
 ### GLControlDisplay Class
-Control display implements a GLWindowControl interface to hook to GLWinFormControl  
-And implements the top level control which holds all other controls as children.  
+Control display is the top level windows covering the open gl surface  
+Holds all other controls as children. See control examples for how to instance the class  
 ```csharp
-public class GLControlDisplay : GLOFC.GL4.Controls.GLBaseControl,
-GLOFC.GLWindowControl
+public class GLControlDisplay : GLOFC.GL4.Controls.GLBaseControl
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl') &#129106; GLControlDisplay  
-
-Implements [GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')  
 ***
 # Constructors
 <a name='GLOFC_GL4_Controls_GLControlDisplay_GLControlDisplay(GLOFC_GL4_GLItemsList_GLOFC_GLWindowControl_GLOFC_GLMatrixCalc_bool_float_float_int)'></a>
@@ -62,8 +59,6 @@ public ulong ElapsedTimems { get; }
 ```
 ##### Property Value
 [System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')
-
-Implements [ElapsedTimems](GLWindowControl#GLOFC.GLWindowControl.ElapsedTimems 'GLOFC.GLWindowControl.ElapsedTimems')  
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_Focused'></a>
 ***
@@ -74,8 +69,6 @@ public override bool Focused { get; }
 ```
 ##### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
-
-Implements [Focused](GLWindowControl#GLOFC.GLWindowControl.Focused 'GLOFC.GLWindowControl.Focused')  
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_GLWindowControlScreenRectangle'></a>
 ***
@@ -86,8 +79,6 @@ public System.Drawing.Rectangle GLWindowControlScreenRectangle { get; }
 ```
 ##### Property Value
 [System.Drawing.Rectangle](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Rectangle 'System.Drawing.Rectangle')
-
-Implements [GLWindowControlScreenRectangle](GLWindowControl#GLOFC.GLWindowControl.GLWindowControlScreenRectangle 'GLOFC.GLWindowControl.GLWindowControlScreenRectangle')  
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_MatrixCalc'></a>
 ***
@@ -108,8 +99,6 @@ public System.Drawing.Point MousePosition { get; }
 ```
 ##### Property Value
 [System.Drawing.Point](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Point 'System.Drawing.Point')
-
-Implements [MousePosition](GLWindowControl#GLOFC.GLWindowControl.MousePosition 'GLOFC.GLWindowControl.MousePosition')  
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_MouseWindowPosition'></a>
 ***
@@ -120,20 +109,16 @@ public System.Drawing.Point MouseWindowPosition { get; }
 ```
 ##### Property Value
 [System.Drawing.Point](https://docs.microsoft.com/en-us/dotnet/api/System.Drawing.Point 'System.Drawing.Point')
-
-Implements [MouseWindowPosition](GLWindowControl#GLOFC.GLWindowControl.MouseWindowPosition 'GLOFC.GLWindowControl.MouseWindowPosition')  
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_Paint'></a>
 ***
 ### GLControlDisplay.Paint Property
 Paint call back. ulong is elapsed time in ms 
 ```csharp
-public System.Action<object,ulong> Paint { get; set; }
+public System.Action<ulong> Paint { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
-
-Implements [Paint](GLWindowControl#GLOFC.GLWindowControl.Paint 'GLOFC.GLWindowControl.Paint')  
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_RequestRender'></a>
 ***
@@ -167,7 +152,7 @@ False, at front of Z order, True, at back
 <a name='GLOFC_GL4_Controls_GLControlDisplay_Animate(ulong)'></a>
 ***
 ### GLControlDisplay.Animate(ulong) Method
-Call during system tick to perform window animation  
+Performs window animation. Call during a system tick or paint callback  
 ```csharp
 public void Animate(ulong ts);
 ```
@@ -198,8 +183,14 @@ Ensure this is the current context
 ```csharp
 public void EnsureCurrentContext();
 ```
-
-Implements [EnsureCurrentContext()](GLOFC.GLWindowControl#GLOFC.GLWindowControl.EnsureCurrentContext() 'GLOFC.GLWindowControl.EnsureCurrentContext()')  
+  
+<a name='GLOFC_GL4_Controls_GLControlDisplay_Hook()'></a>
+***
+### GLControlDisplay.Hook() Method
+Hook to GLWindowsControl 
+```csharp
+public void Hook();
+```
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_Invalidate()'></a>
 ***
@@ -208,8 +199,6 @@ Invalidate the window
 ```csharp
 public override void Invalidate();
 ```
-
-Implements [Invalidate()](GLOFC.GLWindowControl#GLOFC.GLWindowControl.Invalidate() 'GLOFC.GLWindowControl.Invalidate()')  
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_IsCurrent()'></a>
 ***
@@ -220,15 +209,13 @@ public bool IsCurrent();
 ```
 ##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-
-Implements [IsCurrent()](GLOFC.GLWindowControl#GLOFC.GLWindowControl.IsCurrent() 'GLOFC.GLWindowControl.IsCurrent()')  
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_Layout(System_Drawing_Rectangle)'></a>
 ***
 ### GLControlDisplay.Layout(Rectangle) Method
 Do not use on control display 
 ```csharp
-public override void Layout(ref System.Drawing.Rectangle parentarea);
+public void Layout(ref System.Drawing.Rectangle parentarea);
 ```
 ##### Parameters
 <a name='GLOFC_GL4_Controls_GLControlDisplay_Layout(System_Drawing_Rectangle)_parentarea'></a>
@@ -238,7 +225,7 @@ public override void Layout(ref System.Drawing.Rectangle parentarea);
 <a name='GLOFC_GL4_Controls_GLControlDisplay_Render(GLOFC_GL4_GLRenderState_ulong)'></a>
 ***
 ### GLControlDisplay.Render(GLRenderState, ulong) Method
-Called by an override to GLWinFormControl Paint or other to render the controls  
+Render controls. Called by an override to GLWinFormControl Paint or other method.  
 ```csharp
 public void Render(GLOFC.GL4.GLRenderState currentstate, ulong ts);
 ```
@@ -279,15 +266,13 @@ public void SetCursor(GLOFC.GLWindowControl.GLCursorType t);
 <a name='GLOFC_GL4_Controls_GLControlDisplay_SetCursor(GLOFC_GLWindowControl_GLCursorType)_t'></a>
 `t` [GLCursorType](GLWindowControl#GLOFC.GLWindowControl.GLCursorType 'GLOFC.GLWindowControl.GLCursorType')  
   
-
-Implements [SetCursor(GLCursorType)](GLOFC.GLWindowControl#GLOFC.GLWindowControl.SetCursor(GLOFC.GLWindowControl.GLCursorType) 'GLOFC.GLWindowControl.SetCursor(GLOFC.GLWindowControl.GLCursorType)')  
   
 <a name='GLOFC_GL4_Controls_GLControlDisplay_SetPos(int_int_int_int)'></a>
 ***
 ### GLControlDisplay.SetPos(int, int, int, int) Method
 Do not use on control display 
 ```csharp
-protected override void SetPos(int left, int top, int width, int height);
+protected void SetPos(int left, int top, int width, int height);
 ```
 ##### Parameters
 <a name='GLOFC_GL4_Controls_GLControlDisplay_SetPos(int_int_int_int)_left'></a>

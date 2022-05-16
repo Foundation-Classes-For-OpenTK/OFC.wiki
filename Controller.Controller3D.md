@@ -32,6 +32,16 @@ public GLOFC.Controller.PositionCamera PosCamera { get; set; }
 ##### Property Value
 [PositionCamera](Controller.PositionCamera 'GLOFC.Controller.PositionCamera')
   
+<a name='GLOFC_Controller_Controller3D_Window'></a>
+***
+### Controller3D.Window Property
+Get attached GLWindowControl 
+```csharp
+public GLOFC.GLWindowControl Window { get; }
+```
+##### Property Value
+[GLWindowControl](GLWindowControl 'GLOFC.GLWindowControl')
+  
 <a name='GLOFC_Controller_Controller3D_ZoomDistance'></a>
 ***
 ### Controller3D.ZoomDistance Property
@@ -193,20 +203,6 @@ Redraw scene
 ```csharp
 public void Redraw();
 ```
-  
-<a name='GLOFC_Controller_Controller3D_Redraw(int)'></a>
-***
-### Controller3D.Redraw(int) Method
-Debug only - redraw these number of times and return time in ms
-```csharp
-public long Redraw(int times);
-```
-##### Parameters
-<a name='GLOFC_Controller_Controller3D_Redraw(int)_times'></a>
-`times` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
-  
-##### Returns
-[System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
   
 <a name='GLOFC_Controller_Controller3D_SetCameraDir(OpenTK_Vector2)'></a>
 ***

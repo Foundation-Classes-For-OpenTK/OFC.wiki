@@ -381,10 +381,10 @@ public virtual bool Focusable { get; set; }
 ### GLBaseControl.FocusChanged Property
 Focus of control or child of control has changed 
 ```csharp
-public System.Action<object,GLOFC.GL4.Controls.GLBaseControl.FocusEvent,GLOFC.GL4.Controls.GLBaseControl> FocusChanged { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GL4.Controls.GLBaseControl.FocusEvent,GLOFC.GL4.Controls.GLBaseControl> FocusChanged { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-3 'System.Action`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-3 'System.Action`3')[FocusEvent](GLOFC_GL4_Controls_GLBaseControl#GLOFC_GL4_Controls_GLBaseControl_FocusEvent 'GLOFC.GL4.Controls.GLBaseControl.FocusEvent')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-3 'System.Action`3')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-3 'System.Action`3')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-3 'System.Action`3')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-3 'System.Action`3')[FocusEvent](GLOFC_GL4_Controls_GLBaseControl#GLOFC_GL4_Controls_GLBaseControl_FocusEvent 'GLOFC.GL4.Controls.GLBaseControl.FocusEvent')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-3 'System.Action`3')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-3 'System.Action`3')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_Focused'></a>
 ***
@@ -411,10 +411,10 @@ public System.Drawing.Font Font { get; set; }
 ### GLBaseControl.FontChanged Property
 Font has changed
 ```csharp
-public System.Action<object> FontChanged { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl> FontChanged { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_GiveFocusToParent'></a>
 ***
@@ -545,30 +545,30 @@ public bool IsFontDefined { get; }
 ### GLBaseControl.KeyDown Property
 Key down action. Passed control and key events arguments
 ```csharp
-public System.Action<object,GLOFC.GLKeyEventArgs> KeyDown { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLKeyEventArgs> KeyDown { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_KeyPress'></a>
 ***
 ### GLBaseControl.KeyPress Property
 Key press action. Passed control and key events arguments
 ```csharp
-public System.Action<object,GLOFC.GLKeyEventArgs> KeyPress { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLKeyEventArgs> KeyPress { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_KeyUp'></a>
 ***
 ### GLBaseControl.KeyUp Property
 Key up action. Passed control and key events arguments
 ```csharp
-public System.Action<object,GLOFC.GLKeyEventArgs> KeyUp { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLKeyEventArgs> KeyUp { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLKeyEventArgs](GLOFC_GLKeyEventArgs 'GLOFC.GLKeyEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_LayoutSuspended'></a>
 ***
@@ -655,90 +655,90 @@ public GLOFC.GLMouseEventArgs.MouseButtons MouseButtonsDown { get; set; }
 ### GLBaseControl.MouseClick Property
 Mouse mouse click action. Passed control and mouse events arguments.  
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseClick { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLMouseEventArgs> MouseClick { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_MouseDoubleClick'></a>
 ***
 ### GLBaseControl.MouseDoubleClick Property
 Mouse double click action. Passed control and mouse events arguments. 
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseDoubleClick { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLMouseEventArgs> MouseDoubleClick { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_MouseDown'></a>
 ***
 ### GLBaseControl.MouseDown Property
 Mouse down action. Passed control and mouse events arguments. 
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseDown { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLMouseEventArgs> MouseDown { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_MouseEnter'></a>
 ***
 ### GLBaseControl.MouseEnter Property
 Mouse enter action. Passed control and mouse events arguments. 
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseEnter { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLMouseEventArgs> MouseEnter { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_MouseLeave'></a>
 ***
 ### GLBaseControl.MouseLeave Property
 Mouse leave action. Passed control and mouse events arguments
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseLeave { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLMouseEventArgs> MouseLeave { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_MouseMove'></a>
 ***
 ### GLBaseControl.MouseMove Property
 Mouse move action. Passed control and mouse events arguments.  
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseMove { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLMouseEventArgs> MouseMove { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_MouseUp'></a>
 ***
 ### GLBaseControl.MouseUp Property
 Mouse up action. Passed control and mouse events arguments. 
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseUp { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLMouseEventArgs> MouseUp { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_MouseWheel'></a>
 ***
 ### GLBaseControl.MouseWheel Property
 Mouse wheel click action. Passed control and mouse events arguments. 
 ```csharp
-public System.Action<object,GLOFC.GLMouseEventArgs> MouseWheel { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl,GLOFC.GLMouseEventArgs> MouseWheel { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')[GLMouseEventArgs](GLOFC_GLMouseEventArgs 'GLOFC.GLMouseEventArgs')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-2 'System.Action`2')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_Moved'></a>
 ***
 ### GLBaseControl.Moved Property
 Control has moved 
 ```csharp
-public System.Action<object> Moved { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl> Moved { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_Name'></a>
 ***
@@ -795,10 +795,10 @@ public virtual bool RejectFocus { get; set; }
 ### GLBaseControl.Resize Property
 Control has changed size 
 ```csharp
-public System.Action<object> Resize { get; set; }
+public System.Action<GLOFC.GL4.Controls.GLBaseControl> Resize { get; set; }
 ```
 ##### Property Value
-[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
+[System.Action&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')[GLBaseControl](GLOFC_GL4_Controls_GLBaseControl 'GLOFC.GL4.Controls.GLBaseControl')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Action-1 'System.Action`1')
   
 <a name='GLOFC_GL4_Controls_GLBaseControl_Right'></a>
 ***

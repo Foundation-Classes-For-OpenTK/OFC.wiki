@@ -3,7 +3,8 @@
 ***
 ### GLRenderState Class
 Wraps the openGL main state variables in a class so they get selected correctly for each render.  
-             An instance of this class is associated with each GLRenderableItem  
+             An instance of this class is associated with each GLRenderableItem and with each IGLProgramShader.   
+             You can select if render state is applied at the shader bind or at each renderable item bind.  
             
 ```csharp
 public class GLRenderState
@@ -189,7 +190,7 @@ public System.Nullable<OpenTK.Graphics.OpenGL4.FrontFaceDirection> FrontFace { g
 <a name='GLOFC_GL4_GLRenderState_LineSmooth'></a>
 ***
 ### GLRenderState.LineSmooth Property
-Line Smooth on/off
+Line Smooth on/off. Compatibility Profile only
 ```csharp
 public System.Nullable<bool> LineSmooth { get; set; }
 ```
@@ -199,7 +200,7 @@ public System.Nullable<bool> LineSmooth { get; set; }
 <a name='GLOFC_GL4_GLRenderState_LineWidth'></a>
 ***
 ### GLRenderState.LineWidth Property
-Line Width
+Line Width. Values >1 is for Compatibility Profile only
 ```csharp
 public System.Nullable<float> LineWidth { get; set; }
 ```
@@ -219,7 +220,7 @@ public System.Nullable<int> PatchSize { get; set; }
 <a name='GLOFC_GL4_GLRenderState_PointSize'></a>
 ***
 ### GLRenderState.PointSize Property
-Point size 
+Point size. 0 means by program (gl_PointSize in shader) or explicit point size 
 ```csharp
 public System.Nullable<float> PointSize { get; set; }
 ```
@@ -229,7 +230,7 @@ public System.Nullable<float> PointSize { get; set; }
 <a name='GLOFC_GL4_GLRenderState_PointSmooth'></a>
 ***
 ### GLRenderState.PointSmooth Property
-Point smooth on/off
+Point smooth on/off. Compatibility Profile only
 ```csharp
 public System.Nullable<bool> PointSmooth { get; set; }
 ```
@@ -239,7 +240,7 @@ public System.Nullable<bool> PointSmooth { get; set; }
 <a name='GLOFC_GL4_GLRenderState_PointSprite'></a>
 ***
 ### GLRenderState.PointSprite Property
-Point sprite on/off 
+Point sprite on/off. Compatibility Profile only 
 ```csharp
 public System.Nullable<bool> PointSprite { get; set; }
 ```
@@ -259,7 +260,7 @@ public System.Nullable<OpenTK.Graphics.OpenGL4.PolygonMode> PolygonModeFrontAndB
 <a name='GLOFC_GL4_GLRenderState_PolygonSmooth'></a>
 ***
 ### GLRenderState.PolygonSmooth Property
-Polygon Smooth on/off
+Polygon Smooth on/off. Compatibility Profile only. A smooth point is round
 ```csharp
 public System.Nullable<bool> PolygonSmooth { get; set; }
 ```
@@ -288,50 +289,46 @@ public bool WriteDepthBuffer { get; set; }
   
 ***
 # Methods
-<a name='GLOFC_GL4_GLRenderState_ApplyState(GLOFC_GL4_GLRenderState)'></a>
+<a name='GLOFC_GL4_GLRenderState_ApplyState(GLOFC_GL4_GLRenderState_string)'></a>
 ***
-### GLRenderState.ApplyState(GLRenderState) Method
+### GLRenderState.ApplyState(GLRenderState, string) Method
 This sets the GL state variables to the render state this object requires. Called by RenderableItem
 ```csharp
-public void ApplyState(GLOFC.GL4.GLRenderState newstate);
+public void ApplyState(GLOFC.GL4.GLRenderState newstate, string debuginfo);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_GLRenderState_ApplyState(GLOFC_GL4_GLRenderState)_newstate'></a>
+<a name='GLOFC_GL4_GLRenderState_ApplyState(GLOFC_GL4_GLRenderState_string)_newstate'></a>
 `newstate` [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
   
+<a name='GLOFC_GL4_GLRenderState_ApplyState(GLOFC_GL4_GLRenderState_string)_debuginfo'></a>
+`debuginfo` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
-<a name='GLOFC_GL4_GLRenderState_Lines(float_bool)'></a>
+  
+<a name='GLOFC_GL4_GLRenderState_Lines()'></a>
 ***
-### GLRenderState.Lines(float, bool) Method
-Render setup for primitive Lines, with optional control over various parameters of the primitive 
+### GLRenderState.Lines() Method
+Render setup for primitive Lines   
+           Core profile - line width is always 1   
+           Compatibility profile if you want line width to be the default (1) and you have not changed the line width anywhere else
 ```csharp
-public static GLOFC.GL4.GLRenderState Lines(float linewidth=1f, bool smooth=true);
+public static GLOFC.GL4.GLRenderState Lines();
 ```
-##### Parameters
-<a name='GLOFC_GL4_GLRenderState_Lines(float_bool)_linewidth'></a>
-`linewidth` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
-  
-<a name='GLOFC_GL4_GLRenderState_Lines(float_bool)_smooth'></a>
-`smooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-  
 ##### Returns
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
   
-<a name='GLOFC_GL4_GLRenderState_Lines(GLOFC_GL4_GLRenderState_float_bool)'></a>
+<a name='GLOFC_GL4_GLRenderState_LinesCompatibility(float_bool)'></a>
 ***
-### GLRenderState.Lines(GLRenderState, float, bool) Method
-Render setup for primitive Lines from a previous RS, with optional control over various parameters of the primitive 
+### GLRenderState.LinesCompatibility(float, bool) Method
+Render setup for primitive Lines, with optional control over various parameters of the primitive   
+           Compatibility profile only 
 ```csharp
-public static GLOFC.GL4.GLRenderState Lines(GLOFC.GL4.GLRenderState prev, float linewidth=1f, bool smooth=true);
+public static GLOFC.GL4.GLRenderState LinesCompatibility(float linewidth, bool smooth=true);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_GLRenderState_Lines(GLOFC_GL4_GLRenderState_float_bool)_prev'></a>
-`prev` [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
-  
-<a name='GLOFC_GL4_GLRenderState_Lines(GLOFC_GL4_GLRenderState_float_bool)_linewidth'></a>
+<a name='GLOFC_GL4_GLRenderState_LinesCompatibility(float_bool)_linewidth'></a>
 `linewidth` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
   
-<a name='GLOFC_GL4_GLRenderState_Lines(GLOFC_GL4_GLRenderState_float_bool)_smooth'></a>
+<a name='GLOFC_GL4_GLRenderState_LinesCompatibility(float_bool)_smooth'></a>
 `smooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
@@ -386,39 +383,17 @@ public static GLOFC.GL4.GLRenderState Patches(int patchsize=4, OpenTK.Graphics.O
 ##### Returns
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
   
-<a name='GLOFC_GL4_GLRenderState_Points(float_bool)'></a>
+<a name='GLOFC_GL4_GLRenderState_Points(float)'></a>
 ***
-### GLRenderState.Points(float, bool) Method
-Render setup for primitive Points, with optional control over various parameters of the primitive 
+### GLRenderState.Points(float) Method
+Render setup for primitive Points, with explicit point size in Core Profile   
+           Core, having removed point smooth, means the points are square. Shader needs to compensate
 ```csharp
-public static GLOFC.GL4.GLRenderState Points(float pointsize=1f, bool smooth=true);
+public static GLOFC.GL4.GLRenderState Points(float pointsize=1f);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_GLRenderState_Points(float_bool)_pointsize'></a>
+<a name='GLOFC_GL4_GLRenderState_Points(float)_pointsize'></a>
 `pointsize` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
-  
-<a name='GLOFC_GL4_GLRenderState_Points(float_bool)_smooth'></a>
-`smooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-  
-##### Returns
-[GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
-  
-<a name='GLOFC_GL4_GLRenderState_Points(GLOFC_GL4_GLRenderState_float_bool)'></a>
-***
-### GLRenderState.Points(GLRenderState, float, bool) Method
-Render setup for primitive Points from a previous RS, with optional control over various parameters of the primitive 
-```csharp
-public static GLOFC.GL4.GLRenderState Points(GLOFC.GL4.GLRenderState prev, float pointsize=1f, bool smooth=true);
-```
-##### Parameters
-<a name='GLOFC_GL4_GLRenderState_Points(GLOFC_GL4_GLRenderState_float_bool)_prev'></a>
-`prev` [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
-  
-<a name='GLOFC_GL4_GLRenderState_Points(GLOFC_GL4_GLRenderState_float_bool)_pointsize'></a>
-`pointsize` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
-  
-<a name='GLOFC_GL4_GLRenderState_Points(GLOFC_GL4_GLRenderState_float_bool)_smooth'></a>
-`smooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
@@ -426,93 +401,77 @@ public static GLOFC.GL4.GLRenderState Points(GLOFC.GL4.GLRenderState prev, float
 <a name='GLOFC_GL4_GLRenderState_PointsByProgram()'></a>
 ***
 ### GLRenderState.PointsByProgram() Method
-Render setup for primitive Points by Program, with optional control over various parameters of the primitive 
+Render setup for primitive points by program in Core profile
 ```csharp
 public static GLOFC.GL4.GLRenderState PointsByProgram();
 ```
 ##### Returns
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
   
-<a name='GLOFC_GL4_GLRenderState_PointSprites()'></a>
+<a name='GLOFC_GL4_GLRenderState_PointsByProgramCompatibility()'></a>
 ***
-### GLRenderState.PointSprites() Method
-Render setup for primitive Point sprites, with optional control over various parameters of the primitive 
+### GLRenderState.PointsByProgramCompatibility() Method
+Render setup for primitive points by program.  
+           Compatibility profile only 
 ```csharp
-public static GLOFC.GL4.GLRenderState PointSprites();
+public static GLOFC.GL4.GLRenderState PointsByProgramCompatibility();
 ```
 ##### Returns
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
   
-<a name='GLOFC_GL4_GLRenderState_PointSprites(GLOFC_GL4_GLRenderState)'></a>
+<a name='GLOFC_GL4_GLRenderState_PointsCompatibility(float_bool)'></a>
 ***
-### GLRenderState.PointSprites(GLRenderState) Method
-Render setup for primitive Point sprites from a previous RS, with optional control over various parameters of the primitive 
+### GLRenderState.PointsCompatibility(float, bool) Method
+Render setup for primitive Points, with optional control over various parameters of the primitive.   
+           Compatibility profile only 
 ```csharp
-public static GLOFC.GL4.GLRenderState PointSprites(GLOFC.GL4.GLRenderState prev);
+public static GLOFC.GL4.GLRenderState PointsCompatibility(float pointsize, bool smooth);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_GLRenderState_PointSprites(GLOFC_GL4_GLRenderState)_prev'></a>
-`prev` [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
+<a name='GLOFC_GL4_GLRenderState_PointsCompatibility(float_bool)_pointsize'></a>
+`pointsize` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+  
+<a name='GLOFC_GL4_GLRenderState_PointsCompatibility(float_bool)_smooth'></a>
+`smooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
   
-<a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)'></a>
+<a name='GLOFC_GL4_GLRenderState_QuadCompatibility(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)'></a>
 ***
-### GLRenderState.Quads(GLRenderState, FrontFaceDirection, bool, PolygonMode, bool) Method
-Render setup for primitive Quads from a previous RS, with optional control over various parameters of the primitive 
+### GLRenderState.QuadCompatibility(FrontFaceDirection, bool, PolygonMode, bool) Method
+Render setup for primitive Quads, with optional control over various parameters of the primitive  
+           Compatibility profile only 
 ```csharp
-public static GLOFC.GL4.GLRenderState Quads(GLOFC.GL4.GLRenderState prev, OpenTK.Graphics.OpenGL4.FrontFaceDirection frontface=OpenTK.Graphics.OpenGL4.FrontFaceDirection.Ccw, bool cullface=true, OpenTK.Graphics.OpenGL4.PolygonMode polygonmode=OpenTK.Graphics.OpenGL4.PolygonMode.Fill, bool polysmooth=false);
+public static GLOFC.GL4.GLRenderState QuadCompatibility(OpenTK.Graphics.OpenGL4.FrontFaceDirection frontface=OpenTK.Graphics.OpenGL4.FrontFaceDirection.Ccw, bool cullface=true, OpenTK.Graphics.OpenGL4.PolygonMode polygonmode=OpenTK.Graphics.OpenGL4.PolygonMode.Fill, bool polysmooth=false);
 ```
 ##### Parameters
-<a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_prev'></a>
-`prev` [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
-  
-<a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
+<a name='GLOFC_GL4_GLRenderState_QuadCompatibility(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
 `frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
   
-<a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
+<a name='GLOFC_GL4_GLRenderState_QuadCompatibility(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
 `cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
-<a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
+<a name='GLOFC_GL4_GLRenderState_QuadCompatibility(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
 `polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
   
-<a name='GLOFC_GL4_GLRenderState_Quads(GLOFC_GL4_GLRenderState_OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
+<a name='GLOFC_GL4_GLRenderState_QuadCompatibility(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
 `polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
   
-<a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)'></a>
+<a name='GLOFC_GL4_GLRenderState_Start(GLOFC_GLWindowControl_GLProfile)'></a>
 ***
-### GLRenderState.Quads(FrontFaceDirection, bool, PolygonMode, bool) Method
-Render setup for primitive Quads, with optional control over various parameters of the primitive 
-```csharp
-public static GLOFC.GL4.GLRenderState Quads(OpenTK.Graphics.OpenGL4.FrontFaceDirection frontface=OpenTK.Graphics.OpenGL4.FrontFaceDirection.Ccw, bool cullface=true, OpenTK.Graphics.OpenGL4.PolygonMode polygonmode=OpenTK.Graphics.OpenGL4.PolygonMode.Fill, bool polysmooth=false);
-```
-##### Parameters
-<a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_frontface'></a>
-`frontface` [OpenTK.Graphics.OpenGL4.FrontFaceDirection](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glFrontFace.xhtml 'OpenTK.Graphics.OpenGL4.FrontFaceDirection')  
-  
-<a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_cullface'></a>
-`cullface` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-  
-<a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polygonmode'></a>
-`polygonmode` [OpenTK.Graphics.OpenGL4.PolygonMode](https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPolygonMode.xhtml 'OpenTK.Graphics.OpenGL4.PolygonMode')  
-  
-<a name='GLOFC_GL4_GLRenderState_Quads(OpenTK_Graphics_OpenGL4_FrontFaceDirection_bool_OpenTK_Graphics_OpenGL4_PolygonMode_bool)_polysmooth'></a>
-`polysmooth` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-  
-##### Returns
-[GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
-  
-<a name='GLOFC_GL4_GLRenderState_Start()'></a>
-***
-### GLRenderState.Start() Method
+### GLRenderState.Start(GLProfile) Method
 Called by WinFormControl, this sets up the initial render state 
 ```csharp
-public static GLOFC.GL4.GLRenderState Start();
+public static GLOFC.GL4.GLRenderState Start(GLOFC.GLWindowControl.GLProfile profile);
 ```
+##### Parameters
+<a name='GLOFC_GL4_GLRenderState_Start(GLOFC_GLWindowControl_GLProfile)_profile'></a>
+`profile` [GLProfile](GLWindowControl#GLOFC.GLWindowControl.GLProfile 'GLOFC.GLWindowControl.GLProfile')  
+  
 ##### Returns
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')  
   

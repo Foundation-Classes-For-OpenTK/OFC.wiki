@@ -52,6 +52,18 @@ public GLOperationsBase();
   
 ***
 # Properties
+<a name='GLOFC_GL4_Operations_GLOperationsBase_Compiled'></a>
+***
+### GLOperationsBase.Compiled Property
+Is it successfully compiled
+```csharp
+public bool Compiled { get; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+
+Implements [Compiled](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.Compiled 'GLOFC.GL4.IGLProgramShader.Compiled')  
+  
 <a name='GLOFC_GL4_Operations_GLOperationsBase_DrawCount'></a>
 ***
 ### GLOperationsBase.DrawCount Property
@@ -146,7 +158,7 @@ public GLOFC.GL4.GLRenderState RenderState { get; set; }
 ##### Property Value
 [GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')
 
-Implements [RenderState](GL4.IGLRenderableItem#GLOFC.GL4.IGLRenderableItem.RenderState 'GLOFC.GL4.IGLRenderableItem.RenderState')  
+Implements [RenderState](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.RenderState 'GLOFC.GL4.IGLProgramShader.RenderState'), [RenderState](GLOFC_GL4_IGLRenderableItem#GLOFC_GL4_IGLRenderableItem_RenderState 'GLOFC.GL4.IGLRenderableItem.RenderState')  
   
 <a name='GLOFC_GL4_Operations_GLOperationsBase_StartAction'></a>
 ***

@@ -140,6 +140,28 @@ public GLShaderPipeline(System.Action<GLOFC.GL4.IGLProgramShader,GLOFC.GLMatrixC
   
 ***
 # Properties
+<a name='GLOFC_GL4_Shaders_GLShaderPipeline_Compiled'></a>
+***
+### GLShaderPipeline.Compiled Property
+Is it successfully compiled
+```csharp
+public bool Compiled { get; set; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+
+Implements [Compiled](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.Compiled 'GLOFC.GL4.IGLProgramShader.Compiled')  
+  
+<a name='GLOFC_GL4_Shaders_GLShaderPipeline_ComponentFailed'></a>
+***
+### GLShaderPipeline.ComponentFailed Property
+Have we tried to add a broken pipeline shader
+```csharp
+public bool ComponentFailed { get; set; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='GLOFC_GL4_Shaders_GLShaderPipeline_Enable'></a>
 ***
 ### GLShaderPipeline.Enable Property
@@ -187,6 +209,18 @@ public virtual string Name { get; }
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 Implements [Name](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.Name 'GLOFC.GL4.IGLProgramShader.Name')  
+  
+<a name='GLOFC_GL4_Shaders_GLShaderPipeline_RenderState'></a>
+***
+### GLShaderPipeline.RenderState Property
+Optional Render state. The shader can order a render state instead of each renderable item having one, if required 
+```csharp
+public GLOFC.GL4.GLRenderState RenderState { get; set; }
+```
+##### Property Value
+[GLRenderState](GL4.GLRenderState 'GLOFC.GL4.GLRenderState')
+
+Implements [RenderState](GL4.IGLProgramShader#GLOFC.GL4.IGLProgramShader.RenderState 'GLOFC.GL4.IGLProgramShader.RenderState')  
   
 <a name='GLOFC_GL4_Shaders_GLShaderPipeline_StartAction'></a>
 ***
